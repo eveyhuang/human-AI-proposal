@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "counts": {
+    "biolinkbert_present": 40676,
+    "biolinkbert_missing": 532,
+    "call_encoder_pairs": 112,
+    "specter2_present": 40676,
+    "specter2_missing": 532
+  },
+  "new_extraction_requests": 0,
+  "new_generation_requests": 0,
+  "review_analysis_reused": true
+}

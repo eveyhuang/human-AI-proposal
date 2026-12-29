@@ -1,0 +1,44 @@
+{
+  "legacy_core_parity_passed": true,
+  "legacy_core_summary": {
+    "yardstick_q90": 0.14707836508750916,
+    "n_human": 23,
+    "human_only": {
+      "baseline": 0.23065217391304352,
+      "one_at_a_time": 0.1834782608695652,
+      "persona": 0.2619130434782609
+    },
+    "ai_only": {
+      "baseline": 0.08695652173913022,
+      "one_at_a_time": 0.04234782608695644,
+      "persona": 0.08682608695652162
+    },
+    "rho_centroid_dist": 0.8591026534000687,
+    "p_centroid_dist": 1.5356793743135245e-07,
+    "rho_knn3_dist": 0.8770825650474213,
+    "p_knn3_dist": 3.977717884008057e-08,
+    "rho_local_density": -0.9891306369682011,
+    "p_local_density": 5.702954120030445e-19,
+    "tertile_miss_core_mid_edge": [
+      0.0,
+      4.383333333333334,
+      69.03333333333333
+    ],
+    "n_funded": 14,
+    "n_rejected": 9,
+    "miss_funded_mean": 0.20230952380952383,
+    "miss_rejected_mean": 0.2611851851851852,
+    "miss_by_funded_mwu_p": 0.7744531690299066,
+    "miss_by_top5_mwu_p": 0.9442003200523255,
+    "rho_miss_vs_funded": -0.06873041814817116,
+    "p_miss_vs_funded": 0.7553396545375874,
+    "tertile_funded_core_mid_edge": [
+      0.5,
+      0.625,
+      0.7142857142857143
+    ]
+  },
+  "centroid_absolute_tolerance_float32_vs_float64": 2e-07,
+  "path_adapter": "Only the legacy _load function is adapted to relocated data/NCEMS-data/prepared.",
+  "production_region_draws_reproduced": 6000
+}

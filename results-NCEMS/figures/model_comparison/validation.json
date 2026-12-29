@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "figure_groups": 11,
+  "formats": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "combined_pdf_pages": 11,
+  "whole_spread_cells_checked": 36,
+  "conditional_attention_cells_checked": 50,
+  "all_exported_pngs_visually_inspected": true,
+  "notebook_schema_validated": true,
+  "notebook_executed_cells": [
+    1,
+    4
+  ],
+  "standard_figure_cell": "previous completed v3 output preserved",
+  "source_files_sha256": {
+    "src/NCEMS/manuscript_figures.py": "8a8e43d877ca7a8f6dbeb0c972ad37bee5db98d155cd04b243e5fae20f4ca634",
+    "notebooks-NCEMS/05_build_production_figures.ipynb": "c0790f70c4cc24afd5c110b77e6ac16594328f39f6add8b3b277c4d35c74b5a1",
+    "docs/writing/double compression/human vs AI draft-JMO+BUcomments.docx": "4a046ea6b93e5567f3578e24a3e1d5aa496823cc420c79b4d01945996dfb8c82"
+  }
+}
