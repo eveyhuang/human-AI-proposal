@@ -223,3 +223,15 @@ data/embeddings/literature/lit_umap_reducer.pkl
 # original data
 data/NCEMS-data/human-proposals/original_proposals_pdf
 data/NOVO-data
+
+# for NOVO, everything except code and figures is in Dropbox
+novo/**/*.csv
+novo/**/*.json
+novo/**/*.npy
+novo/**/*.pkl
+novo/**/*.parquet
+novo/embeddings/data/
+novo/models/
+
+# keep the build scripts
+!novo/embeddings/build/
