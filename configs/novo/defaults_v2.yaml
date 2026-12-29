@@ -1,0 +1,336 @@
+{
+  "schema_version": "novo_run_v1",
+  "study": "NOVO",
+  "phase": "development",
+  "analysis_version": null,
+  "run_id": null,
+  "source_root": "data/NOVO-data/included-research_projects_investigator",
+  "prepared_root": "data/NOVO-data/prepared",
+  "output_root": "data/NOVO-data/generated",
+  "results_root": "results-NOVO",
+  "prompt_root": "prompts/novo/v10_measurement_parts",
+  "models": [
+    "gemini-4-carbon"
+  ],
+  "proposal_conditions": [
+    "G-independent",
+    "G-persona",
+    "G-sequential-different"
+  ],
+  "review_conditions": [
+    "R-independent",
+    "R-persona",
+    "R-focus-diverse"
+  ],
+  "eligibility_policy": null,
+  "call_packet_manifest": null,
+  "call_split_manifest": null,
+  "replicate_count": null,
+  "provider_settings": {
+    "gpt-5.6-sol": {
+      "max_output_tokens": 32768,
+      "reasoning_effort": "medium"
+    },
+    "gemini-4-carbon": {
+      "max_output_tokens": 32768,
+      "thinking_level": "medium"
+    },
+    "claude-opus-5-5": {
+      "max_output_tokens": 32768,
+      "effort": "medium"
+    }
+  },
+  "runtime": {
+    "max_attempts_per_job": 1,
+    "per_attempt_timeout_seconds": null,
+    "budget_policy": null
+  },
+  "analysis": {
+    "primary_representation": "scientific_abstract_v1",
+    "scientific_status": "development_source_checked_not_expert_validated",
+    "original_text_sensitivity": false,
+    "component_representation": "extracted_provisional",
+    "call_family_inference": "requires_frozen_multi_call_family_map",
+    "proposal_analysis_representations": [
+      "scientific_abstract_v1",
+      "extracted_provisional"
+    ],
+    "reporting_target": "successful_gemini_outputs_by_call_and_condition",
+    "sequential_comparison": {
+      "cap": null,
+      "sampling": "seeded_random_without_replacement",
+      "draws": 200,
+      "seed": 20261120,
+      "aggregation": "within_call_before_inference",
+      "most_recent_selection": false
+    },
+    "primary_confirmatory_family": {
+      "model": "gemini-4-carbon",
+      "endpoints": [
+        "independent_proposal_spread",
+        "independent_proposal_vendi_q1",
+        "independent_review_spread"
+      ],
+      "correction": "holm",
+      "family_size": 3
+    }
+  },
+  "measurement_models": {
+    "extract-components": "gemini-3.8-flash",
+    "extract-review-claims": "gemini-3.8-flash"
+  },
+  "measurement_provider_settings": {
+    "gemini-3.8-flash": {
+      "max_output_tokens": 32768,
+      "thinking_level": "medium"
+    }
+  },
+  "abstract_policy": {
+    "target_min_words": 300,
+    "target_max_words": 450,
+    "hard_truncation": false,
+    "retain_outside_target": true,
+    "version": "P05_abstract_v1"
+  },
+  "provider_readiness": {
+    "gpt-5.6-sol": {
+      "account_access_verified": false,
+      "metadata_access_verified": true,
+      "context_window_tokens": 922000,
+      "max_serialized_proposal_bytes": 10000,
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.6-sol"
+    },
+    "gemini-3.8-flash": {
+      "account_access_verified": false,
+      "metadata_access_verified": true,
+      "context_window_tokens": 1048576,
+      "source": "https://aistudio.google.com/docs/models/gemini-3.8-flash"
+    },
+    "gemini-4-carbon": {
+      "account_access_verified": false,
+      "metadata_access_verified": true,
+      "context_window_tokens": 1048576,
+      "max_serialized_proposal_bytes": 10000,
+      "source": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+      "note": "Metadata capacity retained from checked pilot configuration; fresh v9 provider/schema access check still required. Compact-history bound comes from proposal_memory_policy."
+    }
+  },
+  "future_generation_policy": {
+    "openai_model": "gpt-5.6-sol",
+    "verified_date": "2026-11-20",
+    "standard_price_per_million_input": 4,
+    "standard_price_per_million_output": 20,
+    "promotional_pricing_end": "2026-11-30",
+    "must_recheck_price_before_live_run": true,
+    "current_astra_outputs_retained": true,
+    "primary_model": "gemini-4-carbon",
+    "openai_role": "optional_cross_model_robustness_only",
+    "claude_role": "optional_cross_model_robustness_only",
+    "sequential_design_status": "approved: N_c proposals, uniform random memory of at most 20 predecessor summaries per step, standard transport"
+  },
+  "measurement_execution": {
+    "mode": "google_batch",
+    "api": "generateContent",
+    "response_mime_type": "application/json",
+    "max_inline_bytes": 18000000,
+    "target_turnaround_hours": 24,
+    "automatic_synchronous_fallback": false
+  },
+  "measurement_pricing": {
+    "checked_date": "2026-11-20",
+    "model": "gemini-3.8-flash",
+    "batch_input_per_million_usd": 0.375,
+    "batch_output_including_thinking_per_million_usd": 1.875,
+    "promotion_end": "2026-12-31",
+    "source": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash"
+  },
+  "component_schema": {
+    "schema_version": "novo_components_v1",
+    "aims": [
+      {
+        "aim_id": "unique string",
+        "scientific_text": "source-faithful aim"
+      }
+    ],
+    "components": {
+      "research_question": {
+        "status": "explicitly_absent|not_applicable|not_stated|present|unresolved",
+        "items": [
+          {
+            "item_id": "unique string",
+            "aim_ids": [],
+            "scientific_text": "source-faithful statement",
+            "knowledge_status": "background_knowledge|preliminary_results|proposed_work|prediction|intended_contribution|unresolved",
+            "evidence": [
+              {
+                "section_id": "source ID",
+                "quote": "exact source substring"
+              }
+            ]
+          }
+        ]
+      },
+      "hypothesis": {
+        "status": "explicitly_absent|not_applicable|not_stated|present|unresolved",
+        "items": [
+          {
+            "item_id": "unique string",
+            "aim_ids": [],
+            "scientific_text": "source-faithful statement",
+            "knowledge_status": "background_knowledge|preliminary_results|proposed_work|prediction|intended_contribution|unresolved",
+            "evidence": [
+              {
+                "section_id": "source ID",
+                "quote": "exact source substring"
+              }
+            ]
+          }
+        ]
+      },
+      "methods": {
+        "status": "explicitly_absent|not_applicable|not_stated|present|unresolved",
+        "items": [
+          {
+            "item_id": "unique string",
+            "aim_ids": [],
+            "scientific_text": "source-faithful statement",
+            "knowledge_status": "background_knowledge|preliminary_results|proposed_work|prediction|intended_contribution|unresolved",
+            "evidence": [
+              {
+                "section_id": "source ID",
+                "quote": "exact source substring"
+              }
+            ]
+          }
+        ]
+      },
+      "datasets": {
+        "status": "explicitly_absent|not_applicable|not_stated|present|unresolved",
+        "items": [
+          {
+            "item_id": "unique string",
+            "aim_ids": [],
+            "scientific_text": "source-faithful statement",
+            "knowledge_status": "background_knowledge|preliminary_results|proposed_work|prediction|intended_contribution|unresolved",
+            "evidence": [
+              {
+                "section_id": "source ID",
+                "quote": "exact source substring"
+              }
+            ]
+          }
+        ]
+      },
+      "contribution": {
+        "status": "explicitly_absent|not_applicable|not_stated|present|unresolved",
+        "items": [
+          {
+            "item_id": "unique string",
+            "aim_ids": [],
+            "scientific_text": "source-faithful statement",
+            "knowledge_status": "background_knowledge|preliminary_results|proposed_work|prediction|intended_contribution|unresolved",
+            "evidence": [
+              {
+                "section_id": "source ID",
+                "quote": "exact source substring"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "optional_components": [
+      "system_scope",
+      "validation",
+      "preliminary_evidence",
+      "feasibility",
+      "resources"
+    ],
+    "links": [
+      {
+        "source_item_id": "item ID",
+        "target_item_id": "item ID",
+        "relationship": "source-supported relationship",
+        "evidence": [
+          {
+            "section_id": "source ID",
+            "quote": "exact source substring"
+          }
+        ]
+      }
+    ],
+    "unresolved": []
+  },
+  "unverified_scoring_policy": {
+    "reason_code": "unverified_call_scale",
+    "generate_free_text_null_rationales": false,
+    "compatibility": "Existing response schema retains null score objects with fixed codes; no scientific score is inferred."
+  },
+  "failure_policy": {
+    "version": "record_and_move_on_v1",
+    "generation_attempts_per_job": 1,
+    "retry_refusal": false,
+    "retry_truncated_output": false,
+    "automatic_model_fallback": false,
+    "replace_failed_slots": false,
+    "sequential_failed_predecessor": "retain_prefix_block_successors_continue_other_jobs",
+    "preserve_existing_accepted_outputs": true,
+    "frozen_measurement_configs": "unchanged; explicit existing attempt budgets remain authoritative"
+  },
+  "generation_execution": {
+    "gemini-4-carbon": {
+      "mode": "google_batch",
+      "conditions": [
+        "G-independent",
+        "G-persona",
+        "R-independent",
+        "R-persona",
+        "R-focus-diverse"
+      ],
+      "sequential_mode": "standard",
+      "automatic_synchronous_fallback": false
+    }
+  },
+  "expert_rating_policy": {
+    "enabled": false,
+    "P14": "out_of_scope_by_user_decision",
+    "quality_comparison": "not_estimated",
+    "edge_quality": "archival_human_scores_only_if_valid",
+    "recognition_accuracy": "not_estimated_without_independent_reference"
+  },
+  "enabled_proposal_conditions": [
+    "G-independent",
+    "G-sequential-different"
+  ],
+  "enabled_review_conditions": [
+    "R-independent",
+    "R-focus-diverse"
+  ],
+  "robustness_subset": {
+    "status": "proposed_not_frozen",
+    "candidate_call_count": 10,
+    "models": [
+      "gpt-5.6-sol",
+      "claude-opus-5-5"
+    ],
+    "suggested_conditions": [
+      "G-independent",
+      "R-independent"
+    ],
+    "selected_calls": null
+  },
+  "proposal_memory_policy": {
+    "version": "compact_random_predecessors_v2",
+    "max_memory_proposals": 20,
+    "sampling_seed": 20261120,
+    "sampling": "uniform_without_replacement_per_step",
+    "target_min_words": 150,
+    "max_words": 250,
+    "max_serialized_bytes": 6000
+  },
+  "study_design": "gemini_native_random_memory20_v2",
+  "proposal_memory_quote_instruction": "For memory_summary.source_quotes, return exactly ONE quote containing the first eight whitespace-separated words of your scientific_proposal text, copied character-for-character, including any opening heading or numbering. Do not paraphrase or retype a later sentence from memory. This is a document source anchor, not independent verification of the entire summary. Keep memory_summary.text at 150\u2013250 words.",
+  "measurement_validation_version": "novo_measurement_validation_v2",
+  "review_mapping_mode": "optional",
+  "measurement_acceptance_policy": "accept_all_returned_v1"
+}

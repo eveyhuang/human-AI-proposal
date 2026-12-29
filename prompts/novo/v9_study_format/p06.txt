@@ -1,0 +1,22 @@
+ROLE: Audit whether the extracted record faithfully covers the source proposal.
+Do not evaluate scientific merit or add scientifically plausible missing ideas.
+
+SOURCE SECTIONS:
+{PROPOSAL_SECTIONS_WITH_IDS}
+CANDIDATE COMPONENT RECORD:
+{COMPONENT_RECORD}
+
+Check each item's quotes, factual support, uncertainty, negation and knowledge
+status. Check links between questions, hypotheses, methods and data. Inspect
+the source independently for omitted substantive aims or distinctive details.
+Identify duplicated mentions without merging different scientific claims.
+
+Return JSON:
+{
+  "item_checks": [{"item_id": "...", "status": "supported|unsupported|altered|unresolved",
+                   "reason": "...", "evidence": []}],
+  "link_checks": [],
+  "omitted_source_content": [{"section_id": "...", "quote": "...", "reason": "..."}],
+  "suggested_source_supported_corrections": [],
+  "needs_human_resolution": false
+}

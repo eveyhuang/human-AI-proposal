@@ -1,0 +1,31 @@
+{
+  "decision_date": "2026-11-20",
+  "future_openai_generation_model": "gpt-5.6-sol",
+  "measurement_model": "gemini-3.8-flash",
+  "measurement_stages": [
+    "P05",
+    "P10"
+  ],
+  "measurement_branch": "full_5816366_flash_batch_v2",
+  "retain_current_generation_run": "novo_5816366_full_nonpersona_v2",
+  "retain_astra_proposals": 56,
+  "retain_astra_reviews": 166,
+  "resume_astra_extraction": false,
+  "mix_measurement_models": false,
+  "sequential_history_policy": "Historical frozen runs unchanged; new v9 runs schedule N_c proposals and uniformly sample at most 20 earlier source-linked summaries per step without replacement, using a frozen seed.",
+  "measurement_prompt_root": "prompts/novo/v6",
+  "pilot_v1_status": "archived: 3 accepted of 4 P05; one failed component nesting/JSON; do not pool with v2",
+  "measurement_execution": "google_batch",
+  "resume_carbon_extraction": false,
+  "measurement_thinking_level": "medium",
+  "flash_low_pilot_status": "source-validation failures; archive and do not pool",
+  "future_generation_prompt_root": "prompts/novo/v9_study_format",
+  "future_unverified_scoring_policy": "fixed unverified_call_scale compatibility codes; no generated null-score explanations",
+  "generation_failure_policy": "record_and_move_on_v1; future defaults one attempt; no fallback, replacement or token-budget escalation",
+  "primary_generation_models": [
+    "gemini-4-carbon"
+  ],
+  "future_openai_role": "optional_cross_model_robustness",
+  "future_claude_role": "optional_cross_model_robustness",
+  "future_sequential_design_status": "approved and implemented: native N_c, compact_random_predecessors_v2, standard requests"
+}

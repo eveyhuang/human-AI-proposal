@@ -1,0 +1,146 @@
+{
+  "analysis": "idea_inventory_20261201",
+  "calibration_status": "uncalibrated; Gemini judgments deferred by user",
+  "artifacts": [
+    {
+      "file": "01_whole_threshold_sensitivity.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/01_whole_threshold_sensitivity.pdf",
+      "sha256": "d3bd2c4b057c6fd73c9e6ed73cfc189bf6db97d6b180e8f9cede65e0957e358a"
+    },
+    {
+      "file": "01_whole_threshold_sensitivity.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/01_whole_threshold_sensitivity.png",
+      "sha256": "435a290fe7588f87d1b37fc119c9d9bd13d8997940bb3fb1de61fc255208d133"
+    },
+    {
+      "file": "01_whole_threshold_sensitivity.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/01_whole_threshold_sensitivity.svg",
+      "sha256": "def4f16a22a05880099a61b5a338aabdcbbd0800176f5a8a197f92e5db5a745b"
+    },
+    {
+      "file": "01_whole_threshold_sensitivity_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/01_whole_threshold_sensitivity_caption.txt",
+      "sha256": "6373d7fc424670b953bf1a7feee433ea4c614b47a71198c2bdf9e2a871ba3857"
+    },
+    {
+      "file": "02_component_threshold_sensitivity.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/02_component_threshold_sensitivity.pdf",
+      "sha256": "5154cf8163548c3bb364a84609b00db765aa6bba5817ad1ff979d1eabede4e47"
+    },
+    {
+      "file": "02_component_threshold_sensitivity.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/02_component_threshold_sensitivity.png",
+      "sha256": "a5a5a379bcd8f9f66804b197e4dcf18c0e77848eda628b0c83bdcc1991129056"
+    },
+    {
+      "file": "02_component_threshold_sensitivity.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/02_component_threshold_sensitivity.svg",
+      "sha256": "3578b587b2c4b8192b63f3bdc89a5cab5f745db4c8b549626b2aefeead9f9719"
+    },
+    {
+      "file": "02_component_threshold_sensitivity_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/02_component_threshold_sensitivity_caption.txt",
+      "sha256": "773b0ed0418a81317a7fe7cc48651911b4d1314099f59aa5b8fe0c1b3f6b54f2"
+    },
+    {
+      "file": "03_recurrence_biolinkbert.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_biolinkbert.pdf",
+      "sha256": "e3fb35ed2c9abe52e770a8619aa60c247609c4abfcea3f8718b0cf66ff25c73f"
+    },
+    {
+      "file": "03_recurrence_biolinkbert.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_biolinkbert.png",
+      "sha256": "80bd2d8a7e7aa6bc69a33d8cb65ff4855941df3fa1ef2380b756601316ccfb5d"
+    },
+    {
+      "file": "03_recurrence_biolinkbert.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_biolinkbert.svg",
+      "sha256": "d3bae72efb7a5de55443203466b4fa600dcde5a4281fc9b4b15a82989abcc577"
+    },
+    {
+      "file": "03_recurrence_biolinkbert_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_biolinkbert_caption.txt",
+      "sha256": "4f1e43fd4f79b9850207be57f4f48bf9408684890235e654258c94165b7e4332"
+    },
+    {
+      "file": "03_recurrence_specter2.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_specter2.pdf",
+      "sha256": "cc2e47700e7869d0b44df8576390002fa933e76ebaedf0cd0d3b444a4be5cfa7"
+    },
+    {
+      "file": "03_recurrence_specter2.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_specter2.png",
+      "sha256": "2c61075f6a697642e479f90bc939862d6f97d257551166409d85ce1ca31c2909"
+    },
+    {
+      "file": "03_recurrence_specter2.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_specter2.svg",
+      "sha256": "b772071b174bf56ac4b6872b913f210f6a25ca48f3edd0d37b670fcf2973a91e"
+    },
+    {
+      "file": "03_recurrence_specter2_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/03_recurrence_specter2_caption.txt",
+      "sha256": "4f1e43fd4f79b9850207be57f4f48bf9408684890235e654258c94165b7e4332"
+    },
+    {
+      "file": "04_accumulation_biolinkbert.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_biolinkbert.pdf",
+      "sha256": "f3b99e0f8666e6cd58fb1c131bdf2937a82aaa67501b120e5c7b292428e20f81"
+    },
+    {
+      "file": "04_accumulation_biolinkbert.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_biolinkbert.png",
+      "sha256": "7f447c2d72b8484165a72e15ac2e46766657665dc487777265bab68b2b79e31b"
+    },
+    {
+      "file": "04_accumulation_biolinkbert.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_biolinkbert.svg",
+      "sha256": "594e34a85f275e079b657046db0743be97d90371b82c31116fcdd4e2ee88a830"
+    },
+    {
+      "file": "04_accumulation_biolinkbert_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_biolinkbert_caption.txt",
+      "sha256": "fed4a5bd37047c4c01f6874b7de1167f359a0b8a387cfb9da5b98caab33ba8de"
+    },
+    {
+      "file": "04_accumulation_specter2.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_specter2.pdf",
+      "sha256": "080df0d839ce4351a4e0a6ffbab8e8a7cb05529aa4bca59b132f70630628cf7b"
+    },
+    {
+      "file": "04_accumulation_specter2.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_specter2.png",
+      "sha256": "cce961bb366f411c0753e1646d80ad2cc72064af4451827f76ddb0992f776810"
+    },
+    {
+      "file": "04_accumulation_specter2.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_specter2.svg",
+      "sha256": "affd0af6f7218d4867475dc18bf406dbe26b9c54d2819d32f67c56c8cccf4162"
+    },
+    {
+      "file": "04_accumulation_specter2_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/04_accumulation_specter2_caption.txt",
+      "sha256": "fed4a5bd37047c4c01f6874b7de1167f359a0b8a387cfb9da5b98caab33ba8de"
+    },
+    {
+      "file": "06_si_deduplication.pdf",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/06_si_deduplication.pdf",
+      "sha256": "aa57a186f1eba616e4d4acdab08726d1a81528f5fbc848e1ee65105dc3c9afc4"
+    },
+    {
+      "file": "06_si_deduplication.png",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/06_si_deduplication.png",
+      "sha256": "c33fb4963a343a36e3a609f1671800150080d2abeeae6c3f27b066804e14962d"
+    },
+    {
+      "file": "06_si_deduplication.svg",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/06_si_deduplication.svg",
+      "sha256": "9b53d5cfd979805f2b370b35e2aa1b8977a050c4b800a7f4f748bda1ee95e2b6"
+    },
+    {
+      "file": "06_si_deduplication_caption.txt",
+      "source": "results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/idea_inventory_20261201/06_si_deduplication_caption.txt",
+      "sha256": "d2ef276c1486f192471370378b717106459fd645fba2b62f22f3f8e0fbd50fd4"
+    }
+  ]
+}

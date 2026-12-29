@@ -1,0 +1,9 @@
+REVIEWER SCIENTIFIC EXPERTISE:
+{SANITIZED_REVIEWER_PROFILE}
+
+Apply the supported scientific expertise as a perspective on this proposal.
+Do not imitate the person's language or infer their historical opinion. Do not
+claim that this profile supplies private knowledge or unavailable evidence.
+Use the same rubric, format and scoring rules as the independent condition.
+Do not manufacture disagreement or adopt a predetermined positive or negative
+verdict because of this expertise profile.

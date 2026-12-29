@@ -1,0 +1,1 @@
+Compare every proposal with ALL earlier proposals, including earlier duplicates; similarity > cutoff means duplicate. Means and 2.5–97.5% ranges over 200 randomized orders. These are order ranges, not population confidence intervals or actual generation-chain curves. Count is distinct from complete-linkage cluster occupancy.

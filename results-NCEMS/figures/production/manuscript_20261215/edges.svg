@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="504.566929pt" height="204.48pt" viewBox="0 0 504.566929 204.48" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T13:46:30.528454</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>NCEMS and NOVO manuscript notebooks</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 204.48 
+L 504.566929 204.48 
+L 504.566929 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 66.098268 114.91776 
+L 463.192441 114.91776 
+L 463.192441 28.21824 
+L 66.098268 28.21824 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mfb0a8ac3cd" d="M 0 0 
+L 0 2 
+" style="stroke: #222222; stroke-width: 0.55"/>
+      </defs>
+      <g>
+       <use xlink:href="#mfb0a8ac3cd" x="79.778421" y="114.91776" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="79.778421" y="124.284698" transform="rotate(-0 79.778421 124.284698)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mfb0a8ac3cd" x="172.211888" y="114.91776" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="172.211888" y="124.284698" transform="rotate(-0 172.211888 124.284698)">25%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mfb0a8ac3cd" x="264.645354" y="114.91776" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="264.645354" y="124.284698" transform="rotate(-0 264.645354 124.284698)">50%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mfb0a8ac3cd" x="357.078821" y="114.91776" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="357.078821" y="124.284698" transform="rotate(-0 357.078821 124.284698)">75%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mfb0a8ac3cd" x="449.512288" y="114.91776" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: middle" x="449.512288" y="124.284698" transform="rotate(-0 449.512288 124.284698)">100%</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="fill: #222222; font: 7px 'DejaVu Sans'; text-anchor: middle" x="264.645354" y="133.017791" transform="rotate(-0 264.645354 133.017791)">Share of other human proposals nearby</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <path d="M 66.098268 109.329115 
+L 463.192441 109.329115 
+" clip-path="url(#pa314747c88)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_7">
+      <defs>
+       <path id="mb9ce96d58b" d="M 0 0 
+L -2 0 
+" style="stroke: #222222; stroke-width: 0.55"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb9ce96d58b" x="66.098268" y="109.329115" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: end" x="61.898268" y="111.912584" transform="rotate(-0 61.898268 111.912584)">0%</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <path d="M 66.098268 71.568 
+L 463.192441 71.568 
+" clip-path="url(#pa314747c88)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mb9ce96d58b" x="66.098268" y="71.568" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: end" x="61.898268" y="74.151469" transform="rotate(-0 61.898268 74.151469)">50%</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10">
+      <path d="M 66.098268 33.806885 
+L 463.192441 33.806885 
+" clip-path="url(#pa314747c88)" style="fill: none; stroke: #e8e8e8; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mb9ce96d58b" x="66.098268" y="33.806885" style="fill: #222222; stroke: #222222; stroke-width: 0.55"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="fill: #222222; font: 6.8px 'DejaVu Sans'; text-anchor: end" x="61.898268" y="36.390354" transform="rotate(-0 61.898268 36.390354)">100%</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="fill: #222222; font: 7px 'DejaVu Sans'; text-anchor: middle" x="39.001924" y="71.568" transform="rotate(-90 39.001924 71.568)">AI match probability</text>
+    </g>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mfff6a19d89" d="M 0 2 
+C 0.530406 2 1.03916 1.789267 1.414214 1.414214 
+C 1.789267 1.03916 2 0.530406 2 0 
+C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214 
+C 1.03916 -1.789267 0.530406 -2 0 -2 
+C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214 
+C -1.789267 -1.03916 -2 -0.530406 -2 0 
+C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214 
+C -1.03916 1.789267 -0.530406 2 0 2 
+z
+" style="stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+    </defs>
+    <g clip-path="url(#pa314747c88)">
+     <use xlink:href="#mfff6a19d89" x="96.584506" y="41.333934" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="79.778421" y="67.691192" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="130.196675" y="51.554609" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="96.584506" y="109.329115" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="113.390591" y="34.939718" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="79.778421" y="109.329115" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="113.390591" y="37.457126" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="264.645354" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="163.808845" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="214.2271" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="180.61493" y="33.907581" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="130.196675" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="180.61493" y="78.012564" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="197.421015" y="48.030238" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="163.808845" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="231.033185" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="96.584506" y="87.528365" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="180.61493" y="84.960609" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="79.778421" y="89.668161" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="163.808845" y="78.893656" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="130.196675" y="64.745825" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="113.390591" y="52.561572" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+     <use xlink:href="#mfff6a19d89" x="147.00276" y="33.806885" style="fill: #08519c; fill-opacity: 0.74; stroke: #222222; stroke-opacity: 0.74; stroke-width: 0.2"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 66.098268 114.91776 
+L 66.098268 28.21824 
+" style="fill: none; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 66.098268 114.91776 
+L 463.192441 114.91776 
+" style="fill: none; stroke: #222222; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="fill: #222222; font: 700 9px 'DejaVu Sans'; text-anchor: start" x="32.79685" y="15.943961" transform="rotate(-0 32.79685 15.943961)">NCEMS    AI matches by the number of similar human proposals</text>
+  </g>
+  <g id="text_12">
+   <text style="fill: #606060; font: 6.8px 'DejaVu Sans'; text-anchor: end" x="471.770079" y="15.372055" transform="rotate(-0 471.770079 15.372055)">23 proposals</text>
+  </g>
+  <g id="text_13">
+   <text style="fill: #222222; font: 6.55px 'DejaVu Sans'; text-anchor: start" x="32.79685" y="153.327071" transform="rotate(-0 32.79685 153.327071)">Many neighbors</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #222222; font: 6.55px 'DejaVu Sans'; text-anchor: end" x="471.770079" y="153.327071" transform="rotate(-0 471.770079 153.327071)">74.4%  [74.4, 81.8]</text>
+  </g>
+  <g id="text_15">
+   <text style="fill: #222222; font: 6.55px 'DejaVu Sans'; text-anchor: start" x="32.79685" y="164.982431" transform="rotate(-0 32.79685 164.982431)">Middle third</text>
+  </g>
+  <g id="text_16">
+   <text style="fill: #222222; font: 6.55px 'DejaVu Sans'; text-anchor: end" x="471.770079" y="164.982431" transform="rotate(-0 471.770079 164.982431)">91.1%  [80.8, 91.1]</text>
+  </g>
+  <g id="text_17">
+   <text style="fill: #222222; font: 6.55px 'DejaVu Sans'; text-anchor: start" x="32.79685" y="176.637791" transform="rotate(-0 32.79685 176.637791)">Few neighbors</text>
+  </g>
+  <g id="text_18">
+   <text style="fill: #222222; font: 6.55px 'DejaVu Sans'; text-anchor: end" x="471.770079" y="176.637791" transform="rotate(-0 471.770079 176.637791)">39.3%  [39.3, 42.7]</text>
+  </g>
+  <g id="text_19">
+   <text style="fill: #222222; font: 6.45px 'DejaVu Sans'; text-anchor: middle" x="252.283465" y="190.514837" transform="rotate(-0 252.283465 190.514837)">Each dot represents a human proposal. The rows summarize thirds of each call ranked by number of neighbors.</text>
+  </g>
+  <g id="text_20">
+   <text style="fill: #404040; font: 6.2px 'DejaVu Sans'; text-anchor: middle" x="252.283465" y="199.442972" transform="rotate(-0 252.283465 199.442972)">NCEMS ranges reflect ties.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa314747c88">
+   <rect x="66.098268" y="28.21824" width="397.094173" height="86.69952"/>
+  </clipPath>
+ </defs>
+</svg>

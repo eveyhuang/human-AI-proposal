@@ -1,0 +1,3 @@
+PRIOR SCIENTIFIC PROPOSAL MEMORIES:
+{ORDERED_PREVIOUS_PROPOSALS}
+Generate exactly one new complete proposal that differs substantively from these previous proposals in its research question, approach, data/materials, or their scientific combination. Do not merely reword an earlier proposal. Do not rank, revise or critique earlier work. Maintain the same call scope, full proposal format and memory contract.

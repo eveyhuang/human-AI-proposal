@@ -1,0 +1,93 @@
+[
+  {
+    "name": "01_overall_diversity",
+    "group": "01_overall_diversity",
+    "caption": "Points give the exponentiated mean of call log ratios. Bars show 95% program-family bootstrap intervals. n counts contributing calls.\nProposal totals sum the matched size per source across calls. Review targets are human proposals with usable matched panels. The sequential row uses observed prefixes.",
+    "png": "01_overall_diversity.png",
+    "pdf": "01_overall_diversity.pdf"
+  },
+  {
+    "name": "02_call_consistency",
+    "group": "02_call_consistency",
+    "caption": "Each dot is a contributing call under BioLinkBERT. Vertical jitter only separates overlapping points.\nThe text counts calls below human parity out of the calls analyzed. Call identifiers and matched sizes are in the per-call effects table.",
+    "png": "02_call_consistency.png",
+    "pdf": "02_call_consistency.pdf"
+  },
+  {
+    "name": "03_component_diversity",
+    "group": "03_component_diversity",
+    "caption": "A spread ratio of 1 means human parity. Calls are equally weighted. Per group counts matched proposals on each side across calls.\nOn the right, targets counts human proposals with enough reviews addressing that component. Only substantive component text contributes.",
+    "png": "03_component_diversity.png",
+    "pdf": "03_component_diversity.pdf"
+  },
+  {
+    "name": "04_intervention_effects",
+    "group": "04_intervention_effects",
+    "caption": "Comparisons pair effects within the same call and use shared support. Focus-diverse review contrasts also pair target and slot availability.\nThe null effect ratio is 1. n counts calls. Proposal sample counts sum the size per matched group; review sample counts sum paired human-proposal targets.",
+    "png": "04_intervention_effects.png",
+    "pdf": "04_intervention_effects.pdf"
+  },
+  {
+    "name": "05_review_stance",
+    "group": "05_review_stance",
+    "caption": "Left panels show AI/human spread by stance on available panels. Right panels compare the two stance effects on shared reviews and targets.\nA positive contrast indicates less AI/human compression for weaknesses. Bars show 95% program-family bootstrap intervals.",
+    "png": "05_review_stance.png",
+    "pdf": "05_review_stance.pdf"
+  },
+  {
+    "name": "06_component_presence_attention",
+    "group": "06_component_presence_attention",
+    "caption": "Percentages average calls equally. Review percentages first average within human proposal targets. The legend shows contributing calls.\nA review can address several components. Available-proposal denominators vary across generation conditions.",
+    "png": "06_component_presence_attention.png",
+    "pdf": "06_component_presence_attention.pdf"
+  },
+  {
+    "name": "07_volume_average",
+    "group": "07_volume_average",
+    "caption": "All four curves use the same calls, weighted equally. Each call is scaled to its own full human richness and available output count.\nSequential curves follow observed prefixes. Lines interpolate saved checkpoints. At a given percentage, conditions can have different absolute proposal counts.",
+    "png": "07_volume_average.png",
+    "pdf": "07_volume_average.pdf"
+  },
+  {
+    "name": "08_properties_proposals",
+    "group": "08_properties_proposals",
+    "caption": "For all panels, farther right means greater evenness or reach for AI. Evenness flips the sign of AI−human Ripley excess.\nNeighborhood reach compares AI coverage of human items with a human leave-one-out benchmark. Error bars are 95% family-bootstrap intervals.",
+    "png": "08_properties_proposals.png",
+    "pdf": "08_properties_proposals.pdf"
+  },
+  {
+    "name": "08_properties_reviews",
+    "group": "08_properties_reviews",
+    "caption": "Evenness uses within-proposal review panels from all calls. Neighborhood reach uses only 81 targets in 5 calls with large panels.\nThe small-family exact sensitivity gives p = 0.125 for review reach. Error bars are 95% family-bootstrap intervals.",
+    "png": "08_properties_reviews.png",
+    "pdf": "08_properties_reviews.pdf"
+  },
+  {
+    "name": "09_geometric_screen",
+    "group": "09_geometric_screen",
+    "caption": "Farther left means the AI reference reaches fewer held-out human proposals. Each reference has equal size.\nA hit means a close neighbor under a threshold calibrated on separate human data. Bars show 95% program-family bootstrap intervals.",
+    "png": "09_geometric_screen.png",
+    "pdf": "09_geometric_screen.pdf"
+  },
+  {
+    "name": "12_pooled_reviews",
+    "group": "12_pooled_reviews",
+    "caption": "Within each call, human and AI review pools cover the same proposals with equal review counts per proposal.\nVariation between proposals contributes to this result. Intervals resample program families linked by reviewer overlap.",
+    "png": "12_pooled_reviews.png",
+    "pdf": "12_pooled_reviews.pdf"
+  },
+  {
+    "name": "10_primary_endpoints",
+    "group": "10_primary_endpoints",
+    "caption": "Proposal tests use the native-complete P01 calls with whole abstracts. Review spread uses matched, available panels within the human targets.\nThe three-test Holm correction and reviewer-overlap sensitivity are reported in the primary-test table.",
+    "png": "10_primary_endpoints.png",
+    "pdf": "10_primary_endpoints.pdf"
+  },
+  {
+    "name": "11_sequential_support",
+    "group": "11_sequential_support",
+    "caption": "Both rows use within-call matching against human proposals. The complete-chain row selects calls with all planned P03 proposals available.\nEach row shows its own contributing-call and matched-proposal counts.",
+    "png": "11_sequential_support.png",
+    "pdf": "11_sequential_support.pdf"
+  }
+]

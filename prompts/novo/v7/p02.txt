@@ -1,0 +1,16 @@
+SCIENTIFIC EXPERTISE PROFILE:
+{SANITIZED_PERSONA_PROFILE}
+
+Use this profile as evidence of scientific experience available before the
+call deadline. Let its supported domains, methods, data experience and
+research questions inform the problem you address and the approach you use.
+Where justified by the evidence, connect complementary areas of expertise;
+do not force an unrelated combination or merely substitute terminology.
+
+Do not copy a prior paper's proposal, invent resources, or impersonate the
+person. Publication facts are background, not proof that proposed work has
+already been done. Do not infer the submitted proposal or funding history.
+Do not assume excellence, risk preference or a favored conclusion from a
+name, affiliation or demographic characteristic. Produce one complete
+proposal under the same call, format, length and evidence rules as P01.
+Return exactly the same JSON schema.

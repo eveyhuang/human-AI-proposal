@@ -1,0 +1,9 @@
+Evaluate this proposal under the supplied call using only the admissible
+information. For each applicable rubric dimension, provide its anchored
+score, a short evidence-based reason, and confidence. Distinguish scientific
+weakness from unavailable dossier information. Mark inapplicable or unrateable
+dimensions explicitly rather than assigning a default middle score.
+Evaluate novelty relative to relevant prior knowledge, explaining the basis
+and limits of that judgment. Do not infer quality from writing polish alone.
+Provide overall merit only if the supplied rubric supports it, and disclose
+any conflict or prior familiarity. Complete the rating independently.

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="375.346856pt" viewBox="0 0 628.2 375.346856" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-09T10:33:09.740039</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 375.346856 
+L 628.2 375.346856 
+L 628.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 25.614 134.633576 
+L 277.272 134.633576 
+Q 284.6376 134.633576 284.6376 130.309256 
+L 284.6376 43.822856 
+Q 284.6376 39.498536 277.272 39.498536 
+L 25.614 39.498536 
+Q 18.2484 39.498536 18.2484 43.822856 
+L 18.2484 130.309256 
+Q 18.2484 134.633576 25.614 134.633576 
+z
+" clip-path="url(#paf677f508d)" style="fill: #ce3654; fill-opacity: 0.062745; stroke: #ce3654; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 350.928 134.633576 
+L 602.586 134.633576 
+Q 609.9516 134.633576 609.9516 130.309256 
+L 609.9516 43.822856 
+Q 609.9516 39.498536 602.586 39.498536 
+L 350.928 39.498536 
+Q 343.5624 39.498536 343.5624 43.822856 
+L 343.5624 130.309256 
+Q 343.5624 134.633576 350.928 134.633576 
+z
+" clip-path="url(#paf677f508d)" style="fill: #ce3654; fill-opacity: 0.062745; stroke: #ce3654; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 25.614 267.966776 
+L 277.272 267.966776 
+Q 284.6376 267.966776 284.6376 263.642456 
+L 284.6376 159.138056 
+Q 284.6376 154.813736 277.272 154.813736 
+L 25.614 154.813736 
+Q 18.2484 154.813736 18.2484 159.138056 
+L 18.2484 263.642456 
+Q 18.2484 267.966776 25.614 267.966776 
+z
+" clip-path="url(#paf677f508d)" style="fill: #357bbb; fill-opacity: 0.062745; stroke: #357bbb; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 350.928 267.966776 
+L 602.586 267.966776 
+Q 609.9516 267.966776 609.9516 263.642456 
+L 609.9516 159.138056 
+Q 609.9516 154.813736 602.586 154.813736 
+L 350.928 154.813736 
+Q 343.5624 154.813736 343.5624 159.138056 
+L 343.5624 263.642456 
+Q 343.5624 267.966776 350.928 267.966776 
+z
+" clip-path="url(#paf677f508d)" style="fill: #357bbb; fill-opacity: 0.062745; stroke: #357bbb; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 25.614 367.065776 
+L 602.586 367.065776 
+Q 609.9516 367.065776 609.9516 362.741456 
+L 609.9516 288.867656 
+Q 609.9516 284.543336 602.586 284.543336 
+L 25.614 284.543336 
+Q 18.2484 284.543336 18.2484 288.867656 
+L 18.2484 362.741456 
+Q 18.2484 367.065776 25.614 367.065776 
+z
+" clip-path="url(#paf677f508d)" style="fill: #555555; fill-opacity: 0.062745; stroke: #555555; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="160.65" y="18.597656" transform="rotate(-0 160.65 18.597656)">GENERATION</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 700 15px 'DejaVu Sans'; text-anchor: middle" x="473.688" y="18.597656" transform="rotate(-0 473.688 18.597656)">REVIEW / GATEKEEPING</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #ce3654; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="37.89" y="65.553581" transform="rotate(-0 37.89 65.553581)">Human proposals</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 85.655494)">23 proposals · one pooled call</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 99.512759)">Two cohorts; identical call instructions</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #ce3654; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="363.204" y="65.553581" transform="rotate(-0 363.204 65.553581)">Human review panels</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(363.204 85.655494)">85 reviews of the same 23 human proposals</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(363.204 99.512759)">2–5 reviews per target; scores kept separate</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #357bbb; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="37.89" y="180.868781" transform="rotate(-0 37.89 180.868781)">Pooled AI proposals</text>
+   </g>
+   <g id="text_8">
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 200.970694)">GPT + Claude + Gemini within each condition</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 214.827959)">Independent: 68 · Sequential: 50 · Persona: 60</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 228.685225)">1,000 draws of 23 proposals per condition</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 242.542491)">No replacement within a draw</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #357bbb; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="363.204" y="180.868781" transform="rotate(-0 363.204 180.868781)">Pooled AI reviews</text>
+   </g>
+   <g id="text_10">
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(363.204 200.970694)">Pool models within each target and condition</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(363.204 214.827959)">Independent · Focus-diverse · Persona</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(363.204 228.685225)">Enumerate every human-size AI panel</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(363.204 242.542491)">Average within target, then compare targets</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 288.475611 87.066056 
+Q 315.634311 87.066056 341.11596 87.066056 
+" style="fill: none; stroke: #ce3654; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 337.11596 85.066056 
+L 341.11596 87.066056 
+L 337.11596 89.066056 
+" style="fill: none; stroke: #ce3654; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 287.991584 124.410737 
+Q 315.633318 148.326234 342.0068 171.144445 
+" style="fill: none; stroke: #ce3654; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 340.290431 167.014786 
+L 342.0068 171.144445 
+L 337.673252 170.039744 
+" style="fill: none; stroke: #ce3654; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #555555; font: 700 12px 'DejaVu Sans'; text-anchor: start" x="37.89" y="310.598381" transform="rotate(-0 37.89 310.598381)">Shared measurement</text>
+   </g>
+   <g id="text_12">
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 330.700294)">Scientific abstracts, proposal components, and substantive review appraisals.</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 344.557559)">SPECTER2 primary; BioLinkBERT robustness. Same sampled IDs across encoders.</text>
+    <text style="font: 10px 'DejaVu Sans'" transform="translate(37.89 358.414825)">Archived literature-region labels; encoder-specific nearest-article retrieval.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paf677f508d">
+   <rect x="7.2" y="7.786856" width="613.8" height="360.36"/>
+  </clipPath>
+ </defs>
+</svg>

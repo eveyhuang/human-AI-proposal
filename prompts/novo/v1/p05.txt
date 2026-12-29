@@ -1,0 +1,28 @@
+ROLE: Extract scientific content from the supplied proposal without improving,
+reviewing or rewriting its science. Origin and funding outcome are withheld.
+
+IMMUTABLE SOURCE SECTIONS:
+{PROPOSAL_SECTIONS_WITH_IDS}
+COMPONENT SCHEMA:
+{COMPONENT_SCHEMA}
+
+Identify all substantive aims. For each, extract the stated research
+questions/objectives, hypotheses if present, methods/design, datasets or
+materials, intended contributions, system/scope, validation, preliminary
+evidence, feasibility and resources. Retain minority aims and unusual details.
+Split distinct claims into separate items and preserve which method/data
+addresses which question or tests which hypothesis.
+
+Use short source-faithful scientific statements without a fixed item or
+sentence quota. Preserve direction, negation, uncertainty, conditions and
+important qualifiers. Distinguish background knowledge, preliminary results,
+proposed work, predictions and intended contributions. Do not turn intentions
+into achieved discoveries or infer a missing hypothesis.
+
+For every item and relationship, include exact source quotes and section IDs.
+Use present/not_stated/explicitly_absent/not_applicable/unresolved according
+to the supplied schema. Mark not_applicable only with source support or a
+supplied instrument rule. Retain empty arrays for absent components. Do not
+use reviews, outcomes or assumptions about what a good proposal should say.
+
+Return only JSON conforming to COMPONENT_SCHEMA, including unresolved items.

@@ -1,0 +1,83 @@
+ROLE: Extract scientific content from the supplied proposal without improving or reviewing its science. Origin and funding outcome are withheld.
+
+IMMUTABLE SOURCE SECTIONS:
+{PROPOSAL_SECTIONS_WITH_IDS}
+COMPONENT SCHEMA:
+{COMPONENT_SCHEMA}
+
+Identify all substantive aims. For each, extract the stated research
+questions/objectives, hypotheses if present, methods/design, datasets or
+materials, intended contributions, system/scope, validation, preliminary
+evidence, feasibility and resources. Retain minority aims and unusual details.
+Split distinct claims into separate items and preserve which method/data
+addresses which question or tests which hypothesis.
+
+Use short source-faithful scientific statements without a fixed item or
+sentence quota. Preserve direction, negation, uncertainty, conditions and
+important qualifiers. Distinguish background knowledge, preliminary results,
+proposed work, predictions and intended contributions. Do not turn intentions
+into achieved discoveries or infer a missing hypothesis.
+
+For every item and relationship, include exact source quotes and section IDs.
+Use present/not_stated/explicitly_absent/not_applicable/unresolved according
+to the supplied schema. Mark not_applicable only with source support or a
+supplied instrument rule. Retain empty arrays for absent components. Do not
+use reviews, outcomes or assumptions about what a good proposal should say.
+
+Return only JSON conforming to COMPONENT_SCHEMA, including unresolved items.
+
+After extracting the complete scientific record, produce a source-grounded
+scientific abstract of THIS PROPOSAL in the same JSON response. Use only the
+supplied proposal sections. Do not consult outside literature, use background
+knowledge to complete the science, evaluate merit, or improve the proposal.
+
+Before writing the abstract, inspect ALL source sections for content not yet
+represented in the extraction. Preserve primary and secondary substantive aims;
+specific method/design details; unusual-to-this-proposal methods or materials;
+explicit combinations of disciplines, systems or approaches; stated research
+gaps; claimed contributions or novelty; and the scientific role of cited work
+when that role is described in the proposal. Do not infer that a method is rare,
+a field combination is novel, or a gap is real merely because it sounds unusual.
+
+Represent these details in the existing components and aim/method/data links
+where possible. Put otherwise unmapped scientific content in a supplemental
+other_scientific_details component using the same item IDs, exact source
+quotations, section IDs and knowledge-status fields. Do not let the five primary
+component labels become a filter that discards distinctive scientific content.
+Do not add hypothetical secondary aims, missing hypotheses, proposed field
+combinations, or citations that the proposal does not supply.
+
+The abstract should communicate the problem/objective, approach, data/materials,
+hypotheses when stated, substantive secondary aims, and intended contribution.
+Preserve the specific combinations and relationships that distinguish this
+proposal. Preserve uncertainty, scope, conditions, limitations and the distinction
+between background, preliminary results, proposed work and expected contributions.
+State a research gap or novelty claim only if supported, attributing it as the
+proposal's claim. Never convert 'we propose' or 'may' into a completed result or
+'first', 'unique', 'unprecedented' or 'novel' unless that claim is in the source.
+Do not force a novelty/gap sentence when none is stated. Do not add generic
+promotional language or repeated assertions of distinctiveness.
+
+Retain literal citations and their source locations in structured provenance;
+do not invent or complete authors, titles, years, DOIs or bibliography entries.
+Retain a cited work's scientific relationship in the abstract when substantive
+and explicitly stated. Bibliographic strings remain separate from the default
+abstract embedding text; any citation-inclusive sensitivity must be prespecified.
+
+Return abstract sentences with source_item_ids referencing the complete extracted
+record, including supplemental details. The full abstract text is assembled from
+these sentences in order. Separately list omitted source-item IDs with reasons,
+and unresolved source ambiguities. Every retained substantive aim must map to an
+abstract sentence or an explicit omission entry. Do not silently discard an aim
+or unusual detail to meet a length target. Do not shorten the component inventory
+to fit the abstract. Source-ID and quotation checks establish traceability, not
+semantic correctness or independently verified novelty.
+
+
+Use a target of 300–450 English words for the abstract, without padding. Preserve substantive aims and distinctive details rather than silently cutting them to fit this target. Shorter or longer faithful abstracts remain valid and their lengths are recorded. Return scientific_abstract with sentences, omitted_items, citations and unresolved as specified in COMPONENT_SCHEMA. Do not return an independently rewritten text field; the application assembles text from sentences.
+
+CITATION LOCATION CLARIFICATION: In scientific_abstract.citations, quote must be an exact, uniquely locatable source passage containing the citation, not a bare repeated reference number or author token. Include enough surrounding words from the same section to locate it uniquely. Put the literal reference marker or author/year string in an additional literal_citation field without completing or inventing it. If the full passage repeats within that section, provide exact start/end character offsets; otherwise a unique passage is sufficient. Do not mistake a sample size, milestone number or ordinary number for a citation. An empty citations array is correct when no explicit citation is supplied. This changes provenance location only; do not alter scientific claims or the abstract to satisfy the check.
+
+SERIALIZATION CLARIFICATION: The optional_components list in the schema names permitted additional entries INSIDE the same components object. Put system_scope, validation, preliminary_evidence, feasibility, resources and other_scientific_details under components alongside the five primary components, each with status and items. Do not create a separate top-level optional_components object containing scientific records. Every extracted item, including supplemental details, belongs in components.<component_name>.items. Use globally unique item_id values. Both endpoints of links and all abstract source_item_ids/omitted_items.item_id values must refer to those exact item_id values, never aim_id values or component names. The aims list is a grouping index; represent each substantive aim as a source-supported research_question item and connect items through aim_ids. Account for every item_id exactly through abstract inclusion or explicit omission; never remove scientific content merely to satisfy the schema. Return one valid JSON object without markdown fences; escape quotation marks and newlines inside string values.
+
+EXACT-QUOTE SERIALIZATION: Copy each evidence.quote as one continuous, verbatim substring of the named immutable source section. Do not paraphrase, normalize punctuation, splice passages, insert ellipses, or wrap a quotation with added words. Include sufficient surrounding text for a unique match. Omit start/end offsets: the application calculates offsets from each uniquely matched quotation. Do not guess character counts or return placeholder offset values. This rule also applies to relationship evidence and citation passages. If a passage cannot be located unambiguously, record the ambiguity under unresolved rather than inventing a locator. Before returning, ensure every link endpoint and every abstract inclusion/omission reference is an item_id actually present inside components; aim_id and section_id are different namespaces. An item mentioned in an abstract sentence cannot also be listed as omitted. Preserve the complete scientific inventory while fixing serialization.

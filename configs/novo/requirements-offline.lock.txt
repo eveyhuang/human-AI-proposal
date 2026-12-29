@@ -1,0 +1,19 @@
+# Tested offline environment: CPython 3.13.2, macOS arm64, 2026-11-19.
+# Does not install provider SDKs or embedding weights; pin those after their pilot.
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.68.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.3
+pandas==3.1.1
+pillow==13.0.0
+pyarrow==26.0.1
+pyparsing==3.3.3
+python-dateutil==4.0.0
+PyYAML==6.0.3
+scipy==1.18.1
+tzdata==2026.6
+
+json-repair==0.64.9

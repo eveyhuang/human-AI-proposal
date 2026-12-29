@@ -1,0 +1,1 @@
+Full P05 abstracts; joint complete-linkage partition at each threshold. Threshold sensitivity is not semantic calibration. Bands are subsampling ranges, not confidence intervals.

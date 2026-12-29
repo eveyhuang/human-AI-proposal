@@ -1,0 +1,182 @@
+{
+  "schema_version": "novo_prompt_manifest_v1",
+  "source": "docs/plans/analysis_plan_NOVO.md",
+  "source_hash": "d00c42c2b87b85038d2b40eb62b85ead22c779c790e1cfb0741f1f9cb270c9a3",
+  "templates": {
+    "P00": {
+      "title": "Build the call packet",
+      "version": "v1",
+      "status": "active",
+      "references": [],
+      "file": "p00.txt",
+      "sha256": "e3e8709699b441e59d76edf45e06a29ae495f9fcb7e1de37e3931b9465ba0734",
+      "variables": [
+        "CALL_SOURCE_SECTIONS"
+      ]
+    },
+    "P01": {
+      "title": "Independent full-proposal generation in one pass",
+      "version": "v2",
+      "status": "active",
+      "references": [
+        "https://aclanthology.org/2025.naacl-long.342/"
+      ],
+      "file": "p01.txt",
+      "sha256": "174427c3df7a848a5c2a007e67b5e2eba638ae101fc05ba5e1e1f2e1923f5a47",
+      "variables": [
+        "BACKGROUND_PACKET_OR_EMPTY",
+        "CALL_PACKET",
+        "OUTPUT_LANGUAGE",
+        "PROPOSAL_FORMAT_AND_LENGTH_RULES"
+      ]
+    },
+    "P02": {
+      "title": "Persona full-proposal generation in one pass",
+      "version": "v2",
+      "status": "active",
+      "references": [
+        "https://journals.sagepub.com/doi/10.1177/10591478261474243"
+      ],
+      "file": "p02.txt",
+      "sha256": "aa7acfc14ae23c36f7a1f509162d63b89c92d896ef1a114cf86576cea12c8f88",
+      "variables": [
+        "SANITIZED_PERSONA_PROFILE"
+      ],
+      "base": "P01"
+    },
+    "P03": {
+      "title": "Sequential differentiated full-proposal generation",
+      "version": "v2",
+      "status": "active",
+      "references": [
+        "https://doi.org/10.1287/orsc.2023.18430"
+      ],
+      "file": "p03.txt",
+      "sha256": "c645698255e7452c55d430d371b96663125c78a00d27d3ec84bc8ce8009635e3",
+      "variables": [
+        "ORDERED_PREVIOUS_PROPOSALS"
+      ],
+      "base": "P01"
+    },
+    "P04": {
+      "title": "Retired expansion prompt",
+      "version": "v1",
+      "status": "retired",
+      "references": []
+    },
+    "P05": {
+      "title": "Source-grounded proposal-component extraction",
+      "version": "v4",
+      "status": "active",
+      "references": [],
+      "file": "p05.txt",
+      "sha256": "cafb677f820cf5f7e15f64df5beb60e7811e91127c84de51b6f1a1df78e40463",
+      "variables": [
+        "COMPONENT_SCHEMA",
+        "PROPOSAL_SECTIONS_WITH_IDS"
+      ]
+    },
+    "P06": {
+      "title": "Verify extraction and reconcile components",
+      "version": "v1",
+      "status": "retired",
+      "references": [],
+      "file": "p06.txt",
+      "sha256": "771063336fd243d9f77c5474263dde692426f59f1a064eb922e6e2d939629c32",
+      "variables": [
+        "COMPONENT_RECORD",
+        "PROPOSAL_SECTIONS_WITH_IDS"
+      ]
+    },
+    "P07": {
+      "title": "Neutral rephrasing of verified components",
+      "version": "v1",
+      "status": "active",
+      "references": [],
+      "file": "p07.txt",
+      "sha256": "5f476f082d8ae96a0fe7ee45edb3f3b5650660f3a55ddc1f182889c462394b95",
+      "variables": [
+        "COMPONENT_OR_WHOLE",
+        "VERIFIED_COMPONENT_RECORD"
+      ]
+    },
+    "P08": {
+      "title": "Independent review generation",
+      "version": "v2",
+      "status": "active",
+      "references": [],
+      "file": "p08.txt",
+      "sha256": "6478f13080b941a4d3d82c0609f072b181480da5543b852670837d5cfc33131c",
+      "variables": [
+        "CALL_PACKET",
+        "PROPOSAL_DOSSIER",
+        "REVIEW_FORMAT_POLICY"
+      ]
+    },
+    "P09": {
+      "title": "Expertise-persona review generation",
+      "version": "v2",
+      "status": "active",
+      "references": [],
+      "file": "p09.txt",
+      "sha256": "51cd632116de4a2a44de167360238ed7e81aa57fb3a7a080d03054de4ae46672",
+      "variables": [
+        "SANITIZED_REVIEWER_PROFILE"
+      ],
+      "base": "P08"
+    },
+    "P10": {
+      "title": "Extract and map review appraisals",
+      "version": "v1",
+      "status": "active",
+      "references": [],
+      "file": "p10.txt",
+      "sha256": "462cdb3c7f533a34c5048547c2d4cc062cbcfba91c3d351811f1cc9c68b08aa2",
+      "variables": [
+        "PROPOSAL_RECORD_AND_SOURCE",
+        "REVIEW_SECTIONS"
+      ]
+    },
+    "P11": {
+      "title": "Retired component-guided generation prompt",
+      "version": "v1",
+      "status": "retired",
+      "references": []
+    },
+    "P12": {
+      "title": "Scientific matching for coverage screening",
+      "version": "v1",
+      "status": "active",
+      "references": [],
+      "file": "p12.txt",
+      "sha256": "f6aded61d9418191cbbf922122a8bdb34191ca1bb664a6c6aa9b36932e5f838e",
+      "variables": [
+        "CANDIDATE_RECORD",
+        "TARGET_RECORD"
+      ]
+    },
+    "P13": {
+      "title": "Deliberately varied review-focus panels",
+      "version": "v2",
+      "status": "active",
+      "references": [],
+      "file": "p13.txt",
+      "sha256": "8ad75aa65da7429c4dc4cb5bdd9c65e7724ecc3fc59e9aee61d661574af43251",
+      "variables": [
+        "FOCUS_NAME_AND_OPERATIONAL_DEFINITION"
+      ],
+      "base": "P08"
+    },
+    "P14": {
+      "title": "Blinded human proposal-quality rating form",
+      "version": "v1",
+      "status": "human_form",
+      "references": [],
+      "file": "p14.txt",
+      "sha256": "1f41b43bdcf491af6eefe01dd1a5488b79c441d96e1f769fd1efd3c97d736a77",
+      "variables": []
+    }
+  },
+  "revision_note": "User-authorized scope/format correction; no missing-credential boilerplate in scientific text; natural narrative organization. See docs/plans/pilot_prompt_revision_NOVO.md.",
+  "workflow_note": "P05 citation disambiguation after technical validation failures; same scientific content/abstract design. Other prompts unchanged."
+}

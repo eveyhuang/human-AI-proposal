@@ -1,0 +1,1 @@
+Exact without-replacement rarefaction of fixed cluster memberships. Horizontal line is human richness at n=23. Curves stop at observed pool size, with no extrapolation. Matching richness does not imply covering the same human concepts.

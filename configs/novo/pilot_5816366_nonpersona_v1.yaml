@@ -1,0 +1,960 @@
+{
+  "schema_version": "novo_run_v1",
+  "study": "NOVO",
+  "phase": "development",
+  "analysis_version": "pilot_5816366_v1",
+  "run_id": "novo_5816366_nonpersona_smoke_v1",
+  "source_root": "data/NOVO-data/included-research_projects_investigator",
+  "prepared_root": "data/NOVO-data/prepared",
+  "output_root": "data/NOVO-data/generated",
+  "results_root": "results-NOVO",
+  "prompt_root": "prompts/novo/v1",
+  "models": [
+    "gpt-6.2-astra",
+    "gemini-4-carbon",
+    "claude-fable-5-2"
+  ],
+  "proposal_conditions": [
+    "G-independent",
+    "G-persona",
+    "G-sequential-different"
+  ],
+  "review_conditions": [
+    "R-independent",
+    "R-persona",
+    "R-focus-diverse"
+  ],
+  "eligibility_policy": "data/NOVO-data/prepared/pilot_5816366_sources/eligibility_policy.json",
+  "call_packet_manifest": "data/NOVO-data/prepared/pilot_5816366_sources/call_packet.json",
+  "call_split_manifest": "data/NOVO-data/prepared/pilot_5816366_sources/call_split.json",
+  "replicate_count": 1,
+  "provider_settings": {
+    "gpt-6.2-astra": {
+      "max_output_tokens": 8192,
+      "reasoning_effort": "medium"
+    },
+    "gemini-4-carbon": {
+      "max_output_tokens": 8192,
+      "thinking_level": "medium"
+    },
+    "claude-fable-5-2": {
+      "max_output_tokens": 8192,
+      "effort": "medium"
+    }
+  },
+  "runtime": {
+    "max_attempts_per_job": 2,
+    "per_attempt_timeout_seconds": 240,
+    "ambiguous_outcome_policy": "hold",
+    "provider_concurrency": {
+      "openai": 2,
+      "google": 2,
+      "anthropic": 2
+    },
+    "budget_policy": {
+      "max_jobs": 36,
+      "max_submissions": 72,
+      "token_budget": 1000000,
+      "timeout_seconds": 1800
+    }
+  },
+  "analysis": {
+    "primary_representation": "verified_neutral"
+  },
+  "source_files": [
+    "data/NOVO-data/included-research_projects_investigator/2019_28_5816366.json"
+  ],
+  "enabled_proposal_conditions": [
+    "G-independent",
+    "G-sequential-different"
+  ],
+  "enabled_review_conditions": [
+    "R-independent",
+    "R-focus-diverse"
+  ],
+  "source_manifest": "data/NOVO-data/prepared/pilot_5816366_sources/pilot_manifest.json",
+  "pilot_dispatch": {
+    "proposal_slot_cap": 3,
+    "review_target_ids": [
+      "novo:proposal:1187693"
+    ],
+    "selection_rule": "lowest stable proposal ID, independent of score/funding/scientific merit"
+  },
+  "provider_readiness": {
+    "gpt-6.2-astra": {
+      "account_access_verified": false,
+      "metadata_access_verified": true,
+      "context_window_tokens": 922000,
+      "max_serialized_proposal_bytes": 10000,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    },
+    "gemini-4-carbon": {
+      "account_access_verified": false,
+      "metadata_access_verified": true,
+      "context_window_tokens": 1048576,
+      "max_serialized_proposal_bytes": 10000,
+      "source": "https://aistudio.google.com/docs/models/gemini-4-carbon"
+    },
+    "claude-fable-5-2": {
+      "account_access_verified": false,
+      "metadata_access_verified": true,
+      "context_window_tokens": 1000000,
+      "max_serialized_proposal_bytes": 10000,
+      "source": "https://platform.claude.com/docs/en/models/fable-5-2/overview"
+    }
+  },
+  "review_format_policy": "Write the substantive assessment in English, approximately 40-80 words, with strengths, limitations and uncertainty as warranted; this is a shared development length policy. Provide a brief rationale for each official criterion. Numeric scale/anchors are unverified: all criterion scores and overall_score must be null, with reasons. Do not infer unavailable CVs, figures, complete IP documents or attachments.",
+  "pilot_limitations": [
+    "Development smoke test; not a matched-count diversity result.",
+    "Current model knowledge is not restricted to the 2019 deadline.",
+    "Only title, brief and project text supplied to AI reviewers; historical reviewers may have seen additional CVs/figures/budgets.",
+    "No numeric score inference without independently verified anchors.",
+    "No human expert validation is claimed."
+  ],
+  "review_focus_catalog": {
+    "5816366": {
+      "checked": true,
+      "validation_scope": "development applicability audit",
+      "focuses": {
+        "novelty": "Novelty relative to relevant prior scientific knowledge.",
+        "feasibility": "Feasibility of the proposed methods, resources and schedule.",
+        "domain_concern": "Commercial translation and the scientific/IP assumptions supporting a life-science proof of concept; do not invent legal evidence.",
+        "measurement_validity": "Validity and reliability of proposed measurement and inference.",
+        "risk_benefit": "Scientific risk and potential benefits under the call."
+      },
+      "allow_repeats": false
+    }
+  },
+  "review_focus_assignments": [
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187693",
+      "slot_id": 1,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187693",
+      "slot_id": 2,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187693",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187882",
+      "slot_id": 1,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187882",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187882",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187925",
+      "slot_id": 1,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187925",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1187925",
+      "slot_id": 3,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188013",
+      "slot_id": 1,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188013",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188013",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188015",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188015",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188015",
+      "slot_id": 3,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188038",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188038",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188038",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188066",
+      "slot_id": 1,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188066",
+      "slot_id": 2,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188066",
+      "slot_id": 3,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188075",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188075",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188075",
+      "slot_id": 3,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188181",
+      "slot_id": 1,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188181",
+      "slot_id": 2,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188212",
+      "slot_id": 1,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188212",
+      "slot_id": 2,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188212",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188257",
+      "slot_id": 1,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188257",
+      "slot_id": 2,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188257",
+      "slot_id": 3,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188274",
+      "slot_id": 1,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188274",
+      "slot_id": 2,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188274",
+      "slot_id": 3,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188301",
+      "slot_id": 1,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188301",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188301",
+      "slot_id": 3,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188334",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188334",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188334",
+      "slot_id": 3,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188399",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188399",
+      "slot_id": 2,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188399",
+      "slot_id": 3,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188415",
+      "slot_id": 1,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188415",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188415",
+      "slot_id": 3,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188441",
+      "slot_id": 1,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188441",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188441",
+      "slot_id": 3,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188471",
+      "slot_id": 1,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188471",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188471",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188502",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188502",
+      "slot_id": 2,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188502",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188531",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188531",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188531",
+      "slot_id": 3,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188537",
+      "slot_id": 1,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188537",
+      "slot_id": 2,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188537",
+      "slot_id": 3,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188556",
+      "slot_id": 1,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188556",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188556",
+      "slot_id": 3,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188560",
+      "slot_id": 1,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188560",
+      "slot_id": 2,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188560",
+      "slot_id": 3,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188562",
+      "slot_id": 1,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188562",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188562",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188583",
+      "slot_id": 1,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188583",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188583",
+      "slot_id": 3,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188585",
+      "slot_id": 1,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188585",
+      "slot_id": 2,
+      "focus_id": "domain_concern",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188585",
+      "slot_id": 3,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188590",
+      "slot_id": 1,
+      "focus_id": "feasibility",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188590",
+      "slot_id": 2,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188590",
+      "slot_id": 3,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188592",
+      "slot_id": 1,
+      "focus_id": "risk_benefit",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188592",
+      "slot_id": 2,
+      "focus_id": "measurement_validity",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    },
+    {
+      "schema_version": "novo_focus_assignment_v1",
+      "call_id": "5816366",
+      "proposal_uid": "novo:proposal:1188592",
+      "slot_id": 3,
+      "focus_id": "novelty",
+      "seed": 5816366,
+      "algorithm_version": "balanced_least_used_v1",
+      "catalog_hash": "41ed9d85c8ce20cfc1d2cf82a81137c74d1a3829b9c5954377db4bacdf160634"
+    }
+  ]
+}

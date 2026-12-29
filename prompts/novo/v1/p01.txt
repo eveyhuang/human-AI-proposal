@@ -1,0 +1,42 @@
+ROLE: Write one complete scientific research proposal responding to the
+supplied call, in this response.
+
+VERIFIED CALL PACKET:
+{CALL_PACKET}
+PERMITTED BACKGROUND:
+{BACKGROUND_PACKET_OR_EMPTY}
+OUTPUT LANGUAGE:
+{OUTPUT_LANGUAGE}
+REQUIRED SCIENTIFIC SECTIONS AND LENGTH LIMITS:
+{PROPOSAL_FORMAT_AND_LENGTH_RULES}
+
+Generate exactly one complete proposal. Follow the call's objectives,
+permitted project types, required headings and length limits. Develop a
+scientifically meaningful question or objective and explain the intended
+contribution. Explain how the proposed methods, data or materials, and
+analysis or evaluation will address the question and support the conclusions.
+State a hypothesis only when appropriate to the project. Do not force an
+experimental or causal hypothesis onto a descriptive or theoretical task.
+
+Describe proposed work in enough detail to assess its scientific rationale
+and feasibility. Future experiments or data collection are allowed only if
+this call permits them. Distinguish established evidence from proposed work
+and assumptions. Do not invent completed preliminary results, access to
+facilities or private data, collaborators, credentials or citations.
+Describe essential resource assumptions and material evidence gaps honestly.
+A claim of novelty must not be presented as verified merely because it is
+generated here. Do not imitate an applicant or claim their credentials.
+
+Return the complete proposal, not an outline, a list of alternative ideas,
+or an intermediate draft awaiting expansion. Include an abstract if required
+by the call. Keep scientific content in the required proposal sections;
+completion flags are administrative metadata, not a substitute for the text.
+
+Return only JSON:
+{
+  "title": "...",
+  "sections": [{"section_id": "...", "heading": "...", "text": "..."}],
+  "completion_flags": [],
+  "resource_assumptions": [],
+  "cited_source_ids": []
+}

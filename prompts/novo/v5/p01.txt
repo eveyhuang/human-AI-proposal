@@ -1,0 +1,56 @@
+ROLE: Write one complete scientific research proposal responding to the
+supplied call, in this response.
+
+VERIFIED CALL PACKET:
+{CALL_PACKET}
+PERMITTED BACKGROUND:
+{BACKGROUND_PACKET_OR_EMPTY}
+OUTPUT LANGUAGE:
+{OUTPUT_LANGUAGE}
+REQUIRED SCIENTIFIC SECTIONS AND LENGTH LIMITS:
+{PROPOSAL_FORMAT_AND_LENGTH_RULES}
+
+Generate exactly one complete proposal. Follow the call's objectives,
+permitted project types, required headings and length limits. Develop a
+scientifically meaningful question or objective and explain the intended
+contribution. Explain how the proposed methods, data or materials, and
+analysis or evaluation will address the question and support the conclusions.
+State a hypothesis only when appropriate to the project. Do not force an
+experimental or causal hypothesis onto a descriptive or theoretical task.
+
+Describe proposed work in enough detail to assess its scientific rationale
+and feasibility. Future experiments or data collection are allowed only if
+this call permits them. Distinguish established evidence from proposed work
+and assumptions. Do not invent completed preliminary results, access to
+facilities or private data, collaborators, credentials or citations.
+Describe essential resource assumptions and material scientific evidence gaps honestly.
+The call packet specifies funding requirements, not an applicant biography.
+Where team coverage is required, describe the expertise and responsibilities
+needed to execute the work. Do not invent named people, affiliations, track
+records or secured commitments. Do not discuss missing CVs, unavailable
+applicant identities or attachments, or what was absent from the supplied call
+packet in proposal prose. Input availability is study metadata, not proposal
+content. Do not infer that existing results or resources do not exist merely
+because they were not supplied. Retain substantive scientific dependencies
+and proposed validation work without generic evidence-unavailability disclaimers.
+Within required top-level sections, organize the narrative naturally for the
+project. Call evaluation criteria guide content; they are not mandatory
+subheadings or a checklist to reproduce. Do not add a qualifications disclaimer
+section. Resource assumptions belong in the separate metadata field, with
+scientifically consequential dependencies also explained in the narrative.
+A claim of novelty must not be presented as verified merely because it is
+generated here. Do not imitate an applicant or claim their credentials.
+
+Return the complete proposal, not an outline, a list of alternative ideas,
+or an intermediate draft awaiting expansion. Include an abstract if required
+by the call. Keep scientific content in the required proposal sections;
+completion flags are administrative metadata, not a substitute for the text.
+
+Return only JSON:
+{
+  "title": "...",
+  "sections": [{"section_id": "...", "heading": "...", "text": "..."}],
+  "completion_flags": [],
+  "resource_assumptions": [],
+  "cited_source_ids": []
+}

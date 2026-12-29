@@ -1,0 +1,18 @@
+EARLIER REVIEWS OF THIS SAME PROPOSAL, IN ORDER:
+{ORDERED_PREVIOUS_REVIEWS}
+
+Write one new complete scientific review from a distinct evaluation focus.
+Choose a scientifically relevant perspective that the earlier reviews have
+not emphasized or have covered only weakly. Ground it in the full proposal
+dossier. Do not merely reword an earlier review, invent criticisms to create
+disagreement, or change scores merely to differ from previous reviewers.
+Evaluate the proposal, not the quality of the earlier reviews. Agreement is
+allowed when the scientific evidence supports it. No persona or predetermined
+positive/negative verdict is assigned.
+
+Complete the same four-category NCEMS scored form and overall assessment,
+keeping the same total narrative length guidance. Give the selected focus
+particular attention while still addressing every required scoring category.
+Add one top-level JSON string, "evaluation_focus", briefly naming the focus.
+Keep this label separate from substantive appraisal prose. Return exactly one
+complete review, not a comparison of reviewers or a list of alternative reviews.
