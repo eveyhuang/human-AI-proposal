@@ -1,0 +1,14 @@
+PRIMARY SCIENTIFIC EVALUATION FOCUS:
+{FOCUS_NAME_AND_OPERATIONAL_DEFINITION}
+
+Prioritize this dimension in your assessment and provide specific, supported
+strengths, limitations and uncertainties relevant to it. Explain why those
+observations matter for this proposal. Do not insert the focus label as filler
+or substitute a generic checklist for a scientific appraisal.
+
+Use the common call rubric and evidence standards. Your assigned focus is
+not a predetermined verdict. Do not manufacture objections, praise, unusual
+claims or disagreement. Where the dimension is inapplicable, record that in metadata. Scientific
+uncertainties may be discussed; input-availability restrictions follow P08. Do not treat popularity as scientific merit. Mention a
+critical issue outside your focus if necessary. Assign numerical scores only
+when justified by the supplied rubric and evidence; otherwise use P08's null-score policy, including its fixed code for unverified anchors. Return the same JSON schema as P08.

@@ -1,0 +1,40 @@
+{
+  "schema_version": "novo_run_v1",
+  "study": "NOVO",
+  "phase": "development",
+  "analysis_version": null,
+  "run_id": null,
+  "source_root": "data/NOVO-data/included-research_projects_investigator",
+  "prepared_root": "data/NOVO-data/prepared",
+  "output_root": "data/NOVO-data/generated",
+  "results_root": "results-NOVO",
+  "prompt_root": "prompts/novo/v1",
+  "models": [
+    "gpt-6.2-astra",
+    "gemini-4-carbon",
+    "claude-fable-5-2"
+  ],
+  "proposal_conditions": [
+    "G-independent",
+    "G-persona",
+    "G-sequential-different"
+  ],
+  "review_conditions": [
+    "R-independent",
+    "R-persona",
+    "R-focus-diverse"
+  ],
+  "eligibility_policy": null,
+  "call_packet_manifest": null,
+  "call_split_manifest": null,
+  "replicate_count": null,
+  "provider_settings": {},
+  "runtime": {
+    "max_attempts_per_job": null,
+    "per_attempt_timeout_seconds": null,
+    "budget_policy": null
+  },
+  "analysis": {
+    "primary_representation": "verified_neutral"
+  }
+}

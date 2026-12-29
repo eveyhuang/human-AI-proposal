@@ -1,0 +1,986 @@
+[
+  {
+    "call_id": "5806408",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5806408/biolinkbert/analysis.json": "cbdf162d5dae5b50ee8d25ef4c881067cfa3ecafb8b5d5a269ca033ec9c9ea5a"
+    },
+    "output_sha256": "f21021a6e8a85d03c35b2e136f5268880c11e642c43803bc15d4eec6f5cb7a49"
+  },
+  {
+    "call_id": "5806408",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5806408/specter2/analysis.json": "aa39b8bf2ca9ee532e3a6817792229eef58a47ec101d43b5263758c211e5829c"
+    },
+    "output_sha256": "53a1525d4063e2b32225f38fd04949e664280bdb04f4eadde7ffac4082a22358"
+  },
+  {
+    "call_id": "5806409",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5806409/biolinkbert/analysis.json": "ce39951537b633e05936b193db4802b3926676b302ee0c85f2cebf8903900222"
+    },
+    "output_sha256": "16531070523f7ba0dddb0d7a14b625d9d9d414242c955340a00ae7161d4660d1"
+  },
+  {
+    "call_id": "5806409",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5806409/specter2/analysis.json": "84a29f85c7eb1039b85e9c416ba9f3646e232caeb4010133be5fd31ca410336e"
+    },
+    "output_sha256": "c69e989f315d60ad4fb1bbe219ac47a2d0ded4eb5964e00f69209b36fcc0e2fa"
+  },
+  {
+    "call_id": "5806884",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5806884/biolinkbert/analysis.json": "4c3df77da3907449e88197a7a4abea80fec66736521148110ec1c3a639d8b55a",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5806884/biolinkbert/analysis.json": "4ba54bfafbeb66b979943074358c5d990989eee3b408ab90009511a53fc18196"
+    },
+    "output_sha256": "67470a3d06ecbbe0d69a4f3b22f0463ff86638dc6fdfc14cdbd3de2a6e39fa35"
+  },
+  {
+    "call_id": "5806884",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5806884/specter2/analysis.json": "eb6a2ed838371d53ed1c57dd504710b00d7a8845f911f339bd37f6b5944e3733",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5806884/specter2/analysis.json": "694bb1b44de19000170abe82c6b0124daa0da9a75295106cfe6182de0c7e0c1a"
+    },
+    "output_sha256": "9ea9a6d78e072c6e54b99a8cbbb29224af98d9749644b465eca890dbafb7f73d"
+  },
+  {
+    "call_id": "5819817",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5819817/biolinkbert/analysis.json": "bec206cb2bbb670bb4596d766457a66b42863c037a2fd06af7f76c09f4b84e2b",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5819817/biolinkbert/analysis.json": "6989f3ac1566c156372c25b6610e03dd40866bb05dc68c511512892cb89e1dd1"
+    },
+    "output_sha256": "504d2e768ce480073313c918adb079df5bc864341c5aff82f1e996afa3a77124"
+  },
+  {
+    "call_id": "5819817",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5819817/specter2/analysis.json": "cd9ed6214223431bfa97eccb9b121b5b9623b880fe33479a8390844e4f0b9bfe",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5819817/specter2/analysis.json": "e7500a6ead1f2d221c4bed965db76183199da0f34d76175fdc25394f77b2fe24"
+    },
+    "output_sha256": "866cb37ee1c3805683e4d045902ee668da5884b865abee76bd0fe09ac024c05f"
+  },
+  {
+    "call_id": "5820776",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5820776/biolinkbert/analysis.json": "4da879d26a4492014d4895c81e1627e2d75189c89aecac4f3d29a81cefae2e2a",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5820776/biolinkbert/analysis.json": "0a06a741d074ea29601caf5a31286a83c0706fdfa4e81f69be5b9b33fa881d53"
+    },
+    "output_sha256": "f1eb59ff9f3830b98f95c4816fc402f8de8af33c1919a0d7f80d7ccc71073d89"
+  },
+  {
+    "call_id": "5820776",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5820776/specter2/analysis.json": "014f0af7bf5a91cee788a91f6b7d4233b09b32141a7fdc73baf72146e35b2ee6",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5820776/specter2/analysis.json": "6aec4b1764487bd355163fb77a907e298e03461618541ff0e5e845fca75d87f1"
+    },
+    "output_sha256": "84b25c7413df4815bb38999b452862b762e83b471b63fb81aa55b405f41af74d"
+  },
+  {
+    "call_id": "5825957",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5825957/biolinkbert/analysis.json": "196fce55f9ef6ee9820ba8a7e17b423efd27ea77b262bbcb50b81be20a2017d1",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5825957/biolinkbert/analysis.json": "a55a721e61ef413c21fb027358a00c22062965ad6bf6f0e014c432e5c8a29913"
+    },
+    "output_sha256": "681fae04ff16b741a2c4f1d3055d7dcba01ed949337730522637612df77fbafe"
+  },
+  {
+    "call_id": "5825957",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5825957/specter2/analysis.json": "275c6c83d7c3d42440ef4fc8fb7dac1a028f14f9ab29997cda3ee1b897f441e7",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5825957/specter2/analysis.json": "76ee18d273fe0fe4a4cb227563845cdcfe8d7f168c615b2577ec8e0e53f50955"
+    },
+    "output_sha256": "7a8d996c620614dab2b83c6dd286d7f3b9700368ddeeaadf63dc0c539f49a66a"
+  },
+  {
+    "call_id": "5830929",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5830929/biolinkbert/analysis.json": "31b65347471fa7c8eeadca5396220fc37e7b0b7d9d07f27623fbb79bd4f81606"
+    },
+    "output_sha256": "9f526d1d2d26c6421ffe559099698490fbfbbc495caf7410c7900f79e1c8391c"
+  },
+  {
+    "call_id": "5830929",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5830929/specter2/analysis.json": "86f52228744bec8882ddbede97109a15643630a1e5d88f1c5fba788e902cb5e9"
+    },
+    "output_sha256": "8ac7942bfc55c64f59d347d2dafa05814ed1684ee2641a2001db7e1dcce08c5c"
+  },
+  {
+    "call_id": "5830934",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5830934/biolinkbert/analysis.json": "751fa264e146a87ae3e619783be965b463858e4b2e71b3533ec7f955d2af10d8",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5830934/biolinkbert/analysis.json": "6cbbf10277ddc3da3e70b2f1dd9a14a538fe6d21ef8c287aa89915af7c02a0fc"
+    },
+    "output_sha256": "654d0694a2463279b1906f826953ddab7da6ac10341d5e2bdc2d30c51ca26bb7"
+  },
+  {
+    "call_id": "5830934",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5830934/specter2/analysis.json": "339deaa702ef6cffbcca58b409d1f55d3a074f9338e485e7700c511d9c3d9ad0",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5830934/specter2/analysis.json": "864f5c2e25865e1d1734675c4ee004afb9e6e8f5f4030cc8b4801a69521b6e50"
+    },
+    "output_sha256": "b296e428a2cf669795f937e53f1d2be090be3d2c9ece5fc9be6832e1f46b1582"
+  },
+  {
+    "call_id": "5830935",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5830935/biolinkbert/analysis.json": "d80e3380da03db1f064a5578d742463b534eb2235c08bf50ed203a95d92373f1"
+    },
+    "output_sha256": "d08d35c0ef5a488f6a764099e2178eef60c3a6cc977eb41dd1a47cc321f87004"
+  },
+  {
+    "call_id": "5830935",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5830935/specter2/analysis.json": "08d5ba1276d02005ace1e25dedea363c5fbc1f1571aa01919845b35fa5425c9d"
+    },
+    "output_sha256": "2d959c759f80b5c8853864e7febd03cd14b05a5d53d491f1578bd01308234795"
+  },
+  {
+    "call_id": "5842290",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5842290/biolinkbert/analysis.json": "ad9996f7927c9ceb2a170837dc721ac4165b4b97e8407838b8dd739e0d39ed80"
+    },
+    "output_sha256": "0ec91e4a30ede999e6ca52a6cd9c06d8a6480c832f64ce0b9677e7b556e6a4cb"
+  },
+  {
+    "call_id": "5842290",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5842290/specter2/analysis.json": "ecdad5c34571ae1d06a4e3934ce13b0a46e1ddf3ccbb20e4fdab0c6bb56ba369"
+    },
+    "output_sha256": "d4d7a5f813bca9a8b06120e45fa7db898af40f66808adaf1c1ab819d85197f9f"
+  },
+  {
+    "call_id": "5842539",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5842539/biolinkbert/analysis.json": "121e367dc60b93c8fb544f852ea272551eea7b78dbc02f937c712bfc3fea2b20"
+    },
+    "output_sha256": "df05a02434efb86e328616e69e13331abdda9abecb67758bafe1e66f24d0d6cc"
+  },
+  {
+    "call_id": "5842539",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5842539/specter2/analysis.json": "2df22465641edb8182621709ef8d4e078c7814eb9e396479b1b39336db190c4a"
+    },
+    "output_sha256": "d271da4da6e57fd1b33167c2fe847b0adb58cabc2abcd7a251dbe063e7b3848e"
+  },
+  {
+    "call_id": "5844674",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844674/biolinkbert/analysis.json": "df6a38b80db0c10acf8d571dc0cede9d3e7c6c7d9c5f4c42c5446b94a53b3206",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844674/biolinkbert/analysis.json": "70245cc919bd14366ceecec281d1b04841e40b04f7221eb8d516bbcb71cbd071"
+    },
+    "output_sha256": "b843bc46db6d18a58771670831caee0e69d99a13f94b8176874daae223c86458"
+  },
+  {
+    "call_id": "5844674",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844674/specter2/analysis.json": "3aacecd5f94d62ab8971299dbd07514e64693b9b1e9e0d7165df8a08d25a785b",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844674/specter2/analysis.json": "79d5a00eabb644d7b954296636780e7b5cd3c6ada6322c78aece78d3f9ed33a0"
+    },
+    "output_sha256": "6a358502f982bc0884d9aff296ceff3ab619c664d02a25f6227c30e6ef53535b"
+  },
+  {
+    "call_id": "5844888",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844888/biolinkbert/analysis.json": "75fda8aef7e0f887b1a9ee010e3dfaa2b2081acb33c4aea6530fdd38bd1d4f47",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844888/biolinkbert/analysis.json": "df710bd0161491823895b1d74b21984fc744643549746c22b6fbfb9ed0d28d21"
+    },
+    "output_sha256": "7d75207a75b6b7b8aaa50fe756494da52d354f99cdd10a262dc621ea3c1becd8"
+  },
+  {
+    "call_id": "5844888",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844888/specter2/analysis.json": "100877edaa731ee0cff84e7cab1122054c3a00d37d646bc381ff460bd9f22704",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844888/specter2/analysis.json": "1f84d71c3961a65531ba124abc188e6ea71659e4d6315c7598f0d8697a59c7d6"
+    },
+    "output_sha256": "7e26db46645930a102538e059ebf7c683d87840cbcce6e53d25bce223f0b4ad2"
+  },
+  {
+    "call_id": "5844898",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844898/biolinkbert/analysis.json": "4b3568511a910194cc14f75358c4e2b0951ccb1c2bfd8ee45b30e3080a048527",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844898/biolinkbert/analysis.json": "7b32183c0354e7dfef7b0894d1894ee5539b29e38037df7f97cc4fae7d2557d6"
+    },
+    "output_sha256": "fa8fa50b6e9a4ce60652c48703c1f04c1eb90659f03c285bf2709632564dc752"
+  },
+  {
+    "call_id": "5844898",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844898/specter2/analysis.json": "91b56b6fff11dbc11855c038c34a76e653436de2b5584a18e52b8832a333adb0",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844898/specter2/analysis.json": "6062d9bb0602c094e11f9e1f8ae84e8afdc339d9efada51ef850b512e78ba8e5"
+    },
+    "output_sha256": "932e29c9f8aae3663c52a3f768ab8335424d343c2c09ed3f3056a1fc25f7b3c1"
+  },
+  {
+    "call_id": "5844906",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844906/biolinkbert/analysis.json": "73faf4b2c902d5fe83b353a5f5b4997a9bd28531e6abaa494afc70fe81ea7099",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844906/biolinkbert/analysis.json": "9dbd6371bb0ea9653bdc5b4b9e7db9e832ee6ea997bb358f6c8a44a2657c4f3d"
+    },
+    "output_sha256": "510563396563ac65e93fe5c48f45ff860f3a20d46735f7db0db17e3642356d33"
+  },
+  {
+    "call_id": "5844906",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5844906/specter2/analysis.json": "3d5e665bc3eb2dd9d0c960538dfe4dc044884774807f9eeccbd50ed80baab723",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5844906/specter2/analysis.json": "b943e0f513b0577662dfda5a094953d3bb5d0ddb3957805c68851f63ee27fa5f"
+    },
+    "output_sha256": "f29a5c29c222e70fe6cd56a02aad0c65d43f7a86ef5f85a5280a9e6e33742079"
+  },
+  {
+    "call_id": "5857092",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5857092/biolinkbert/analysis.json": "401d364c04c133d6f198f0cc25ced37c3ebfeaada6f16e0f7933388264c7f148",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5857092/biolinkbert/analysis.json": "2c3ad9b6a204e3a250e4badee6baf86f5a14c758eb4d3ab2c4f63d70ad10db84"
+    },
+    "output_sha256": "d97372fda5e7248738ddcdd4c64169f4dca30faf650e3a86027a64be6dae3b5d"
+  },
+  {
+    "call_id": "5857092",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5857092/specter2/analysis.json": "39ba33c067cc847185d24412b8f3048a0d7d74e822dc8c0079a8b861370478a3",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5857092/specter2/analysis.json": "b7a67d9512e91c04d108feb0e43d557ccecebb3e39a09cc23f198deac4c0c4ab"
+    },
+    "output_sha256": "20656c2195c9637cb7ea983aac769abdc98a864cc9be3c39f38eb918595cc189"
+  },
+  {
+    "call_id": "5857095",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5857095/biolinkbert/analysis.json": "2c4125a127a874a7260bc133974de35e4376b30fd1fe4344bd0358017baa27c1",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5857095/biolinkbert/analysis.json": "d0c96efaac04821870ac3bec075f9b24f1a34fb90488c6db854115aabac53ad6"
+    },
+    "output_sha256": "7589bc5a05db0a5dc1dab078d365a3e02ee5736680eba5dde06327f7fb38ea23"
+  },
+  {
+    "call_id": "5857095",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5857095/specter2/analysis.json": "50e4c89a01db536d1e26f2170b3ef14b087544c271e50dc6d58e82e00919a8d5",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5857095/specter2/analysis.json": "95b1945d6fcf6f189ad9e34b6466fd0d78bed5b947a8fcddca9bfca6df8e0ce7"
+    },
+    "output_sha256": "3c6071331ae81cd6c9944d845d1edc01a85e0db5860636c35490eef656e55f27"
+  },
+  {
+    "call_id": "5857111",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5857111/biolinkbert/analysis.json": "17c2f6cfd02003b28635c0205b43cd807ecc89f6fdebfc6c68e5ab0b42dabaa3"
+    },
+    "output_sha256": "4ae38bf21e98d0f01e74ede121f3e647322c9c99a01248885a6457562becd03d"
+  },
+  {
+    "call_id": "5857111",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5857111/specter2/analysis.json": "12917200ae054cbbe1d5a5878c5a07320549700b7b2672c4bd7de6a90f0263af"
+    },
+    "output_sha256": "47c988eae5121721f277ed3456f70cdbded04bf84fc0a16447fec7958559c3a3"
+  },
+  {
+    "call_id": "5857112",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5857112/biolinkbert/analysis.json": "6af20b4dd12716975f181d8893db4a364fc5686e6f18d820255d06274226d4e6",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5857112/biolinkbert/analysis.json": "7e6b9b8a16cfb3e9403a1663add988244f72f607257ad1df1b41789d12ceff65"
+    },
+    "output_sha256": "35263660801d0593d1a40d682d625814799aea65e768f75b2211eed7c3d84058"
+  },
+  {
+    "call_id": "5857112",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5857112/specter2/analysis.json": "24fda2920f6ca22d495e46926a90f205bcd712a93c289ed5f84c152cf5d8730f",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5857112/specter2/analysis.json": "08ed67b1b6b6a945e1f6b856bf0bdc84b328a295fc5b5e23c7903138bea3fada"
+    },
+    "output_sha256": "a1e2b7f78d70ea6bb2bccb06d7e933455239422708ddb46684a0ee5bc60d15f9"
+  },
+  {
+    "call_id": "5857114",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5857114/biolinkbert/analysis.json": "c2c0ad9c0d8b4cc8f48d852d635c63a1979b98401652feb8a6e9fdb41c438469"
+    },
+    "output_sha256": "9741ebc807d77f9ddddadd3d5142f8de4cf4a09a44e61bd814d94da4ebbcf0df"
+  },
+  {
+    "call_id": "5857114",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5857114/specter2/analysis.json": "2010b6a9e01edaf5580ad5bac6695788b9e1bfcd5cce739f8641393a1a0102e8"
+    },
+    "output_sha256": "45de34bebab8386402140143ffab74e1469e63dcfec0e7d4d18bec055aaed91c"
+  },
+  {
+    "call_id": "5858051",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5858051/biolinkbert/analysis.json": "81eaeaf51572305fafe761e66b9d7ed1da66a0acf413885838b77239cf053d8e"
+    },
+    "output_sha256": "6a4376dfca6456c9f9f513c7dbe62f2273383a1f194a9ac09857a39f97e5f1a3"
+  },
+  {
+    "call_id": "5858051",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5858051/specter2/analysis.json": "24a19419eb881a1a4638c3e76bf1946d075ba18b4b035eeb56adb02e1ee156d8"
+    },
+    "output_sha256": "6875e6dc87184f565565453784409e1ed320813ab7da2ae6381faf5003f26bd9"
+  },
+  {
+    "call_id": "5862459",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5862459/biolinkbert/analysis.json": "f3d33485d831d0012681f1570402658435d4fef18c39c54970bbf668c5e1aa96"
+    },
+    "output_sha256": "e3e2ba7b62146b9ea5b66ebc147248d2f3ea02c905f457a378af5467c7353a73"
+  },
+  {
+    "call_id": "5862459",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5862459/specter2/analysis.json": "27097a7fc99eba7cddd6dcbdf05702ea655c64d29a4ca392984689e66b38afb3"
+    },
+    "output_sha256": "c22138d28449b6945537443d827f01eb790e73a8a27a38086823a0619d1746ee"
+  },
+  {
+    "call_id": "5870139",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5870139/biolinkbert/analysis.json": "0391b9356c6b1e2257b97af7bfd2e6759dad3ff5d714f7d9e82932c2a315886f",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5870139/biolinkbert/analysis.json": "d88227bf33b3516099bd76af031b9bc63185eb35887fbe1f897f57293ec5c329"
+    },
+    "output_sha256": "7296805b90ce101503c9063cd0d6c0882711526fa1c983d542451cda714c0e92"
+  },
+  {
+    "call_id": "5870139",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5870139/specter2/analysis.json": "8765ccea269e9429ccceedd0218ef0772993eea93e5b8737b5e8e3c1db616438",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5870139/specter2/analysis.json": "44ce4e060df6b0531ca0db6de9b5fa6c52e7739b782adc4bce5c56404f8bf3a7"
+    },
+    "output_sha256": "900ecc3c78f4ba13dde2c4df0bf26571a5ae8d93357fa226e517000c1e79f482"
+  },
+  {
+    "call_id": "5877301",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5877301/biolinkbert/analysis.json": "9076d264334599275c4bc32384ef224ee8577b33c87bec4388d43c97f8cf79e1",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5877301/biolinkbert/analysis.json": "5c4c97586fbfa2403f735bc92fdf956ae29f732d4c3b244aa57a937efece0704"
+    },
+    "output_sha256": "ce327422e9e497889da6e1e3cc4ea353f146ccb85c407e1f9384b972a8dc236e"
+  },
+  {
+    "call_id": "5877301",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5877301/specter2/analysis.json": "412346d59a17628f548ec84f68db95d08e97b4028c96c1236a3457f7a83825cc",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5877301/specter2/analysis.json": "91696dd833960c540d716dac250a46a7d544af173897fd8e9e34742f030b75f2"
+    },
+    "output_sha256": "1e5292ea15b41bd928e734ea3edaf719a9cad49e516983fab8bced3f79de3707"
+  },
+  {
+    "call_id": "5878053",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5878053/biolinkbert/analysis.json": "e4536780383026ec1021222b993b20b59d1e1d1c516224d9eb981ee1ff155dd2",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5878053/biolinkbert/analysis.json": "9605c503ada8c0dc33868431ddb642de16a8258650ca3426f1c0aee9bc7cbde3"
+    },
+    "output_sha256": "5802fcb71c9a0cd373c9a81453ea506b5bc89a746803a921ab034f3c7465c3f4"
+  },
+  {
+    "call_id": "5878053",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5878053/specter2/analysis.json": "291a3bf51021ec0ef2706805f6fd11fda0b526398d940ae8cba8cca1a68348f3",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5878053/specter2/analysis.json": "1a0d04d967da1e5ddb094022c68763f92bea9f27841144e837eda70d21cf51da"
+    },
+    "output_sha256": "c6142c691715735f330c1b98178784f438f9e5cbe2440e17ac5aab23814280dd"
+  },
+  {
+    "call_id": "5882141",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5882141/biolinkbert/analysis.json": "3fba3af6ced3c9759a5f6f20a0a3c4245bab8b5e1769ce88d7cd88fe1a763aaa"
+    },
+    "output_sha256": "1546701f209a3befb78a4e98813276c6195b4f906d778f75777884f77b4eaf01"
+  },
+  {
+    "call_id": "5882141",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5882141/specter2/analysis.json": "d57cd6268726e87fd5a76fd1764ee3619df766e4b50e01f99ba71b958ce9e1b7"
+    },
+    "output_sha256": "4be6fea1af87947ec8d3c93f7954b05053d94520e2e8ad506eeea876ef030c55"
+  },
+  {
+    "call_id": "5888261",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888261/biolinkbert/analysis.json": "2abb7311204b14a94dcb98f65e19934ff3be2a498f0ef09f5839f776165678dd",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888261/biolinkbert/analysis.json": "49a8593f690e739d0ea250e0c88cfba6363d7cd9bee64bd70033f4db63d2b290"
+    },
+    "output_sha256": "c3f86c2d09d9c49a3d37b4972045f6172a3cf5bed15a875d196f8944a33cde85"
+  },
+  {
+    "call_id": "5888261",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888261/specter2/analysis.json": "da98f43ea3bbc4b6b1c7c037584b44e6202892d868e25db9285d6b9cf40a2511",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888261/specter2/analysis.json": "d027e52a0f52c7c634ffa4d38c5c98fc126d87667b6f59c63cd509ca1a70a3f6"
+    },
+    "output_sha256": "facc6b70947b2252211f37d8f28d81fd67c44e075775bdeff55ed9344e619675"
+  },
+  {
+    "call_id": "5888262",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888262/biolinkbert/analysis.json": "e7d6eaba444cbef428346135f9379f274b47669a12f8d9c0a01c1bf44d9e1d41",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888262/biolinkbert/analysis.json": "0f709bc469eae231e462505c83d69f729d404e1bcbc14988dc3b5dac234c1e5c"
+    },
+    "output_sha256": "1294fae10ec48d51044e54dbec2f0c37bab92430a390cb1808bfb978d48fdf77"
+  },
+  {
+    "call_id": "5888262",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888262/specter2/analysis.json": "2e9cd083b3c41bff52de4af0ee9afd0bbb4d7a663fcee67e9b4529a11f848c68",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888262/specter2/analysis.json": "e1234aa717be19564bd1419a85d92a4bed384d04b365ed6b387bd3fe1c5c0258"
+    },
+    "output_sha256": "dd162ee4dd0d5a90fc7b4e0d6f097a9e752d7114819e61ac3a6571b4f6399d72"
+  },
+  {
+    "call_id": "5888264",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888264/biolinkbert/analysis.json": "d6d522d3f6d6841db2e129b30500e59d481af615099175ca71bde901c0a98a59",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888264/biolinkbert/analysis.json": "1b72047edae2945908aeecae6a22c092f16b61a82af58b58dc67bcb72157f0e6"
+    },
+    "output_sha256": "ebbc714e042c337b9e0a755caed2749fcc0d03649da6a448d763d565b2fef10d"
+  },
+  {
+    "call_id": "5888264",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888264/specter2/analysis.json": "7ee56e3cfb1050680d1d6deba0e03de8f22a2bb4759d38c479eb039324aa21b7",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888264/specter2/analysis.json": "fb4c00884c16c302f29893130fd23c4f73055da29e51695af0000d68be24cd21"
+    },
+    "output_sha256": "42926544fdb414b0842a1e600788a48284df31440686d11311d8827609120984"
+  },
+  {
+    "call_id": "5888903",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888903/biolinkbert/analysis.json": "e7ed2942d1f292fb0c6f71b7dc4a6cb4fdc86e28ca74cad1003ed0b6bd2231f8",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888903/biolinkbert/analysis.json": "221eb72a9f11f1d6dafce184620ad525ae52bd16d01b6462c805c575ee8b6c58"
+    },
+    "output_sha256": "198b434590a610caf107529ca3c70907692cd8d935a89974c8f9ae8c9bfd6441"
+  },
+  {
+    "call_id": "5888903",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888903/specter2/analysis.json": "0cd3e262427dc7b2d6390406762a8ab96b50fde95c51d812ba092eb47e64d735",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888903/specter2/analysis.json": "7ee771f96cee55c701174eac7ec7f4c8252c33fd3e707118e2125d003f01231b"
+    },
+    "output_sha256": "09fcd8d8a4b2322d8cb89df84692bc1138e1702d312964ca867bd9639d945bc1"
+  },
+  {
+    "call_id": "5888920",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888920/biolinkbert/analysis.json": "050e6810edf2cae2045b507ad30e0baa242a24d40a69eb17c73bd54873858ae1",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888920/biolinkbert/analysis.json": "e91fb3efca6fb3a29021669c13a12edf50305642acea679321765f2692b2697d"
+    },
+    "output_sha256": "4d78c5d836d3dcf4c5e99ae9b134d2d36dcf3000f1f5741fd50478d7b68dd377"
+  },
+  {
+    "call_id": "5888920",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5888920/specter2/analysis.json": "4f04a434a0a0cd0152ecfe79f699cf71371f0ab5d56a2afd272f588a96cffb0c",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5888920/specter2/analysis.json": "0fff6b52a1303219b3836cf3cec9b9e50aa65e0c410302799dc0c35c48439f46"
+    },
+    "output_sha256": "dd5e0ffd644055c5e7fc0b3fa197f7e8309df1e62d5d9fbe269fd07847ffb9b9"
+  },
+  {
+    "call_id": "5891798",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5891798/biolinkbert/analysis.json": "6d68f75cf88342a72d59b28f39ab1addbe7c1d26ec83501ad9a28c10ff10266f",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5891798/biolinkbert/analysis.json": "6617ef5825ef6be3c0e65f0c48bc8859a00b1dd21d9c4f20da9dd2a2722e69db"
+    },
+    "output_sha256": "ba58b3da2832c7042986280f814b9ab89fd9ed2324eaef224281832d2a12320c"
+  },
+  {
+    "call_id": "5891798",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5891798/specter2/analysis.json": "dc6da4f076c7bc07b9dec5366bdd60e93042915d914fffdd98b55e0c35463d92",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5891798/specter2/analysis.json": "150b40c950844182220262806071c9695b8dfb5ecbaa7df20669c01f2708a12c"
+    },
+    "output_sha256": "ca20e2b730a31866e3febfc14e3c68bb5ece5245b21272e4a7a09f1123fbd2c2"
+  },
+  {
+    "call_id": "5891799",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5891799/biolinkbert/analysis.json": "9ccc1cbc12e2565167e289f6ffbe6d7badfef27d4d3c3c19bcf8b838e12408a1",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5891799/biolinkbert/analysis.json": "545ea0693451e9bf114c04b54547b428cd3e39ae43157e4385e0243db21bd354"
+    },
+    "output_sha256": "8e701bf1e2b3cbdbebf5d8079e4d61019c8d091b6193ddd905431bb1c6fbc1f5"
+  },
+  {
+    "call_id": "5891799",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5891799/specter2/analysis.json": "b877f427c04f083af896cf982aaf182d0473fb45331883188250cbfcbd13c443",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5891799/specter2/analysis.json": "588e0a68a5247d58645740aa1c13c7ed111052bab679d6750fa1b55dd4d59352"
+    },
+    "output_sha256": "fb7248af8f09670a8ac9e4a7baa3fb81c11a524ea231e2b0acec6fcf0d61e14e"
+  },
+  {
+    "call_id": "5891800",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5891800/biolinkbert/analysis.json": "b27b7191586c912772634d1655f58153acad547d99c8773a98cbac36a5c1c04d",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5891800/biolinkbert/analysis.json": "20114a26f23654d10fcdb88cac01c6af4f100078a22d560f7dd55ff28597c89f"
+    },
+    "output_sha256": "0da92531c8a9e20f56ad1d48fb46e055f1b2e34282eb7465c06cb5347420dcf7"
+  },
+  {
+    "call_id": "5891800",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5891800/specter2/analysis.json": "29a2a24fb19c7c7802da898da29ab0eee13e81c252e2c0a32b70d0539b5036e5",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5891800/specter2/analysis.json": "f6e2a47eaed0dd826c12376b83cf908c65930acef49563693cd096ac3f384a14"
+    },
+    "output_sha256": "192c49759719fa9e908c487960449bc170b98abd780a8033f1ce030d8e026de1"
+  },
+  {
+    "call_id": "5897010",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5897010/biolinkbert/analysis.json": "d486e266d01102496828654bb09e9f17beae87698ece7cdaf929c6d07273e485",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5897010/biolinkbert/analysis.json": "70441c1db7417c0875158dc3bba0b63c2af43a5aacddddf88b590ec04be10a63"
+    },
+    "output_sha256": "e4c798558417770c452880697cea5643245f9c71246ea057f27dad34387412ff"
+  },
+  {
+    "call_id": "5897010",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5897010/specter2/analysis.json": "69d49699841792f43329b10a63a50f3d6a89aa8f3799ce052d02e57071074889",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5897010/specter2/analysis.json": "69628263a0694c41ae8a2ad136ebf2946210df00cd78510c4adfb8d122aecbeb"
+    },
+    "output_sha256": "14146e12a7091ee85153bea3077b52a985b479f4a7d1b23270c3fb6134577909"
+  },
+  {
+    "call_id": "5897011",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5897011/biolinkbert/analysis.json": "7070d0c1625b0b1962af6d7ce453c14c7840214a998dfde937a64526dbe49ac6",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5897011/biolinkbert/analysis.json": "ce082b5b008714ce9c330d7ba54cdb3d0867ab8e6f450e1b29fed9913771b577"
+    },
+    "output_sha256": "dc6cdb2cc8f9fc3afba4f49b1ec74c9890b798ddf94468f5424163f9dce71856"
+  },
+  {
+    "call_id": "5897011",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5897011/specter2/analysis.json": "3ab62916a360cad3aabc210a52338577b40ce834d5e736f102e97b8122636e8f",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5897011/specter2/analysis.json": "0d8b58c1c60a03a4c10434f1d2c22362e13cd52951696517a1d265c1c99a3455"
+    },
+    "output_sha256": "eb5492b96623cc68f1bbc553341b58986dfaf12e2d5bb8c71facf9715bfe38d0"
+  },
+  {
+    "call_id": "5916979",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5916979/biolinkbert/analysis.json": "7f73c446f9615e424d9ea2f1f00c4cb1ad4cf6e29599a82091e1b6c5a13e8fec",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5916979/biolinkbert/analysis.json": "e636d10de8077e689a0870d0a639a6f8b3f5fc854a7877ae9180cdecdd5d036f"
+    },
+    "output_sha256": "c75c8bdb0269a99f08add49e21742632973d14036683c35de62d56cfff95dd6b"
+  },
+  {
+    "call_id": "5916979",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5916979/specter2/analysis.json": "a7e763c28f2c25eaefc7b90537f02b5e1df132e6bb8d1c6f64f645cc2429e971",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5916979/specter2/analysis.json": "3e24bb9741a3147ef36e4e36fe7e2be90517e9cfbd18e89f3dc10f4d74009c34"
+    },
+    "output_sha256": "1fda4d029bd63005420c7aaa90c8ee365939aaba47c931295534d90562e69e4c"
+  },
+  {
+    "call_id": "5917081",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5917081/biolinkbert/analysis.json": "e2d548109b7f4a9f91268f1e2c5137f137b7fb3e413d62cd65d41c5cb4b5e862",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5917081/biolinkbert/analysis.json": "128845d8157cb18e11c687090f196e1a5658794ebbe56b21cf52b3e2b0f9e832"
+    },
+    "output_sha256": "f5857b7bacc649437b0ca7599183d8078f12199fb41d63ded349a5fd0e2f9cff"
+  },
+  {
+    "call_id": "5917081",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5917081/specter2/analysis.json": "a3faf2970856da8f821bc572dc27883e02417d57eed9a9fec22d0e07e880ab0b",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5917081/specter2/analysis.json": "a7f67d47113bf0fc4da1d16e818a3f6bad08993f95a9499a36c33f4adbc05c53"
+    },
+    "output_sha256": "ffd7e5a721467fda3b882c5ca87b90d4ebfbd86f481eb094de5c69f9a6693b45"
+  },
+  {
+    "call_id": "5920149",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5920149/biolinkbert/analysis.json": "b0d935ad059c9b30177fd0d6d18a2009569b88e0cc46193bfe9aa71ce17d0be0",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5920149/biolinkbert/analysis.json": "23badb524917802160210d124112fd687137ae5b3b4e2840e88d89ce0150a4cd"
+    },
+    "output_sha256": "e825bbf3505106215bd3aeed8a1133a95f80c4f4b558a674f46cb5727e7f125b"
+  },
+  {
+    "call_id": "5920149",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5920149/specter2/analysis.json": "2cdcb1acf9187ff745ecdfb6437d2a3779aa2299068ac230d3b5ed351634f38a",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5920149/specter2/analysis.json": "746bbc2ec8a55713b6c6c117deaec63567b4adcb8ae6f8c2b473b49958048aea"
+    },
+    "output_sha256": "ad907155e45f850933c4ddac1c1650c274b8b7e889ba8f971df3426860b95599"
+  },
+  {
+    "call_id": "5923474",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5923474/biolinkbert/analysis.json": "7594e1707d12b17b467a4f044f9874fad56e9c1b2771f26f07edd8a29eab16f7"
+    },
+    "output_sha256": "30e2268d8ccfffeec463667cb182f707f812cffcc7ad24258a8f0925ac94649d"
+  },
+  {
+    "call_id": "5923474",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_12calls_20261128_v1/calls/5923474/specter2/analysis.json": "f6526a4d8359af83463658763048befd9c35f55bbf3da73deaf998260bbcb5c8"
+    },
+    "output_sha256": "be2d612ffc4f37aabeb69997ab66edba053e62b2e94ade66dd181cf24b34d77f"
+  },
+  {
+    "call_id": "5926287",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5926287/biolinkbert/analysis.json": "f02fd2c426ee2506e2112099e705f5674c434fc4da20e390e25cb49c200c9af5",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5926287/biolinkbert/analysis.json": "e31bfaefb76ef785b4eb984443c8adc9bd84170cda602c400270be42270d859b"
+    },
+    "output_sha256": "ad76d4bf8d4250315134becd3e7ce7a94cf8493167913484c1544d4a0ff0718f"
+  },
+  {
+    "call_id": "5926287",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5926287/specter2/analysis.json": "db2587cf053e298f870faa9f169123bb39739109a226ac3df0b14aa5590e240c",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5926287/specter2/analysis.json": "1d59d787a0193066c7c5613a388da0151c575c11512f770ab9d62e44a0e4f82e"
+    },
+    "output_sha256": "083b97814f92471c3df3e077030f4bfe51b02cf02fb92e5dff67239109c2d7ee"
+  },
+  {
+    "call_id": "5937107",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937107/biolinkbert/analysis.json": "957070338c1e6aa5bbb915dbce6d78c42c50aedcfbb1c1951253a66f264b1d64",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937107/biolinkbert/analysis.json": "596e824df9b3eee4e661ce1644abcfb64a4f77c4a105d5e9d2a636f3e16c0ad5"
+    },
+    "output_sha256": "2192c2ffa03a035328de00b32ce5af6c50e8da52be975657a42daaefa9bf57f6"
+  },
+  {
+    "call_id": "5937107",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937107/specter2/analysis.json": "2e692187615c85f460bfd337f67fa07ab16c3fc544188bdb78b6cc2390862957",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937107/specter2/analysis.json": "eb8331b475521384be1e8c9d555499534cd87d6144eea3f8fde173bf9d18d385"
+    },
+    "output_sha256": "24775d0a680f8a129660e39c4e3446ad70e10af7775837ad7ba67bc934e5f555"
+  },
+  {
+    "call_id": "5937110",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937110/biolinkbert/analysis.json": "e8e02920208ad94b8e57d8c36ca16f14dfc36afe1fd189bd352bf0b6974fafe3",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937110/biolinkbert/analysis.json": "8c7d0fcd8273d285d248f48e4c2ed1257ef1f8bcd245e4f65b4da773aa569810"
+    },
+    "output_sha256": "516a72da86da612845c38d519f3250ff5cc02c1b9cfc103511668958b1585797"
+  },
+  {
+    "call_id": "5937110",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937110/specter2/analysis.json": "cc18900bdcf00d88e1d73e1143a72cd11eb0ed6cc7e2aa6f43b005df911e1404",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937110/specter2/analysis.json": "724a20cc74a464ec98562392eefa995626f0416bce7e655aac5b9ede9d205638"
+    },
+    "output_sha256": "c697d9da62363d1c447f728800aeffdf8b59adef99c7a175a6d1468f060ca166"
+  },
+  {
+    "call_id": "5937466",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937466/biolinkbert/analysis.json": "365b658b35f5036d3b615c2e8bc590aee6b2f5a9072b3743a2313572fb760fbd",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937466/biolinkbert/analysis.json": "7188103ff298a4f3e0d119e42ff3cbd6db4bb366b7b9baa87a72b1a219eac3a6"
+    },
+    "output_sha256": "8d8a0b181d120234cb19aa5293b413d5aefa25f5a19052004f54704be48ac9ce"
+  },
+  {
+    "call_id": "5937466",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937466/specter2/analysis.json": "fba88b66e347f5c0ef7b47bc54163f97fa12f5b3133b21cf82eda7ede439b7e7",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937466/specter2/analysis.json": "f7aad523168deed6df139b96996d619244a671c1ed68b82dfcf76e2f5ced5688"
+    },
+    "output_sha256": "a3f1e7482ab5093a3517e83f3e22ef94f422848ca8d3375cc2663a25dd97b860"
+  },
+  {
+    "call_id": "5937467",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937467/biolinkbert/analysis.json": "f1014e3c426b6ec1090230ad5320f854d80e89376676576a287d2aadea904ca4",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937467/biolinkbert/analysis.json": "541326ee1aff6030ff4becb4599f1046545bf019b4f61c9cebabcb6f9789f0dc"
+    },
+    "output_sha256": "f9eb9652bdf56ed44b456272ec4f9e809532c1972eab0a18ef2ec938390902f0"
+  },
+  {
+    "call_id": "5937467",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5937467/specter2/analysis.json": "b83dea9d4fa0e5d8ed01d81f5299926d7fb57b0f0ae56d88a3fa26594ab62d21",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5937467/specter2/analysis.json": "4eba01174bffa09b105101b84eeba7ed08f843aa6b4d870e0d8450140a7b3a14"
+    },
+    "output_sha256": "577f4f214a735b9eb1195e1ecf5764de6e0947afd254040209637e69eb2d6a5a"
+  },
+  {
+    "call_id": "5940187",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5940187/biolinkbert/analysis.json": "77ca1c86d4571a2690000d2f130e52b27c6242aa18940734f4818bd6672d9236",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5940187/biolinkbert/analysis.json": "6909744d6e990ba64164b391fe1175ad5bde97104169869936b9b40633c7aab2"
+    },
+    "output_sha256": "624ae6337b1153ffb29e598d42ce96869d6b8a08229a6fdbb77154d2375333c6"
+  },
+  {
+    "call_id": "5940187",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5940187/specter2/analysis.json": "c98462c54e4640bdfb83537fc14b2c79a9fb33e5b07295e4426ad2dcd4597c14",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5940187/specter2/analysis.json": "3f1bf1d9702e6befef8d349e6a0dcdb28a092feea13f6e80e735dee8a737fb4e"
+    },
+    "output_sha256": "4cf87725e38aba9ee30576359e15a72c2a5bfd62ed3ca9bf301fb9f913b7b442"
+  },
+  {
+    "call_id": "5941998",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5941998/biolinkbert/analysis.json": "390aeb06ae23cfa4ee6d364c3191b0dee902c93843ce7fc6efd121b2cc27a32a",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5941998/biolinkbert/analysis.json": "fbd1e6e20973d1fa4bf2a0ed5b4cbc7b861e0425847e1aa2c1424be7606b05a0"
+    },
+    "output_sha256": "369b7a6c18a790934462ab5c18d6e8f0c0f861a1c8931bff827ea1a63c0ae7c8"
+  },
+  {
+    "call_id": "5941998",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5941998/specter2/analysis.json": "6e76f5f7a0e2e09cb82c327d43b64e25d8e793a3c253a87d0403d390cf5748fd",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5941998/specter2/analysis.json": "7fd2dc858b019d910bf228f985b0445300d178f11c792dd144679c9efc951c4a"
+    },
+    "output_sha256": "412fb971fce50f6a12c9f9ea45b6c67c5b21e15925c64f47f95f09be635d6963"
+  },
+  {
+    "call_id": "5941999",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5941999/biolinkbert/analysis.json": "d415114f2103f32213676d49f04175311e15ec406e6ca3d21de6cdeec59a900b",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5941999/biolinkbert/analysis.json": "54bc5c9d9459f3add87e5c39ea5a4d3376db69e7c825a8bbff858a947964e3c2"
+    },
+    "output_sha256": "56cf2b6752370a718549580cdb0d9fe583037f8a38ef076f017f0c371d94d3ad"
+  },
+  {
+    "call_id": "5941999",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5941999/specter2/analysis.json": "32b0148df34fbbc3645a9c846ada18a8e9a25350cbb2faade33a7d71432fc458",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5941999/specter2/analysis.json": "e680fd008666e00b7353e920a42f7245741581c881d941c83edb05f7c204fd17"
+    },
+    "output_sha256": "45059d2896d2df0cbe3fa6b094263244d19558d7d49a5cccc624e0bf7a6f1a10"
+  },
+  {
+    "call_id": "5947494",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5947494/biolinkbert/analysis.json": "eee8a5fc6f3d5a0f669b4b5e1e0bece914e933f6b3f91a00883a2852ed10d950",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5947494/biolinkbert/analysis.json": "08463d6f1acb58cdae793fbb17039e8738368b056ad943334a1fa987f0c56c4b"
+    },
+    "output_sha256": "85b88ea3e3a7ecc66dfc11a54195f4bb6f110ccabd4cf5fd568b04c6405336ba"
+  },
+  {
+    "call_id": "5947494",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5947494/specter2/analysis.json": "1a5eb4f9d10c7d2d72534f8ad07585d251278208f1deb164e98a948b1157f2eb",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5947494/specter2/analysis.json": "f6cb0c45870d1cbbd8673682f16db07bf8b6f4098009e15cb78382666381c3f4"
+    },
+    "output_sha256": "28eac7a210a467d4b00aa43b4c52787339897083c8ed9c067566c6321a897e4c"
+  },
+  {
+    "call_id": "5947496",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5947496/biolinkbert/analysis.json": "7778622d642f11016f063babac6cd48845241b9005cd66af3703e5f767b0d739",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5947496/biolinkbert/analysis.json": "185e967bc274911a61f6762ce3dd9572d465d1240eae085ee8ebedc120e54e1b"
+    },
+    "output_sha256": "9699240555f4e234b5a29e0ecee5666f427e7e9f6fd0f3babe88d97870889029"
+  },
+  {
+    "call_id": "5947496",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5947496/specter2/analysis.json": "e05156acd588f0a7ec2c01f1034ee2465749c23d62df0d78339b37fc9ae30ed8",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5947496/specter2/analysis.json": "60821da6cd302d78507d874d60186f370205e72c8cc2292131e8a363107ceab7"
+    },
+    "output_sha256": "618c9d4c461732c43e7bf87dd899b2204924c6e29f1f2e069af9578c8d3722b5"
+  },
+  {
+    "call_id": "5947498",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5947498/biolinkbert/analysis.json": "6680100f5b32a2e127c01b20635c981887a3db20997c6a990e1aa9f8d21b34c9",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5947498/biolinkbert/analysis.json": "79a2d01a3593391fefdfba1e0581f7aa5c0e10e361cce23bae44e1a933cbc23e"
+    },
+    "output_sha256": "f67780325c3f50fcd1ac5fe072ae315474842c755f6f5300ba0a449f1f60a696"
+  },
+  {
+    "call_id": "5947498",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5947498/specter2/analysis.json": "bd7d78134a98ed8c4496f6cd41764f4f2ec3689a6768bb6a87d33f3a469a710c",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5947498/specter2/analysis.json": "b1def5ab293673d5f6c885f08575000fa8ea9cf2d43dc6fc9bbabc9c74dbacd3"
+    },
+    "output_sha256": "474c4e06fb54f639c4ea4192716cd9864d4a25b87a3cc64b30ef3ca45bf2f2d5"
+  },
+  {
+    "call_id": "5977839",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5977839/biolinkbert/analysis.json": "a3752ea2ad8e6467a84eeb0658f65fdf1ee19d3bb19f82832fe26fbb15ff5fe3",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5977839/biolinkbert/analysis.json": "bcddd325d66e56a852a39b5438fcf36d4639583745d6e12809ef4772fdddffc6"
+    },
+    "output_sha256": "c94379e16da6a29550e5734cbcc36365a4f6a81186ee9af70c9676a353bd7b05"
+  },
+  {
+    "call_id": "5977839",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5977839/specter2/analysis.json": "1517a640507d42c844deab540f587025efa5c286372248b9e559307c04183d28",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5977839/specter2/analysis.json": "b4dc9f1e80903ebdd600d0e70ba546ddd82ca0a08b0a611f306b63d27261c2de"
+    },
+    "output_sha256": "47911e51a187a03dd2e9d482aba1e9670dc9300c1a346d6f4e46d90080866412"
+  },
+  {
+    "call_id": "5981364",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981364/biolinkbert/analysis.json": "08fcace1a7a116bcb1b19b3959f59b9befe5d6f33f5814a625be749bded69f58",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981364/biolinkbert/analysis.json": "1b6320b2a794833e91666738e824988f110dedb8e3dab52c41f0444175c8bc1f"
+    },
+    "output_sha256": "4cf3e1618d79d2d36995bbc49e482a0a78e205f98887ea5071b621f286583c70"
+  },
+  {
+    "call_id": "5981364",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981364/specter2/analysis.json": "fabe82d2db7e88486284123314a7a5440ad47c4012553f719a8f9b4465642c86",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981364/specter2/analysis.json": "95c73418109fd8e1e7d4d2d8bee638b09efaae3b61cd3f87dddfb9fa32b6431d"
+    },
+    "output_sha256": "67fdb691d1b26d026909e422fb0795e7ec370e6dc2ff82a0ebb368fd28741f00"
+  },
+  {
+    "call_id": "5981491",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981491/biolinkbert/analysis.json": "042c4a347f47c6460d37cd282a362f87edcc18fa97f3399926be51d41592ec6e",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981491/biolinkbert/analysis.json": "af878544e2a078dc16e91c74669826082d7e3e54a7c33a0dc7ea0d417f867fb4"
+    },
+    "output_sha256": "af1843fab741fd7e2d669c2b7da64e93bb5c878bb27daac8a431a23139750833"
+  },
+  {
+    "call_id": "5981491",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981491/specter2/analysis.json": "1f1c47dd45a7e415e841b919f0ed86a2281e0a16e426dd1c0a56e8dac063b3d5",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981491/specter2/analysis.json": "dd6b6fa904e62922ef525c7ddc2996b0368584da226382ba49c394f19b946ffa"
+    },
+    "output_sha256": "c5b9b9f931bd1b54c84b4b8732ea165fbd5f6ea6b6257fac37da0be3ea945277"
+  },
+  {
+    "call_id": "5981798",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981798/biolinkbert/analysis.json": "0182523bc03e7b14c30c9546911316dbc142408897866077eb9d68264140c35e",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981798/biolinkbert/analysis.json": "e4f71f4d2e276bd23aaf2c503ab09c0398dcfe92261c793cd29b013b12a62129"
+    },
+    "output_sha256": "5dc7a06a248815d0e93116e1097ae3322ca3d95159a77c37617566d9f039e624"
+  },
+  {
+    "call_id": "5981798",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981798/specter2/analysis.json": "78638cc922ea6b7ca84c6adb796c94fceb6bf6d7c7ba7ac022a0cda487b56578",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981798/specter2/analysis.json": "38ac48e6b3171c1b17c606affd292de288a979937332b5e989e495a809545d63"
+    },
+    "output_sha256": "64a2520ccb7a3664b0c34fd1cdcedc77bbbc61208f9f3ff94b91aee6ef40be46"
+  },
+  {
+    "call_id": "5981799",
+    "encoder_key": "biolinkbert",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981799/biolinkbert/analysis.json": "a9fae7c30ee377292832d7400ec31957d6887c797ec4517111d4ad6c3fa84d6d",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981799/biolinkbert/analysis.json": "0638fbc28efdf7c4d0fd08a9dcfcf01e455f5e38438345cf350564963f3735e1"
+    },
+    "output_sha256": "77c7fbd64fe304b39b32e50b6272fd20d74901c72404b83be9733502d7a6129f"
+  },
+  {
+    "call_id": "5981799",
+    "encoder_key": "specter2",
+    "source_sha256": {
+      "results-NOVO/novo_56calls_20261130_v1/new_proposal_analyses/calls/5981799/specter2/analysis.json": "8bb2b6017a1f1804874bdb05b40787665ddd899e26cd0de44107ea2330aa2602",
+      "results-NOVO/novo_44calls_reviews_20261130_v1/calls/5981799/specter2/analysis.json": "22159dd4597a46754ed0d4f9ce03569b58f412c82d2e010408f8193268673d2d"
+    },
+    "output_sha256": "901bfc305f9cde37def1f8795c55b0df086b6b798e3cf2337a8ae9f626bffd09"
+  }
+]

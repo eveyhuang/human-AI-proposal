@@ -1,0 +1,42 @@
+{
+  "primary_representation": "scientific_abstract_v1",
+  "component_representation": "extracted_provisional",
+  "review_representation": "appraisal_provisional",
+  "primary_encoder": "biolinkbert",
+  "robustness_encoders": [
+    "specter2"
+  ],
+  "primary_family_size": 9,
+  "primary_correction": "holm",
+  "inference_policy": "descriptive_v1",
+  "seed": 20261120,
+  "matching_draws": 32,
+  "reference_draws": 64,
+  "neighborhood_k": 3,
+  "metrics": [
+    "spread",
+    "vendi_q1",
+    "ripley_excess",
+    "coverage",
+    "density",
+    "nearest_neighbor",
+    "mmd2",
+    "wasserstein",
+    "participation_ratio",
+    "effective_rank",
+    "simpson_similarity",
+    "simpson_categorical",
+    "region_coverage",
+    "mesh_coverage"
+  ],
+  "ripley_radius_policy": "comparison_pooled_cosine_q01_q50_32",
+  "ripley_radii": null,
+  "rbf_sigma": null,
+  "coverage": {
+    "calibration_n": null,
+    "reference_n": null,
+    "threshold": null,
+    "threshold_provenance": null,
+    "seed": 20261120
+  }
+}

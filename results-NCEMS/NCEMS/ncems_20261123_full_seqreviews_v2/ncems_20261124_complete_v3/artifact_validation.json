@@ -1,0 +1,26 @@
+{
+  "run_id": "ncems_20261123_full_seqreviews_v2",
+  "analysis_version": "ncems_20261124_complete_v3",
+  "status": "passed",
+  "notebooks_verified": 9,
+  "measurement_sources": {
+    "P05": 201,
+    "P10": 731
+  },
+  "generation_yield": {
+    "proposal": {
+      "scheduled": 207,
+      "accepted": 178
+    },
+    "review": {
+      "scheduled": 765,
+      "accepted": 646
+    }
+  },
+  "metric_rows": 940464,
+  "supported_metric_rows": 63422,
+  "figure_groups": 15,
+  "scientific_validation": "unverified",
+  "review_contrast_aggregates_verified": 19152,
+  "scope": "Technical artifact checks; not external scientific validation."
+}

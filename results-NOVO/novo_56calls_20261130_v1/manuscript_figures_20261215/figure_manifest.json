@@ -1,0 +1,245 @@
+{
+  "study": "NCEMS and NOVO",
+  "palette": {
+    "human": "#DC143C",
+    "ai": "#4A90E2",
+    "conditions": [
+      "#9ECAE1",
+      "#4292C6",
+      "#08519C"
+    ],
+    "spread": "#08519C",
+    "richness": "#6BAED6",
+    "reference": "#606060",
+    "text": "#222222"
+  },
+  "width_cm": 17.8,
+  "png_dpi": 400,
+  "files": {
+    "abstracts": {
+      "title": "Proposal spread and effective richness",
+      "png_sha256": "cac1bfd3859a52bd510f9020b9aa1d2509a9b24287808987437c44ae95a39391",
+      "sources": [
+        "abstracts",
+        "richness"
+      ]
+    },
+    "reviews": {
+      "title": "Spread of reviews of the same proposal",
+      "png_sha256": "cd49b0f8240242016e5c507ccd4ac4e1823417d788667e34fbe963dd7824f3e2",
+      "sources": [
+        "reviews"
+      ]
+    },
+    "prompts": {
+      "title": "Proposal spread relative to independent Gemini",
+      "png_sha256": "d88e285131d918eeebf0fcddc019c4a6f4e3b14e44903d2a3d8c8335d0c870f4",
+      "sources": [
+        "prompts"
+      ]
+    },
+    "richness": {
+      "title": "Effective richness relative to human proposals",
+      "png_sha256": "cc6429b0322992b8655bef4943d44c0825ecfc419f867da2387fd2e260d311ca",
+      "sources": [
+        "richness"
+      ]
+    },
+    "groups": {
+      "title": "Groups of similar proposals",
+      "png_sha256": "0ca341f74da7d7dfa8f4d3f600bd8c88e5e6fccc1b3a9cb4d55a3f9ff41a1d9e",
+      "sources": [
+        "groups"
+      ]
+    },
+    "neighbors": {
+      "title": "Proposal pairs at or below 0.95 similarity",
+      "png_sha256": "c0d84d5cd0fc312f6cad619a614f5ac433e0403d7d2bbc86b4b83916ef209971",
+      "sources": [
+        "neighbors"
+      ]
+    },
+    "held": {
+      "title": "Matching held-out human proposals",
+      "png_sha256": "256395afef41f7c77a990b3504b3c434bb102db4357087deb98e5bf5f37681ff",
+      "sources": [
+        "held"
+      ]
+    },
+    "edges": {
+      "title": "AI matches by the number of similar human proposals",
+      "png_sha256": "57f3c0000b2085938f7b11af5f6483707922aa16807706f0ca26f4a781944206",
+      "sources": [
+        "edges"
+      ]
+    },
+    "direction": {
+      "title": "Matches by starting set",
+      "png_sha256": "f03bb2e7d9aa1332a7cb08ba2978d4c4124561f919db8276c1b4bedd84a387a7",
+      "sources": [
+        "direction"
+      ]
+    },
+    "appraisals": {
+      "title": "Spread of AI judgments relative to human judgments",
+      "png_sha256": "a828d655f3af0432262706c099732be1adbbc80de7daef9a69dd81c3a7474f9b",
+      "sources": [
+        "appraisals"
+      ]
+    },
+    "mention": {
+      "title": "Reviews that mention methods",
+      "png_sha256": "895bba19808ff48f768be1a5dbc149b10fe85acf1d7d42494180488a4abcc080",
+      "sources": [
+        "mention"
+      ]
+    },
+    "partsC": {
+      "title": "Spread by proposal component",
+      "png_sha256": "a30d6c36a47d6cca25eeadfe47d1ab904a74f61e83623b04d67f982370ebdcc7",
+      "sources": [
+        "partsC"
+      ]
+    },
+    "partsV": {
+      "title": "Spread by proposal component",
+      "png_sha256": "f04d8d26f7439b44eead6c10d9d3f198f8cb2ab2f7efa2355b2415a69df0a537",
+      "sources": [
+        "partsV"
+      ]
+    },
+    "stanceC": {
+      "title": "Spread of praise and criticism",
+      "png_sha256": "c2f547d00c0fb7012c77592f9cf7edb9df0489ead078c98827e86b349d427c5f",
+      "sources": [
+        "stanceC"
+      ]
+    },
+    "stanceV": {
+      "title": "Spread of praise and criticism",
+      "png_sha256": "e2a1da89dfcd6f5c15cf9667d79957899c6a6944f8b98f55758b9e0589a6d527",
+      "sources": [
+        "stanceV"
+      ]
+    },
+    "literature": {
+      "title": "Effective number of research areas",
+      "png_sha256": "73cbe722edfa55214a5855851cf3746f69a027f6cfbd297c24a85cfa8dde49f4",
+      "sources": [
+        "literature"
+      ]
+    },
+    "score": {
+      "title": "Reviewer scores and funding",
+      "png_sha256": "c04c10d883ab0e292ab75e4e2070c394596c9342188dfdf2ff7c20c615c5fe29",
+      "sources": [
+        "score"
+      ]
+    },
+    "fund": {
+      "title": "Similarity and funding",
+      "png_sha256": "885e990170dadf5d2f4f339ffb020bd1ef5730895e7865692b13850fba9e0639",
+      "sources": [
+        "fund"
+      ]
+    },
+    "pool": {
+      "title": "Review spread within proposals and calls",
+      "png_sha256": "bf370ff801503d6f7c3aeba09fb434193812f08745c2558a8a66d27572d526e8",
+      "sources": [
+        "pool"
+      ]
+    },
+    "reach": {
+      "title": "Human reviews with a similar review",
+      "png_sha256": "3dd6f9dfb66559d1cb45f7b5262e55df026816c2444f73476a00989cec42d70f",
+      "sources": [
+        "reach"
+      ]
+    },
+    "chains": {
+      "title": "Sequential proposals in complete calls",
+      "png_sha256": "e40806bef64686e796d8b475a7edeb6bc327a4e50e4dff2f7784a146cb03a37f",
+      "sources": [
+        "chains"
+      ]
+    },
+    "primary": {
+      "title": "Independent AI relative to humans",
+      "png_sha256": "089b995a78817d6983de6d7bd464cefa4a1da3c77d150e3e9a4d44bbaaf3cd3a",
+      "sources": [
+        "primary"
+      ]
+    },
+    "heldB": {
+      "title": "Matching held-out human proposals",
+      "png_sha256": "3befba537a9ec7330e1970b9568569231fb55079cfb613a5a1fe560894323707",
+      "sources": [
+        "heldB"
+      ]
+    },
+    "seqC": {
+      "title": "Sequential AI matches",
+      "png_sha256": "0db2269bb21806780db5d1e3f38e2181253e99884cf04d8e8512b3b659b1980f",
+      "sources": [
+        "seqC"
+      ]
+    },
+    "seqV": {
+      "title": "Sequential AI matches",
+      "png_sha256": "90ff9bf3974f3e29a757845fc96f4276fe58d1269553cab01b43aa12804166c0",
+      "sources": [
+        "seqV"
+      ]
+    },
+    "poolB": {
+      "title": "Review spread by text model",
+      "png_sha256": "cdd6e4d2523b065c5c0eaf598f504efc229529a54dd46b40ff53f5b7487ffbca",
+      "sources": [
+        "poolB"
+      ]
+    },
+    "fundB": {
+      "title": "Similarity and funding by text model",
+      "png_sha256": "156aaabcf620d681bfb37a33dd2b8c1d9781dcb434a9af099818b811ec3a6642",
+      "sources": [
+        "fundB"
+      ]
+    },
+    "wordC": {
+      "title": "Two-word phrase diversity",
+      "png_sha256": "6bb1d8728a9c57141a363d0dd8104b5e1b489b12e027beb393722944c7ea8bc7",
+      "sources": [
+        "wordC"
+      ]
+    },
+    "wordV": {
+      "title": "Distinct words in 50-word windows",
+      "png_sha256": "244dc37d4c850b60a85427b8a44fb25816a6d10e124236a8c7589dfd2be52a22",
+      "sources": [
+        "wordV"
+      ]
+    },
+    "length": {
+      "title": "Spread after matching length",
+      "png_sha256": "36303ecf4b3f66f103acb9d72c63f23ea40d62e3b6836a2f8ea1cf62e73bcc93",
+      "sources": [
+        "length"
+      ]
+    },
+    "group_rates": {
+      "title": "Groups per 100 matched proposals",
+      "png_sha256": "b235d4fb1004c587979a74419292a9676365290c9bd799a6653b786a47e47ad2",
+      "sources": [
+        "group_rates"
+      ]
+    },
+    "multiscale": {
+      "title": "Excess close neighbors",
+      "png_sha256": "2ac9fe0022041463bf88094e610f879d0b0b8a65347221f55d272fc628aadfbb",
+      "sources": [
+        "multiscale"
+      ]
+    }
+  }
+}

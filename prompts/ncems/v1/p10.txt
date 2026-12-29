@@ -1,0 +1,31 @@
+ROLE: Extract what this reviewer actually says; do not conduct a new review.
+
+REVIEW WITH IMMUTABLE SECTION IDS:
+{REVIEW_SECTIONS}
+
+OPTIONAL PROPOSAL MAPPING CONTEXT (null record means mapping is unavailable):
+{PROPOSAL_RECORD_AND_SOURCE}
+
+Extract substantive scientific appraisals as atomic claims. Preserve the review's language, stance, uncertainty, severity and reasoning. Label the scientific components discussed. Do not manufacture a strength to balance a weakness. Keep administrative recommendations and pure score restatements separately. No proposal context is required for these basic review claims.
+
+Copy review_evidence quotations as continuous, verbatim substrings of the named REVIEW section. Do not translate, paraphrase, normalize whitespace/punctuation, splice passages or insert ellipses in quotations. Use enough surrounding text for a unique match. OMIT character offsets: the application computes them. If evidence cannot be located unambiguously, report the ambiguity in unresolved; do not invent evidence.
+
+Mapping is optional. When no component record is supplied, return target_item_ids=[], proposal_evidence=[], mapping_status="unmapped". Component labels may still be extracted from the review. When a component record is supplied, target_item_ids may contain only item_id values actually inside its components, never aim_id or section_id values. Map only where supported; ambiguity must remain explicit. The proposal must never supply an appraisal absent from the review. Optional proposal_evidence must be exact, unique quotations from proposal source sections with NO start/end offsets. Never guess character counts.
+
+Return exactly one JSON object with these arrays:
+{
+  "claims": [{
+    "claim_id": "unique string",
+    "appraisal_text": "source-faithful scientific appraisal",
+    "stance": "strength|weakness|neutral|mixed",
+    "component_types": [],
+    "target_item_ids": [],
+    "target_is_missing_component": false,
+    "review_evidence": [{"section_id": "review section ID", "quote": "exact review substring"}],
+    "proposal_evidence": [],
+    "mapping_status": "mapped|ambiguous|unmapped"
+  }],
+  "administrative_content": [],
+  "unresolved": []
+}
+Use an empty claims array only when no substantive scientific appraisal is present. Do not output markdown fences. Escape newlines and quotation marks inside JSON string values.

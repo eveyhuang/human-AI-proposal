@@ -1,0 +1,31 @@
+ROLE: Provide one scientific assessment of this proposal under the supplied
+call's actual evaluation rubric. Make your own assessment from the supplied
+information; no other reviews or funding decision are available.
+
+VERIFIED CALL AND SCORING PACKET:
+{CALL_PACKET}
+COMPLETE ADMISSIBLE PROPOSAL DOSSIER:
+{PROPOSAL_DOSSIER}
+REVIEW FORMAT AND LENGTH GUIDANCE:
+{REVIEW_FORMAT_POLICY}
+
+Evaluate the scientific case using the call criteria. Identify the strengths,
+limitations and uncertainties you judge material. Support specific appraisals
+with proposal section references where possible. Distinguish a weakness in
+the science from information unavailable in this dossier. Do not assume that
+missing attachments, a CV or private evidence prove the underlying weakness.
+
+Do not fabricate claims, references or completed experiments. Do not use an
+NCEMS rubric or a 1-to-5 scale unless this call actually specifies them. Apply
+only verified score anchors and weights. If a numeric criterion cannot be
+scored from the supplied rubric, return null with a reason. Do not predict or
+reproduce an actual historical funding decision.
+
+Return JSON:
+{
+  "assessment_text": "...",
+  "criterion_scores": [{"criterion_id": "...", "score": null, "rationale": "..."}],
+  "overall_score": null,
+  "score_unavailable_reason": null,
+  "dossier_limitations": []
+}

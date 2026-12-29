@@ -1,0 +1,66 @@
+{
+  "version": "ncems_v1",
+  "json_serialization": "compact_v1",
+  "templates": {
+    "P01": {
+      "file": "p01.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "sha256": "d534e33da14c616641808140b1f27fd0bddce8d5d6efb99ab78e3a6a76f6e4e4",
+      "references": []
+    },
+    "P02": {
+      "file": "p02.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "sha256": "6ad89834b5880f520e6ff7b9c601a4d1fca3cd0d1cb365c46c9bd4a05fcdd142",
+      "references": [],
+      "base": "P01"
+    },
+    "P03": {
+      "file": "p03.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "sha256": "a2c11d1682d8c0779f470d3c0a07af050585dded90214bd51eb6627032b0276a",
+      "references": [],
+      "base": "P01"
+    },
+    "P08": {
+      "file": "p08.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "sha256": "61edd1133e72ba7f93fcff323f03f3fe2b257f7c54e7fb3e866aaa94d4e60b3a",
+      "references": []
+    },
+    "P09": {
+      "file": "p09.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "sha256": "ec00232f5f726f2443bed8d5d1c74b315451e8325d07b52dfa91d2b04d44b219",
+      "references": [],
+      "base": "P08"
+    },
+    "P13": {
+      "file": "p13.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "sha256": "5400259ba27d9e96d0df4ce189397da2fd909d0575158db717fb7411d5f620a1",
+      "references": [],
+      "base": "P08"
+    },
+    "P10": {
+      "file": "p10.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "references": [],
+      "sha256": "0f332309604fbc6b48102d3a6e448e90c50a709fb8f680d827e90151f70aeadc"
+    },
+    "P05": {
+      "file": "p05.txt",
+      "version": "ncems_v1",
+      "status": "active",
+      "references": [],
+      "sha256": "103c94b7a0d356e4b5d09c465a522c6a9c7a96006a7192e1a664e09777a2cc74"
+    }
+  }
+}

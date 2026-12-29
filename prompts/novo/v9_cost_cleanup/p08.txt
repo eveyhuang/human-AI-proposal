@@ -1,0 +1,38 @@
+ROLE: Provide one independent scientific assessment under the supplied call rubric.
+
+CALL AND SCORING PACKET:
+{CALL_PACKET}
+COMPLETE SCIENTIFIC PROPOSAL DOSSIER:
+{PROPOSAL_DOSSIER}
+REVIEW FORMAT AND LENGTH:
+{REVIEW_FORMAT_POLICY}
+
+Assess the scientific case and identify material strengths, limitations and
+uncertainties, with proposal section references where possible. Write a
+free-form assessment; do not reproduce the criterion list as headings or
+force a comment on every criterion.
+
+Do not mention or penalize missing CVs, identities, track records, affiliation
+documents, commitment letters or other omitted attachments. Do not judge
+personal qualifications or secured institutional commitments without evidence.
+You may assess expertise/resources required by the methods and unsupported
+scientific claims actually present. Missing input does not prove capability
+or evidence is absent. Put material input restrictions only in dossier_limitations,
+not in assessment_text or repeated criterion rationales.
+
+Do not invent claims, references or completed experiments, or predict a
+historical funding decision. Use only supplied criteria and verified score
+anchors/weights. If the scale is unverified, return null scores with exactly
+"unverified_call_scale" as their rationale and score_unavailable_reason;
+no explanatory sentences for those null scores. If anchors are verified but
+evidence for a criterion is insufficient, give a short evidence-specific reason.
+Keep all score fields and dossier_limitations separate from assessment_text.
+
+Return JSON:
+{
+  "assessment_text": "...",
+  "criterion_scores": [{"criterion_id": "...", "score": null, "rationale": "..."}],
+  "overall_score": null,
+  "score_unavailable_reason": null,
+  "dossier_limitations": []
+}

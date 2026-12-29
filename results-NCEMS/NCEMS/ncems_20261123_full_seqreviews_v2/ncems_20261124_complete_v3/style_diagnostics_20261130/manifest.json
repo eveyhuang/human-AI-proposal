@@ -1,0 +1,52 @@
+{
+  "version": "style_diagnostics_20261130",
+  "post_hoc": true,
+  "n_human": 23,
+  "n_ai": 178,
+  "classification": "5-fold OOF logistic regression, C=1, balanced classes, train-fold scaling; 10 fixed seeds; no p-values",
+  "adjustment": "5-fold cross-fitted Ridge on P05 surface features, preserve train mean then unit normalize; all 8 and length-only alpha=10 across 5 seeds; all-8 alpha=1/100 seed=42 sensitivity",
+  "interpretation": "Source-origin separability is not pure style or proof of a diversity confound. Adjustment can also remove content correlated with surface features. CV split ranges and panel subsampling ranges are not population confidence intervals. Sequential outputs are dependent; these are within-corpus diagnostics, not held-out-chain or held-out-model validation.",
+  "features": {
+    "all_8": [
+      "char_len",
+      "word_count",
+      "sentence_count",
+      "avg_sentence_len",
+      "type_token_ratio",
+      "comma_rate",
+      "digit_rate",
+      "uppercase_rate"
+    ],
+    "length_only": [
+      "char_len",
+      "word_count",
+      "sentence_count"
+    ],
+    "without_length_counts": [
+      "avg_sentence_len",
+      "type_token_ratio",
+      "comma_rate",
+      "digit_rate",
+      "uppercase_rate"
+    ]
+  },
+  "classification_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "input_sha256": {
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal/data/NCEMS-data/prepared/ncems_20261124_complete_v3/ncems_20261123_full_seqreviews_v2/biolinkbert/proposals/representations.json": "5082a67460f15237a3196a97e6f911856a9a1f9bbfb4566cf7ddb15164a0481f",
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/main_figures_pooled/sampling_registry.json": "2deb82643e3b23aac2c78f42bb60be5d5a83beb3bbc89575dfe1cb8d3afa065a",
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal/data/NCEMS-data/prepared/ncems_20261124_complete_v3/ncems_20261123_full_seqreviews_v2/biolinkbert/proposals/embeddings.json": "673118251a7e78b3c21faf33aa6971eb14f6908f0493246834ac255a3e4aafe1",
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal/data/NCEMS-data/prepared/ncems_20261124_complete_v3/ncems_20261123_full_seqreviews_v2/specter2/proposals/embeddings.json": "92e9aaaeb7f1b6b9c4df10c1c5358f75389fd318500243f1e72ea6ab79799c7e",
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/main_figures_pooled/pooled_results.json": "2cc7c7bddd61dbaf941762e82e54aea1391e4d6005d4eea64ab8f7d020528e2d"
+  }
+}

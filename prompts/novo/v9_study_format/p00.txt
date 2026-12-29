@@ -1,0 +1,18 @@
+ROLE: Extract the requirements of a funding call from its supplied historical
+materials. Preserve its scientific scope and actual review criteria.
+
+SOURCE MATERIALS WITH SECTION IDS:
+{CALL_SOURCE_SECTIONS}
+
+Return a JSON call packet with:
+call_id; source_hashes; deadline; language; scientific_scope;
+permitted_project_types; eligibility; required_sections;
+length_limits (value, unit, applicable section);
+evaluation_criteria (criterion_id, wording, weight if explicitly supplied);
+score_scale (allowed_values, anchors, favorable_direction);
+resource_or_preliminary_evidence_requirements; unresolved_fields.
+
+Every substantive field must include exact source quotes and section IDs.
+Do not convert source-document character counts into application limits.
+Do not infer weights, score meanings or missing eligibility rules. Distinguish
+mandatory requirements from examples and advice. Mark missing facts unresolved.

@@ -1,0 +1,204 @@
+{
+  "analysis": {
+    "primary_representation": "scientific_abstract_v1",
+    "component_representation": "extracted_provisional",
+    "review_representation": "appraisal_provisional",
+    "primary_encoder": "biolinkbert",
+    "robustness_encoders": [
+      "specter2"
+    ],
+    "primary_family_size": 9,
+    "primary_correction": "holm",
+    "inference_policy": "descriptive_v1",
+    "seed": 20261120,
+    "matching_draws": 32,
+    "reference_draws": 64,
+    "neighborhood_k": 3,
+    "metrics": [
+      "spread",
+      "vendi_q1",
+      "ripley_excess",
+      "coverage",
+      "density",
+      "nearest_neighbor",
+      "mmd2",
+      "wasserstein",
+      "participation_ratio",
+      "effective_rank",
+      "simpson_similarity",
+      "simpson_categorical",
+      "region_coverage",
+      "mesh_coverage"
+    ],
+    "ripley_radius_policy": "comparison_pooled_cosine_q01_q50_32",
+    "ripley_radii": null,
+    "rbf_sigma": null,
+    "coverage": {
+      "calibration_n": 6,
+      "reference_n": 8,
+      "threshold_rule": "human_calibration_to_reference_nn_q90_v1",
+      "quantile": 0.9,
+      "seed": 20261120,
+      "rotation_count": 1,
+      "interpretation": "exploratory geometric screening; one fixed split, no scientific equivalence claim"
+    },
+    "snapshot_policy": {
+      "version": "gemini_recovered_outputs_20261124",
+      "generation_run": "ncems_20261123_full_seqreviews_v2",
+      "accepted_ai_proposals": 178,
+      "accepted_ai_reviews": 646,
+      "scheduled_proposals": 207,
+      "scheduled_reviews": 765,
+      "no_generation_refill": true,
+      "literature_snapshot": "2010-01-01 through 2026-05-25; shared retrospective reference, not a historical pre-call cutoff",
+      "recovery_chain_included": true
+    },
+    "literature_compatibility": {
+      "biolinkbert": {
+        "corpus_hash": "52c2a32c78b882a78d345288d69112e634ca8356c6fb7dafe64f62e409f28158",
+        "map_hash": "bafbbb33f27dcb910d36a308e066cefe79da60178bea6125dad8b7608d839de8",
+        "n_regions_total": 12,
+        "manifest_path": "/Users/eveyhuang/Documents/NICO/human-AI-proposal/data/NCEMS-data/prepared/ncems_20261124_observed_v1/literature/biolinkbert/manifest.json"
+      },
+      "specter2": {
+        "corpus_hash": "52c2a32c78b882a78d345288d69112e634ca8356c6fb7dafe64f62e409f28158",
+        "map_hash": "97f6097586765ac87b4fa16d697c0a0d378004088b34d0a7a9598b8b1ca571eb",
+        "n_regions_total": 12,
+        "manifest_path": "/Users/eveyhuang/Documents/NICO/human-AI-proposal/data/NCEMS-data/prepared/ncems_20261124_observed_v1/literature/specter2/manifest.json"
+      }
+    },
+    "recovery_runs": [
+      "ncems_20261124_gemini_sequential_recovery_v1"
+    ]
+  },
+  "encoders": {
+    "biolinkbert": {
+      "encoder_key": "biolinkbert",
+      "model_id": "michiyasunaga/BioLinkBERT-large",
+      "encoder_revision": "1eb6d81c5fc1c42d3a43c71956b0e526558ae053",
+      "tokenizer_revision": "1eb6d81c5fc1c42d3a43c71956b0e526558ae053",
+      "device": "mps",
+      "batch_size": 8,
+      "local_files_only": true
+    },
+    "specter2": {
+      "encoder_key": "specter2",
+      "model_id": "allenai/specter2_base",
+      "encoder_revision": "3447645e1def9117997203454fa4495937bfbd83",
+      "tokenizer_revision": "3447645e1def9117997203454fa4495937bfbd83",
+      "adapter_id": "allenai/specter2",
+      "adapter_revision": "2081559630a80fc5851d8f798a05ba81e9468089",
+      "device": "mps",
+      "batch_size": 8,
+      "local_files_only": true
+    }
+  },
+  "scoring_policy": {
+    "version": "ncems_legacy_category_mean_v1",
+    "source_reference": "src/prompt_templates.py::eval_ncems_criteria (category_average and final_numeric_score instructions); archived review_criteria.json for 1\u20135 subcriterion anchors",
+    "provenance": "Existing NCEMS AI-review prompt rule, carried forward as the generated-review policy; not a claim that every historical human reviewer used this aggregation.",
+    "subcriterion_allowed_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "subcriterion_counts": {
+      "scientific_merit_and_innovation": 3,
+      "feasibility": 1,
+      "data_sources_and_limitations": 2,
+      "open_science_compliance": 1
+    },
+    "category_score_rule": "For each category, score its stated subcriteria on their anchored integer 1\u20135 scales and take their arithmetic mean, rounded to one decimal. A one-subcriterion category uses that score directly. Return this category mean in criterion_scores.score.",
+    "category_allowed_values": {
+      "scientific_merit_and_innovation": [
+        1.0,
+        1.3,
+        1.7,
+        2.0,
+        2.3,
+        2.7,
+        3.0,
+        3.3,
+        3.7,
+        4.0,
+        4.3,
+        4.7,
+        5.0
+      ],
+      "feasibility": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "data_sources_and_limitations": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "open_science_compliance": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    },
+    "overall_score_rule": "Take the unweighted arithmetic mean of the four category scores and round to one decimal. Each category has 25% weight, regardless of its subcriterion count. Return the result in overall_score.",
+    "overall_allowed_values": [
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2.0,
+      2.1,
+      2.2,
+      2.3,
+      2.4,
+      2.5,
+      2.6,
+      2.7,
+      2.8,
+      2.9,
+      3.0,
+      3.1,
+      3.2,
+      3.3,
+      3.4,
+      3.5,
+      3.6,
+      3.7,
+      3.8,
+      3.9,
+      4.0,
+      4.1,
+      4.2,
+      4.3,
+      4.4,
+      4.5,
+      4.6,
+      4.7,
+      4.8,
+      4.9,
+      5.0
+    ],
+    "favorable_direction": "higher",
+    "rounding": "one decimal; nearest, halves upward",
+    "unrateable_allowed": false
+  }
+}

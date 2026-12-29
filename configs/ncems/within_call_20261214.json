@@ -1,0 +1,36 @@
+{
+  "study": "ncems_20261123_full_seqreviews_v2",
+  "analysis_version": "ncems_20261124_complete_v3",
+  "status": "Exploratory follow-up, within the observed pooled call, after inspecting descriptive results. No population or randomized treatment claims.",
+  "seed": 20261214,
+  "permutations": 4999,
+  "bootstrap": 10000,
+  "alpha": 0.05,
+  "two_sided": true,
+  "multiple_testing": "Holm within the named families, across both encoders where relevant. Pointwise intervals.",
+  "families": {
+    "whole": "10 tests. Spread and effective richness for independent and persona proposals plus independent review spread for both encoders.",
+    "proposal_detail": "Independent SPECTER2 component spread (5), plus independent and persona SPECTER2 group counts and pair shares at 0.95, literature breadth, wording and held-out matches, with held-out matches also under BioLinkBERT (17).",
+    "review_detail": "Remaining whole-review prompts on both encoders (4), independent components (5), praise and criticism in two prompts (4), differences between praise and criticism (2), methods mention rates (2) and direct focus vs independent spread (1), 18 tests.",
+    "funding": "Four separate tests of funding discrimination for the same 14 proposals. Correct across human and three AI score sources."
+  },
+  "proposal": {
+    "estimand": "AI mean over the archived 1,000 matched panels vs fixed human set, absolute log ratio for spread and Vendi, absolute difference otherwise. Reuse the panel positions under every relabeling.",
+    "null": "Conditional on observed texts, the human and AI labels are exchangeable. This sharp distributional null is stronger than equality of one metric. Model heterogeneity, style and selection may violate it.",
+    "unit": "Independent generation relabels whole proposals. Persona permutes only within each original applicant profile, with one human position per profile. For held-out references keep test and cutoff groups fixed, and only permute within eligible reference profiles. No resampling individual sequential slots.",
+    "interval": "2.5th and 97.5th percentiles across archived panels measure AI selection variability only. Report counts reaching the human value for each generation condition.",
+    "replicates": "One observed call. One sequential chain per generator. Model-specific replication of whole proposal sets unavailable."
+  },
+  "review": {
+    "unit": "One paired effect per eligible proposal. All within-proposal review dependencies kept together.",
+    "estimand": "Mean log ratio, exponentiated. For mentions use paired differences in proportions. For stance use log ratio of ratios on common support.",
+    "null": "Independent proposal effects have symmetric signs about zero under the null. Exact two-sided sign flips of mean effects, paired Wilcoxon on absolute spread differences as sensitivity.",
+    "reviewer_dependence": "Reviewer numbers are local panel slots. Test assuming independent targets and repeat with perfect sign dependence within each historical cohort. No identification of actual reviewer links or protection against cross-cohort dependence.",
+    "interval": "10,000 paired proposal bootstrap draws stratified by cohort, pointwise 95% percentile intervals conditional on the observed panels."
+  },
+  "funding": {
+    "unit": "Whole proposal, with all reviewer scores attached. Fix the archived joint panel selections and recompute the mean AUC.",
+    "null": "Funding labels exchangeable within cohort, conditional on the number funded. Enumerate assignments exactly and double the smaller inclusive tail. Also report unrestricted exact sensitivity.",
+    "interval": "10,000 whole-proposal bootstrap draws stratified by cohort and funding. Conditional on observed panel distributions."
+  }
+}

@@ -338,7 +338,9 @@ def ripley_excess_area(X: np.ndarray, radii: Iterable[float], null_mean: np.ndar
     y = curve if null_mean is None else curve - np.asarray(null_mean, dtype=float)
     if radii_arr.size < 2:
         return float(np.nanmean(y))
-    return float(np.trapz(y, radii_arr))
+    # NumPy 2.4 removed trapz; retain identical trapezoidal integration on older installs.
+    integrate = np.trapezoid if hasattr(np, "trapezoid") else np.trapz
+    return float(integrate(y, radii_arr))
 
 
 def _rbf_kernel(X: np.ndarray, Y: np.ndarray, sigma: float) -> np.ndarray:

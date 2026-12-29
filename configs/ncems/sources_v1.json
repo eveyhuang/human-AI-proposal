@@ -1,0 +1,33 @@
+{
+  "schema_version": "ncems_sources_v1",
+  "proposal_sources": [
+    {
+      "cohort": "y1",
+      "path": "data/NCEMS-data/human-proposals/human-proposals-y1.json"
+    },
+    {
+      "cohort": "y2",
+      "path": "data/NCEMS-data/human-proposals/human-proposals-y2.json"
+    }
+  ],
+  "review_sources": [
+    {
+      "cohort": "y1",
+      "path": "data/NCEMS-data/reviews/human_reviews/human_reviews_human-y1.xlsx",
+      "sheet": "Sheet1"
+    },
+    {
+      "cohort": "y2",
+      "path": "data/NCEMS-data/reviews/human_reviews/human_reviews_human-y2.xlsx",
+      "sheet": "Sheet1"
+    }
+  ],
+  "call_path": "data/NCEMS-data/call_and_info.json",
+  "criteria_path": "data/NCEMS-data/reviews/evaluation_criteria.json",
+  "personas_path": "data/NCEMS-data/literature/persona_cards.json",
+  "expected_counts": {
+    "proposals": 23,
+    "raw_reviews": 85,
+    "eligible_reviews": 85
+  }
+}

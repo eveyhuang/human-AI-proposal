@@ -1,0 +1,154 @@
+{
+  "metadata": {
+    "analysis_version": "ncems_20261124_complete_v3",
+    "dataset": "NCEMS",
+    "run_id": "ncems_20261123_full_seqreviews_v2"
+  },
+  "reporting": {
+    "version": "ncems_reporting_20261209",
+    "decision_date": "2026-12-09",
+    "primary_encoder": "specter2",
+    "robustness_encoders": [
+      "biolinkbert"
+    ],
+    "literature_region_policy": "archived_bertopic_labels_via_current_nearest_pmid",
+    "literature_labels": "data/NCEMS-data/prepared/literature/lit_bertopic_assignments.csv",
+    "literature_labels_sha256": "8253bfb9a63bd95e101fdd9c20e80ecfa0ad526ca640bdb60727d39d140f4a92",
+    "main_coverage_display": "all23_legacy_geometry",
+    "supplemental_coverage_display": "disjoint_C6_H8_T9",
+    "inference_policy": "descriptive_v1",
+    "decision_provenance": "Explicit user reporting decision after inspecting both encoders and the literature-map sensitivity. This is a retrospective reporting update, not a change to the frozen November execution or a new preregistration.",
+    "labels_sha256": "8253bfb9a63bd95e101fdd9c20e80ecfa0ad526ca640bdb60727d39d140f4a92",
+    "encoder_order": [
+      "specter2",
+      "biolinkbert"
+    ]
+  },
+  "artifacts": [
+    {
+      "name": "Fig1_pooled_design",
+      "caption": "Pooled-model design. Reviews evaluate human proposals, not generated proposals. Main figures combine model outputs within each condition; they do not average model-level diversity estimates. Pool composition is documented in pool_composition.csv. Direct, complete-proposal generation and the current dependent sequential/focus-diverse policies are retained.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig1_pooled_design.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig1_pooled_design.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig1_pooled_design.svg"
+      ],
+      "encoder": null,
+      "reporting_role": "shared"
+    },
+    {
+      "name": "Fig2_pooled_proposals_specter2",
+      "caption": "A: combine models within each condition and draw 23 distinct AI proposals uniformly without replacement, 1,000 times. Points are arithmetic mean AI/human metric ratios; bars are 2.5th\u201397.5th percentiles of subsample values, not population confidence intervals. The same source IDs are used by both encoders. B: matched-n integrated neighbor excess with a separately calibrated comparison-specific radius range and 1,000 pooled null-reference draws; bars show mean excess, with AI subsampling ranges. C: fixed-128-word-token distinct-bigram ratios on P05 scientific abstracts and Vendi q=1 using the same samples. Shading shows subsampling ranges. Pools contain 68 independent, 50 sequential, and 60 persona proposals; model shares differ because of missing generations. No significance tests or independent-chain replication are implied.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig2_pooled_proposals_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig2_pooled_proposals_specter2.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig2_pooled_proposals_specter2.svg"
+      ],
+      "encoder": "specter2",
+      "reporting_role": "primary"
+    },
+    {
+      "name": "FigS1_heldout_coverage_specter2",
+      "caption": "A uses archived BERTopic article labels transferred by PMID to current encoder-specific nearest articles. B/C retain the disjoint C=6/H=8/T=9 geometry and human-only threshold. AI references are size eight, sampled 1,000 times. This is a secondary finite-reference comparison, distinct from main Figure 3, which evaluates all 23 humans. Ranges are subsampling ranges, not confidence intervals; matching is unvalidated geometry.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/FigS1_heldout_coverage_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/FigS1_heldout_coverage_specter2.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/FigS1_heldout_coverage_specter2.svg"
+      ],
+      "encoder": "specter2",
+      "reporting_role": "primary supplement"
+    },
+    {
+      "name": "Fig3_pooled_coverage_specter2",
+      "caption": "A: inverse Simpson effective occupied regions using archived BERTopic article labels, joined by PMID to each current encoder\u2019s nearest literature article. Same 1,000 size-23 samples as Figure 2; human set fixed at 23. B\u2013D: all-23 descriptive core\u2013edge reproduction; cutoff is the human q90 leave-one-out nearest-neighbor cosine distance. B: distance from the normalized human-vector centroid versus miss probability, averaged equally over the three conditions. C: density tertiles contain 8/8/7 humans; SPECTER2 ties cross group boundaries, so the nonmonotonic middle/core pattern is grouping-sensitive. D: mean human-without-AI and AI-without-human proportions for each condition. These are geometric counterparts, not validated idea identities; no inferential p-values or universal chance line. The disjoint nine-target endpoint is retained as FigS1. The direct full-space literature partition remains a sensitivity analysis.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig3_pooled_coverage_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig3_pooled_coverage_specter2.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig3_pooled_coverage_specter2.svg"
+      ],
+      "encoder": "specter2",
+      "reporting_role": "primary"
+    },
+    {
+      "name": "Fig4_pooled_reviews_specter2",
+      "caption": "A: each dot is one target proposal (23 in every condition). Human values use the actual panel; each AI value averages spread over every possible same-size panel from the pooled model reviews of that target. Boxes describe heterogeneity across targets, not independent resampling replicates. B: exp(equal-target mean log ratio) of expected exact-size AI-panel spread to human-panel spread; all/strength/weakness supports are stored separately. C: sample 2,000 joint panels across the same 14 human-scored targets (8 funded, 6 not), with each AI panel matching its target\u2019s human scored-review count. Blue points are mean AUC over joint-panel draws and bars their 95% subsampling ranges; red points are fixed human AUC. These are panel-selection ranges, not population confidence intervals. Scores retain the NCEMS rubric and are excluded from semantic vectors. Focus-diverse source reviews retain their sequential dependence; no new independent review chains are implied.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig4_pooled_reviews_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig4_pooled_reviews_specter2.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig4_pooled_reviews_specter2.svg"
+      ],
+      "encoder": "specter2",
+      "reporting_role": "primary"
+    },
+    {
+      "name": "Fig5_pooled_components_specter2",
+      "caption": "A: component-present proposal sets; 1,000 pooled AI samples match the human component count (hypothesis n=16; other primary components n=23). Numbers are mean AI/human spread ratios. B: pool resolved applicable reviews within target and condition, measure the fraction substantively discussing a component present in the human proposal, then average targets equally. This fraction equals the expected fraction in a uniformly sampled same-size panel; it measures attention, not validated recognition or correctness. T counts supported targets and missing requests are excluded, with scheduled counts retained in the table. C: enumerate pooled review panels at the number of human reviews containing the component, then compare spread within target and average log ratios equally over supported targets. Different component supports are labeled; cell differences are not significance tests. AI proposals in A are not the targets reviewed in B/C. Attention is encoder-independent and repeated in the robustness version.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig5_pooled_components_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig5_pooled_components_specter2.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig5_pooled_components_specter2.svg"
+      ],
+      "encoder": "specter2",
+      "reporting_role": "primary"
+    },
+    {
+      "name": "Fig2_pooled_proposals_biolinkbert",
+      "caption": "A: combine models within each condition and draw 23 distinct AI proposals uniformly without replacement, 1,000 times. Points are arithmetic mean AI/human metric ratios; bars are 2.5th\u201397.5th percentiles of subsample values, not population confidence intervals. The same source IDs are used by both encoders. B: matched-n integrated neighbor excess with a separately calibrated comparison-specific radius range and 1,000 pooled null-reference draws; bars show mean excess, with AI subsampling ranges. C: fixed-128-word-token distinct-bigram ratios on P05 scientific abstracts and Vendi q=1 using the same samples. Shading shows subsampling ranges. Pools contain 68 independent, 50 sequential, and 60 persona proposals; model shares differ because of missing generations. No significance tests or independent-chain replication are implied.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig2_pooled_proposals_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig2_pooled_proposals_biolinkbert.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig2_pooled_proposals_biolinkbert.svg"
+      ],
+      "encoder": "biolinkbert",
+      "reporting_role": "robustness"
+    },
+    {
+      "name": "FigS1_heldout_coverage_biolinkbert",
+      "caption": "A uses archived BERTopic article labels transferred by PMID to current encoder-specific nearest articles. B/C retain the disjoint C=6/H=8/T=9 geometry and human-only threshold. AI references are size eight, sampled 1,000 times. This is a secondary finite-reference comparison, distinct from main Figure 3, which evaluates all 23 humans. Ranges are subsampling ranges, not confidence intervals; matching is unvalidated geometry.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/FigS1_heldout_coverage_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/FigS1_heldout_coverage_biolinkbert.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/FigS1_heldout_coverage_biolinkbert.svg"
+      ],
+      "encoder": "biolinkbert",
+      "reporting_role": "robustness supplement"
+    },
+    {
+      "name": "Fig3_pooled_coverage_biolinkbert",
+      "caption": "A: inverse Simpson effective occupied regions using archived BERTopic article labels, joined by PMID to each current encoder\u2019s nearest literature article. Same 1,000 size-23 samples as Figure 2; human set fixed at 23. B\u2013D: all-23 descriptive core\u2013edge reproduction; cutoff is the human q90 leave-one-out nearest-neighbor cosine distance. B: distance from the normalized human-vector centroid versus miss probability, averaged equally over the three conditions. C: density tertiles contain 8/8/7 humans; SPECTER2 ties cross group boundaries, so the nonmonotonic middle/core pattern is grouping-sensitive. D: mean human-without-AI and AI-without-human proportions for each condition. These are geometric counterparts, not validated idea identities; no inferential p-values or universal chance line. The disjoint nine-target endpoint is retained as FigS1. The direct full-space literature partition remains a sensitivity analysis.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig3_pooled_coverage_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig3_pooled_coverage_biolinkbert.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig3_pooled_coverage_biolinkbert.svg"
+      ],
+      "encoder": "biolinkbert",
+      "reporting_role": "robustness"
+    },
+    {
+      "name": "Fig4_pooled_reviews_biolinkbert",
+      "caption": "A: each dot is one target proposal (23 in every condition). Human values use the actual panel; each AI value averages spread over every possible same-size panel from the pooled model reviews of that target. Boxes describe heterogeneity across targets, not independent resampling replicates. B: exp(equal-target mean log ratio) of expected exact-size AI-panel spread to human-panel spread; all/strength/weakness supports are stored separately. C: sample 2,000 joint panels across the same 14 human-scored targets (8 funded, 6 not), with each AI panel matching its target\u2019s human scored-review count. Blue points are mean AUC over joint-panel draws and bars their 95% subsampling ranges; red points are fixed human AUC. These are panel-selection ranges, not population confidence intervals. Scores retain the NCEMS rubric and are excluded from semantic vectors. Focus-diverse source reviews retain their sequential dependence; no new independent review chains are implied.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig4_pooled_reviews_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig4_pooled_reviews_biolinkbert.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig4_pooled_reviews_biolinkbert.svg"
+      ],
+      "encoder": "biolinkbert",
+      "reporting_role": "robustness"
+    },
+    {
+      "name": "Fig5_pooled_components_biolinkbert",
+      "caption": "A: component-present proposal sets; 1,000 pooled AI samples match the human component count (hypothesis n=16; other primary components n=23). Numbers are mean AI/human spread ratios. B: pool resolved applicable reviews within target and condition, measure the fraction substantively discussing a component present in the human proposal, then average targets equally. This fraction equals the expected fraction in a uniformly sampled same-size panel; it measures attention, not validated recognition or correctness. T counts supported targets and missing requests are excluded, with scheduled counts retained in the table. C: enumerate pooled review panels at the number of human reviews containing the component, then compare spread within target and average log ratios equally over supported targets. Different component supports are labeled; cell differences are not significance tests. AI proposals in A are not the targets reviewed in B/C. Attention is encoder-independent and repeated in the robustness version.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig5_pooled_components_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig5_pooled_components_biolinkbert.pdf",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/figures/production/Fig5_pooled_components_biolinkbert.svg"
+      ],
+      "encoder": "biolinkbert",
+      "reporting_role": "robustness"
+    }
+  ],
+  "pooling": "uniform over available outputs within condition (and target for reviews); no equal-model reweighting",
+  "source_manifest_sha256": "831884c32b1936de2fd9e188748f8b8b7b22c68694bc87440235d94fde39045c",
+  "code_sha256": "222a721738e25e40c8a27c37d67c4868da481986dceca7a753fb3b573a062162",
+  "sampling_registry_sha256": "2deb82643e3b23aac2c78f42bb60be5d5a83beb3bbc89575dfe1cb8d3afa065a"
+}

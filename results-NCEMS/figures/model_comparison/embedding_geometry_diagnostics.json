@@ -1,0 +1,67 @@
+{
+  "biolinkbert": {
+    "n_proposals": 201,
+    "embedding_dimensions": 1024,
+    "literature_pc1_pc2_variance": [
+      0.08433675020933151,
+      0.07191748917102814
+    ],
+    "proposal_variance_in_literature_2d": 0.09057303164573113,
+    "full_cosine_vs_2d_euclidean_spearman": 0.5869146138440966,
+    "descriptor": {
+      "adapter_id": null,
+      "adapter_revision": null,
+      "chunk_policy": "complete_content_assigned_once_v1",
+      "encoder_key": "biolinkbert",
+      "encoder_revision": "1eb6d81c5fc1c42d3a43c71956b0e526558ae053",
+      "execution_batch_size": 8,
+      "execution_policy": "padded_batched_equivalent_v1",
+      "hidden_layer": "last",
+      "input_policy": "same_scientific_text_v1",
+      "model_id": "michiyasunaga/BioLinkBERT-large",
+      "normalization": "l2",
+      "pooling": "assigned_token_weighted_mean_l2",
+      "schema_version": "study_encoder_v1",
+      "special_token_policy": "content_only",
+      "tokenizer_id": "michiyasunaga/BioLinkBERT-large",
+      "tokenizer_revision": "1eb6d81c5fc1c42d3a43c71956b0e526558ae053"
+    },
+    "map_hash": "bafbbb33f27dcb910d36a308e066cefe79da60178bea6125dad8b7608d839de8"
+  },
+  "specter2": {
+    "n_proposals": 201,
+    "embedding_dimensions": 768,
+    "literature_pc1_pc2_variance": [
+      0.06822226941585541,
+      0.04346601292490959
+    ],
+    "proposal_variance_in_literature_2d": 0.05343959588298198,
+    "full_cosine_vs_2d_euclidean_spearman": 0.47660528177012595,
+    "descriptor": {
+      "adapter_id": "allenai/specter2",
+      "adapter_revision": "2081559630a80fc5851d8f798a05ba81e9468089",
+      "chunk_policy": "study_long_input_cls_extension_v1",
+      "encoder_key": "specter2",
+      "encoder_revision": "3447645e1def9117997203454fa4495937bfbd83",
+      "execution_batch_size": 8,
+      "execution_policy": "padded_batched_equivalent_v1",
+      "hidden_layer": "last",
+      "input_policy": "same_scientific_text_v1",
+      "model_id": "allenai/specter2_base",
+      "normalization": "l2",
+      "pooling": "new_content_weighted_cls_l2",
+      "schema_version": "study_encoder_v1",
+      "special_token_policy": "first_token_cls",
+      "tokenizer_id": "allenai/specter2_base",
+      "tokenizer_revision": "3447645e1def9117997203454fa4495937bfbd83"
+    },
+    "map_hash": "97f6097586765ac87b4fa16d697c0a0d378004088b34d0a7a9598b8b1ca571eb"
+  },
+  "cross_encoder": {
+    "n_proposals": 201,
+    "n_pairs": 20100,
+    "full_cosine_distance_spearman": 0.7733871584077439,
+    "mean_top5_neighbor_overlap": 0.38208955223880603,
+    "interpretation": "Descriptive geometry agreement; not an embedding-quality benchmark."
+  }
+}

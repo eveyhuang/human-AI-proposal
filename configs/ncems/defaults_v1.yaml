@@ -1,0 +1,299 @@
+{
+  "schema_version": "ncems_run_v1",
+  "study": "NCEMS",
+  "call_id": "ncems_pooled",
+  "phase": "development",
+  "models": [
+    "gpt-5.6-sol",
+    "claude-opus-5-5",
+    "gemini-4-carbon"
+  ],
+  "proposal_conditions": [
+    "G-independent",
+    "G-sequential-different",
+    "G-persona"
+  ],
+  "review_conditions": [
+    "R-independent",
+    "R-focus-diverse",
+    "R-persona"
+  ],
+  "enabled_proposal_conditions": [
+    "G-independent",
+    "G-sequential-different",
+    "G-persona"
+  ],
+  "enabled_review_conditions": [
+    "R-independent",
+    "R-focus-diverse",
+    "R-persona"
+  ],
+  "source_root": "data/NCEMS-data",
+  "prepared_root": "data/NCEMS-data/prepared",
+  "generated_root": "data/NCEMS-data/generated",
+  "embedding_root": "data/NCEMS-data/embeddings",
+  "results_root": "results/NCEMS",
+  "prompt_root": "prompts/ncems/v2_sequential_reviews",
+  "sources_path": "configs/ncems/sources_v1.json",
+  "replicate_count": 1,
+  "assignment_seed": 20261120,
+  "analysis_version": "ncems_v1",
+  "run_id": null,
+  "scientific_audit_required": false,
+  "measurement_acceptance_policy": "accept_all_returned_v1",
+  "measurement_validation_version": "novo_measurement_validation_v2",
+  "review_mapping_mode": "optional",
+  "proposal_memory_policy": {
+    "version": "compact_random_predecessors_v2",
+    "max_memory_proposals": 20,
+    "sampling_seed": 20261120,
+    "sampling": "uniform_without_replacement_per_step",
+    "target_min_words": 150,
+    "max_words": 250,
+    "max_serialized_bytes": 6000
+  },
+  "scoring_policy": {
+    "version": "ncems_legacy_category_mean_v1",
+    "source_reference": "src/prompt_templates.py::eval_ncems_criteria (category_average and final_numeric_score instructions); archived review_criteria.json for 1\u20135 subcriterion anchors",
+    "provenance": "Existing NCEMS AI-review prompt rule, carried forward as the generated-review policy; not a claim that every historical human reviewer used this aggregation.",
+    "subcriterion_allowed_values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "subcriterion_counts": {
+      "scientific_merit_and_innovation": 3,
+      "feasibility": 1,
+      "data_sources_and_limitations": 2,
+      "open_science_compliance": 1
+    },
+    "category_score_rule": "For each category, score its stated subcriteria on their anchored integer 1\u20135 scales and take their arithmetic mean, rounded to one decimal. A one-subcriterion category uses that score directly. Return this category mean in criterion_scores.score.",
+    "category_allowed_values": {
+      "scientific_merit_and_innovation": [
+        1.0,
+        1.3,
+        1.7,
+        2.0,
+        2.3,
+        2.7,
+        3.0,
+        3.3,
+        3.7,
+        4.0,
+        4.3,
+        4.7,
+        5.0
+      ],
+      "feasibility": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "data_sources_and_limitations": [
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0
+      ],
+      "open_science_compliance": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ]
+    },
+    "overall_score_rule": "Take the unweighted arithmetic mean of the four category scores and round to one decimal. Each category has 25% weight, regardless of its subcriterion count. Return the result in overall_score.",
+    "overall_allowed_values": [
+      1.0,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      1.7,
+      1.8,
+      1.9,
+      2.0,
+      2.1,
+      2.2,
+      2.3,
+      2.4,
+      2.5,
+      2.6,
+      2.7,
+      2.8,
+      2.9,
+      3.0,
+      3.1,
+      3.2,
+      3.3,
+      3.4,
+      3.5,
+      3.6,
+      3.7,
+      3.8,
+      3.9,
+      4.0,
+      4.1,
+      4.2,
+      4.3,
+      4.4,
+      4.5,
+      4.6,
+      4.7,
+      4.8,
+      4.9,
+      5.0
+    ],
+    "favorable_direction": "higher",
+    "rounding": "one decimal; nearest, halves upward",
+    "unrateable_allowed": false
+  },
+  "runtime": {
+    "max_attempts_per_job": 1,
+    "automatic_model_fallback": false,
+    "automatic_standard_fallback": false,
+    "per_attempt_timeout_seconds": null,
+    "budget_policy": null,
+    "batch_max_bytes": 18000000,
+    "batch_request_timeout_seconds": 120,
+    "batch_completion_window": "24h"
+  },
+  "execution": {
+    "independent_proposals": "provider_batch",
+    "persona_proposals": "provider_batch",
+    "sequential_proposals": "standard",
+    "measurements": "google_batch",
+    "independent_reviews": "provider_batch",
+    "persona_reviews": "provider_batch",
+    "focus_diverse_reviews": "standard"
+  },
+  "measurement_models": {
+    "extract-components": "gemini-3.8-flash",
+    "extract-review-claims": "gemini-3.8-flash"
+  },
+  "provider_settings": {
+    "gpt-5.6-sol": {
+      "max_output_tokens": 32768,
+      "reasoning_effort": "medium"
+    },
+    "claude-opus-5-5": {
+      "max_output_tokens": 32768,
+      "effort": "medium"
+    },
+    "gemini-4-carbon": {
+      "max_output_tokens": 32768,
+      "thinking_level": "medium"
+    },
+    "gemini-3.8-flash": {
+      "max_output_tokens": 32768,
+      "thinking_level": "medium"
+    }
+  },
+  "analysis": {
+    "primary_representation": "scientific_abstract_v1",
+    "component_representation": "extracted_provisional",
+    "review_representation": "appraisal_provisional",
+    "primary_encoder": "biolinkbert",
+    "robustness_encoders": [
+      "specter2"
+    ],
+    "primary_family_size": 9,
+    "primary_correction": "holm",
+    "inference_policy": "descriptive_v1",
+    "seed": 20261120,
+    "matching_draws": 32,
+    "reference_draws": 64,
+    "neighborhood_k": 3,
+    "metrics": [
+      "spread",
+      "vendi_q1",
+      "ripley_excess",
+      "coverage",
+      "density",
+      "nearest_neighbor",
+      "mmd2",
+      "wasserstein",
+      "participation_ratio",
+      "effective_rank",
+      "simpson_similarity",
+      "simpson_categorical",
+      "region_coverage",
+      "mesh_coverage"
+    ],
+    "ripley_radius_policy": "comparison_pooled_cosine_q01_q50_32",
+    "ripley_radii": null,
+    "rbf_sigma": null,
+    "coverage": {
+      "calibration_n": null,
+      "reference_n": null,
+      "threshold": null,
+      "threshold_provenance": null,
+      "seed": 20261120
+    }
+  },
+  "encoders": {
+    "biolinkbert": {
+      "encoder_key": "biolinkbert",
+      "model_id": "michiyasunaga/BioLinkBERT-large",
+      "tokenizer_revision": null,
+      "local_files_only": true,
+      "encoder_revision": null
+    },
+    "specter2": {
+      "encoder_key": "specter2",
+      "model_id": "allenai/specter2_base",
+      "adapter_id": "allenai/specter2",
+      "tokenizer_revision": null,
+      "adapter_revision": null,
+      "local_files_only": true,
+      "encoder_revision": null
+    }
+  },
+  "provider_readiness": {
+    "gpt-5.6-sol": {
+      "account_access_verified": false,
+      "batch_compatible": false,
+      "standard_compatible": false,
+      "context_window_tokens": null
+    },
+    "claude-opus-5-5": {
+      "account_access_verified": false,
+      "batch_compatible": false,
+      "standard_compatible": false,
+      "context_window_tokens": null
+    },
+    "gemini-4-carbon": {
+      "account_access_verified": false,
+      "batch_compatible": false,
+      "standard_compatible": false,
+      "context_window_tokens": null
+    },
+    "gemini-3.8-flash": {
+      "account_access_verified": false,
+      "batch_compatible": false,
+      "standard_compatible": false,
+      "context_window_tokens": null
+    }
+  },
+  "persona_temporal_policy": "no_cutoff",
+  "review_history_policy": {
+    "version": "full_prior_reviews_v1",
+    "scope": "target_model_replicate",
+    "seed_prompt": "P08",
+    "later_prompt": "P13",
+    "context": "complete_prior_reviews",
+    "focus_selection": "model_chosen_distinct_scientific_focus"
+  }
+}

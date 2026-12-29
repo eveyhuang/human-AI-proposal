@@ -1,0 +1,1 @@
+One vector per proposal/component. Hypothesis panels match 16 component-present humans; other panels match 23. Raw cutoffs are encoder- and component-dependent; cross-column height differences do not establish a ranking of scientific diversity.

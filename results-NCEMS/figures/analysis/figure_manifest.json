@@ -1,0 +1,171 @@
+{
+  "artifacts": [
+    {
+      "caption": "NCEMS pooled call. Matched proposal sets; membership and sizes recorded in tables. Descriptive effects; no population confidence intervals.\nAccepted, unverified measurements. Unsupported cells: 6.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/proposals_spread_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/proposals_spread_biolinkbert.pdf"
+      ],
+      "input_hash": "f0f0e875268c0d06ecfeb8547b2c53e923b7c51e40596fb1288d4f65baf0d90b",
+      "input_rows": 108,
+      "name": "proposals_spread_biolinkbert",
+      "status": "supported"
+    },
+    {
+      "caption": "NCEMS pooled call. Targets weighted equally; panel sizes recorded in tables. Descriptive effects; no population confidence intervals.\nAccepted, unverified measurements. Unsupported cells: 173.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/reviews_spread_biolinkbert.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/reviews_spread_biolinkbert.pdf"
+      ],
+      "input_hash": "ae8561bb0c955485582bc4897c0f52cda6b18b3cdb725ab7103db0079c42763e",
+      "input_rows": 279,
+      "name": "reviews_spread_biolinkbert",
+      "status": "supported"
+    },
+    {
+      "caption": "NCEMS pooled call. Matched proposal sets; membership and sizes recorded in tables. Descriptive effects; no population confidence intervals.\nAccepted, unverified measurements. Unsupported cells: 6.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/proposals_spread_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/proposals_spread_specter2.pdf"
+      ],
+      "input_hash": "1499ce8dd66dcc4a7a96aef947d27f7886e691ac7c7e094843fe3fd9bf98c262",
+      "input_rows": 108,
+      "name": "proposals_spread_specter2",
+      "status": "supported"
+    },
+    {
+      "caption": "NCEMS pooled call. Targets weighted equally; panel sizes recorded in tables. Descriptive effects; no population confidence intervals.\nAccepted, unverified measurements. Unsupported cells: 173.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/reviews_spread_specter2.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/reviews_spread_specter2.pdf"
+      ],
+      "input_hash": "9e08b354f7aa43d5a268c0e69f6f0f798a75e4628f445e844eb1f2ba617d2b0b",
+      "input_rows": 279,
+      "name": "reviews_spread_specter2",
+      "status": "supported"
+    },
+    {
+      "caption": "NCEMS pooled call. Missing extraction is unresolved, not absent.\nReview target fractions are averaged equally; exact present/absent/unresolved denominators are retained in tables.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/component_presence.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/component_presence.pdf"
+      ],
+      "input_hash": "30bfe9d4c93e4697d8c3a064c3fb4aa2d85d6e68359a75bc53c8822911d46b85",
+      "input_rows": 240,
+      "name": "component_presence",
+      "status": "supported"
+    },
+    {
+      "caption": "NCEMS pooled call. Missing extraction is unresolved, not absent.\nReview target fractions are averaged equally; exact present/absent/unresolved denominators are retained in tables.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/review_attention.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/review_attention.pdf"
+      ],
+      "input_hash": "7160de0b60871a344ba62157982eeb059f8e6fd5ba060867a02d5fa16ba56841",
+      "input_rows": 71300,
+      "name": "review_attention",
+      "status": "supported"
+    },
+    {
+      "caption": "Whole-view condition/stance contrasts and independent-condition component contrasts; full contrasts retained in tables.\nSame human sources and corresponding generated slots or source IDs. Targets paired before averaging; descriptive effects.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/direct_contrasts.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/direct_contrasts.pdf"
+      ],
+      "input_hash": "0c0476c1591baa383d78898ae9dcf318e91bae300a62c6c3e9d95837307e7de2",
+      "input_rows": 210,
+      "name": "direct_contrasts",
+      "status": "supported"
+    },
+    {
+      "caption": "Coverage panel: BioLinkBERT whole-proposal abstracts only; geometric screening, not validated scientific equivalence.\nFunding analyses are exploratory and institution-dependent; scores remain separate from appraisal embeddings.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/coverage_scores.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/coverage_scores.pdf"
+      ],
+      "input_hash": "c2c746ec1ef14ea8958e7c691edf4bd9ec827b4ff84bf34ebeff52d456fa80a7",
+      "input_rows": 81,
+      "name": "coverage_scores",
+      "status": "supported"
+    },
+    {
+      "caption": "Separate vector spaces; identical supported IDs only.\nAgreement concerns effect direction and magnitude, not identical raw metric scales.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/encoder_robustness.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/encoder_robustness.pdf"
+      ],
+      "input_hash": "6205061527d22bb8d4a02d9b2b928a451ec3a1ae2f43d889bae5b167ebbe8564",
+      "input_rows": 21042,
+      "name": "encoder_robustness",
+      "status": "supported"
+    },
+    {
+      "caption": "Matched-size comparisons of reframed abstracts; n is the matched proposal count. All 23 Gemini sequential proposals are included.\nGPT sequential contains only a four-proposal prefix. Descriptive estimates; each encoder defines its own distance scale.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/proposal_encoder_comparison.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/proposal_encoder_comparison.pdf"
+      ],
+      "input_hash": "2f46613fb65bf26241b976743f25ed3fe1b8d9a1a1ef763dc18b4a4bb2efa125",
+      "input_rows": 18,
+      "name": "proposal_encoder_comparison",
+      "status": "supported"
+    },
+    {
+      "caption": "Matched sizes; review effects average equally across supported targets. Ratios are exponentiated mean log effects.\nObserved outputs only; descriptive single-call estimates, not confidence intervals or tests of significance.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_primary_results.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_primary_results.pdf"
+      ],
+      "input_hash": "0df461099d609fe71451d47570b5087afb5be25e85b17f32db008561dd10db43",
+      "input_rows": 42084,
+      "name": "compact_primary_results",
+      "status": "supported"
+    },
+    {
+      "caption": "AI / human conditional spread: blue < 1, white = 1, red > 1. Color scale spans 0\u20132; numbers give exact ratios.\nPresence-conditioned matched sets/panels; dashes mean unsupported. Different components may use different support.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_component_spread.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_component_spread.pdf"
+      ],
+      "input_hash": "0df461099d609fe71451d47570b5087afb5be25e85b17f32db008561dd10db43",
+      "input_rows": 42084,
+      "name": "compact_component_spread",
+      "status": "supported"
+    },
+    {
+      "caption": "Fraction of all eligible/scheduled sources with a substantive component or appraisal; unavailable outputs stay in the denominator.\nReview fractions average equally over targets. These measure presence/attention, not scientific correctness.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_presence_attention.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_presence_attention.pdf"
+      ],
+      "input_hash": "fd03193bacc09158b24ba215230edd9804048d78f9329943667cae7f21e632b7",
+      "input_rows": 142840,
+      "name": "compact_presence_attention",
+      "status": "supported"
+    },
+    {
+      "caption": "Whole abstracts; one disjoint split (C=6, H=8, T=9), AI reference size 8; thresholds calibrated separately from C against H.\nPositive values indicate more geometric misses by AI. Encoder-sensitive screening; no scientific-equivalence claim or confidence interval.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_geometric_omission.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/compact_geometric_omission.pdf"
+      ],
+      "input_hash": "03078c55bd4769189b562001f17c3b98de84d050ee4c79a182c23e49a6ab31d5",
+      "input_rows": 146,
+      "name": "compact_geometric_omission",
+      "status": "supported"
+    },
+    {
+      "caption": "Gray: fixed 39,538-article literature reference. Whole-proposal scientific abstracts projected onto literature-only PCA.\nAxes are encoder-specific; 2D overlap is not equivalence or a diversity test. Incomplete generated cells remain incomplete.",
+      "files": [
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/literature_proposal_projection.png",
+        "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/figures/literature_proposal_projection.pdf"
+      ],
+      "input_hash": "b8766336e155162d983219b1c47beb6bb504c67f2fc923904d0777c4c768539c",
+      "input_rows": 2,
+      "name": "literature_proposal_projection",
+      "status": "supported"
+    }
+  ],
+  "input_hash": "13dd3399866be0bc5ec27661dfa4175d299cff75dd2ea6cafdc494b999d59e0e",
+  "schema_version": "ncems_figures_v1"
+}

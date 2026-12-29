@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "sampling_registry_byte_identical": true,
+  "unrelated_statistics_unchanged": true,
+  "archived_label_draws_checked": 6000,
+  "policy_idempotent": true,
+  "main_aliases_verified": 15,
+  "primary_encoder": "specter2",
+  "robustness_encoder": "biolinkbert",
+  "source_code_sha256": {
+    "src/NCEMS/reporting.py": "5d764b93aab22f5bebccfef97ce83e14649d85e1ce2d583a577a88ad9965080a",
+    "src/NCEMS/pooled_figures.py": "222a721738e25e40c8a27c37d67c4868da481986dceca7a753fb3b573a062162"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "results": "/Users/eveyhuang/Documents/NICO/human-AI-proposal/results-NCEMS/NCEMS/ncems_20261123_full_seqreviews_v2/ncems_20261124_complete_v3/legacy_figure_audit_20261208/results.json",
+  "sampling_registry_sha256": "2deb82643e3b23aac2c78f42bb60be5d5a83beb3bbc89575dfe1cb8d3afa065a",
+  "files": {
+    "fig3_core_edge.png": "a0d6ff5705a9c71dcb84b770a4a7e1517c73b5fefb221665712d431c09247d6b",
+    "fig3_core_edge.pdf": "671d265ef2eb48a42e69133ae460ab6f1df5f95f7dc412422a4379f1d3cbc39d",
+    "fig3_core_edge.svg": "55bba376f5154624bbe769b2096b9279236650235fc38ab7f5043e5dcc57237e",
+    "fig3_core_edge_biolinkbert.png": "f7ad435a8e176c9de1f358a910ff60bfb207b8de839fdf55c66d73f92bf95974",
+    "fig3_core_edge_biolinkbert.pdf": "e366cf3e16434476949e88b7cbcfd8cc012e88e391da7eb4d07863befcb396ef",
+    "fig3_core_edge_biolinkbert.svg": "b27226d3056e2be171b5809e560533e9f1370c753b1950ffa3c403c2438458ed",
+    "fig3_core_edge_specter2.png": "a0d6ff5705a9c71dcb84b770a4a7e1517c73b5fefb221665712d431c09247d6b",
+    "fig3_core_edge_specter2.pdf": "671d265ef2eb48a42e69133ae460ab6f1df5f95f7dc412422a4379f1d3cbc39d",
+    "fig3_core_edge_specter2.svg": "55bba376f5154624bbe769b2096b9279236650235fc38ab7f5043e5dcc57237e",
+    "fig3_regions_map_sensitivity.png": "066e2931a315a90445c80ffe7602a9ddd19ebcc41a1bab41de32bd746c506b13",
+    "fig3_regions_map_sensitivity.pdf": "baa0c0b78d1b79a878e8563c8f8e7ade5f0889a3b5fc12190630d3df4fce3a83",
+    "fig3_regions_map_sensitivity.svg": "c3de857b4222df9f5813425e1e4052bcd57f4c1ad1002a8b5bbe4d5e35267dfc"
+  },
+  "alias_policy": "fig3_core_edge is a byte-identical SPECTER2 alias"
+}

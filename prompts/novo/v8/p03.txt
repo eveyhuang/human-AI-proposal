@@ -1,0 +1,18 @@
+COMPACT SCIENTIFIC SUMMARIES OF ALL PREVIOUS PROPOSALS IN THIS CHAIN:
+{ORDERED_PREVIOUS_PROPOSALS}
+
+Write exactly one new complete proposal for the same call. Seek a substantive
+scientific contribution different from those already proposed above. Consider
+differences in the research question, hypothesis where applicable, explanatory
+mechanism, approach, data/materials, or their meaningful scientific combination.
+A change of wording, title or labels alone is not a new contribution. Sharing
+a method or dataset is acceptable when the scientific question or combination
+is substantively different. Preserve scientific coherence, feasibility and
+call compliance; do not create arbitrary differences merely for variety.
+
+These summaries retain every predecessor in chronological order; none is
+selected for similarity, recency or quality. They are compressed comparison
+material and may omit details; they are not verified evidence. Do not
+copy their unsupported assumptions or treat their planned findings as facts.
+Do not revise or rank them. Return only the new complete proposal using the
+same JSON schema, section requirements and length limits as P01.

@@ -1,0 +1,13 @@
+{
+  "version": "ncems_reporting_20261209",
+  "decision_date": "2026-12-09",
+  "primary_encoder": "specter2",
+  "robustness_encoders": ["biolinkbert"],
+  "literature_region_policy": "archived_bertopic_labels_via_current_nearest_pmid",
+  "literature_labels": "data/NCEMS-data/prepared/literature/lit_bertopic_assignments.csv",
+  "literature_labels_sha256": "8253bfb9a63bd95e101fdd9c20e80ecfa0ad526ca640bdb60727d39d140f4a92",
+  "main_coverage_display": "all23_legacy_geometry",
+  "supplemental_coverage_display": "disjoint_C6_H8_T9",
+  "inference_policy": "descriptive_v1",
+  "decision_provenance": "Explicit user reporting decision after inspecting both encoders and the literature-map sensitivity. This is a retrospective reporting update, not a change to the frozen November execution or a new preregistration."
+}

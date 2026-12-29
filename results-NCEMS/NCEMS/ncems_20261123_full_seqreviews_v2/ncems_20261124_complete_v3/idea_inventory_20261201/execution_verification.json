@@ -1,0 +1,30 @@
+{
+  "notebook": "/Users/eveyhuang/Documents/NICO/human-AI-proposal/notebooks-NCEMS/06_idea_inventory.ipynb",
+  "executed_code_cells": 10,
+  "errors": 0,
+  "inline_pngs": 7,
+  "counting_unit_tests_passed": 5,
+  "recurrence_conservation_checks_passed": 576,
+  "all_notebook_smoke": {
+    "notebooks": 10,
+    "working_directories": 2,
+    "stages": 9
+  },
+  "python": "3.9.6 (default, Oct  4 2024, 08:01:31) \n[Clang 16.0.0 (clang-1600.0.26.4)]",
+  "versions": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2"
+  },
+  "notebook_sha256": "c15cf06facb9644a47238d920d1c378ec865f5c71bb8426632d46fbfe8fc72be",
+  "analysis_code_sha256": "90af703915636bd416329fadbccd53a9a79f51ada851dc33ac934327aee1cecd",
+  "real_execution_working_directories": [
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal",
+    "/Users/eveyhuang/Documents/NICO/human-AI-proposal/notebooks-NCEMS"
+  ],
+  "post_execution_narrative_update": "2026-12-01: record user deferral of calibration; code and executed outputs unchanged.",
+  "post_execution_path_update": "2026-12-08: updated notebook source path to results-NCEMS; prior executed outputs retained; no scientific recomputation."
+}

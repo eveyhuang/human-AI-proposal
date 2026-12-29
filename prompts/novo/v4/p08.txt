@@ -1,0 +1,42 @@
+ROLE: Provide one scientific assessment of this proposal under the supplied
+call's actual evaluation rubric. Make your own assessment from the supplied
+information; no other reviews or funding decision are available.
+
+VERIFIED CALL AND SCORING PACKET:
+{CALL_PACKET}
+COMPLETE ADMISSIBLE PROPOSAL DOSSIER:
+{PROPOSAL_DOSSIER}
+REVIEW FORMAT AND LENGTH GUIDANCE:
+{REVIEW_FORMAT_POLICY}
+
+Evaluate the scientific case using the call criteria. Identify the strengths,
+limitations and uncertainties you judge material. Support specific appraisals
+with proposal section references where possible. Assess the scientific content that is actually supplied. Write a free-form
+substantive assessment; do not reproduce the criterion list as headings or
+force a comment on every criterion into assessment_text. Do not mention or
+penalize absent CVs, applicant identities, track records, affiliation documents,
+collaborator commitment letters, or attachments outside the supplied input.
+Do not evaluate personal qualifications or verified institutional commitments
+without evidence. These input restrictions belong only in administrative
+metadata. You may assess the expertise or resources the methods require and
+specific unsupported scientific claims in the supplied text. Do not infer
+that missing input proves the underlying capability or evidence is absent.
+Keep criterion_scores and dossier_limitations separate from assessment_text;
+these administrative fields are not part of the narrative diversity corpus.
+Use dossier_limitations only for material input restrictions, without turning
+them into scientific criticisms or repeating them in criterion rationales.
+
+Do not fabricate claims, references or completed experiments. Do not use an
+NCEMS rubric or a 1-to-5 scale unless this call actually specifies them. Apply
+only verified score anchors and weights. If a numeric criterion cannot be
+scored from the supplied rubric, return null with a reason. Do not predict or
+reproduce an actual historical funding decision.
+
+Return JSON:
+{
+  "assessment_text": "...",
+  "criterion_scores": [{"criterion_id": "...", "score": null, "rationale": "..."}],
+  "overall_score": null,
+  "score_unavailable_reason": null,
+  "dossier_limitations": []
+}

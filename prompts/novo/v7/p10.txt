@@ -1,0 +1,33 @@
+ROLE: Extract what this reviewer actually says; do not conduct a new review.
+
+REVIEW WITH IMMUTABLE SECTION IDS:
+{REVIEW_SECTIONS}
+PROPOSAL COMPONENT RECORD AND SOURCE SECTIONS, FOR MAPPING ONLY:
+{PROPOSAL_RECORD_AND_SOURCE}
+
+Split substantive scientific appraisals into atomic claims. Preserve stance,
+severity, uncertainty and reasoning. Map each to one or more scientific
+components and, where possible, item/aim IDs. The proposal helps identify the
+target; it must not supply an appraisal absent from the review.
+
+A criticism of a missing hypothesis or validation plan can target a missing
+component. Distinguish that from no reviewer mention. Treat administrative
+recommendations and pure score restatements separately. Allow neutral,
+mixed and unmapped claims. Do not manufacture a strength to balance a weakness.
+
+Return JSON:
+{
+  "claims": [{
+    "claim_id": "...",
+    "appraisal_text": "...",
+    "stance": "strength|weakness|neutral|mixed",
+    "component_types": [],
+    "target_item_ids": [],
+    "target_is_missing_component": false,
+    "review_evidence": [{"section_id": "...", "quote": "..."}],
+    "proposal_evidence": [],
+    "mapping_status": "mapped|ambiguous|unmapped"
+  }],
+  "administrative_content": [],
+  "unresolved": []
+}

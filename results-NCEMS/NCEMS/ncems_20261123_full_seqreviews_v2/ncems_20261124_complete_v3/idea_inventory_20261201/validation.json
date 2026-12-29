@@ -1,0 +1,11 @@
+{
+  "partition_diameter_checks": 3521,
+  "panels_validated": 144000,
+  "source_disjoint_validation": true,
+  "n_proposals": 201,
+  "human_n": 23,
+  "no_provider_calls_in_notebook": true,
+  "labels": {
+    "status": "labels_unavailable"
+  }
+}

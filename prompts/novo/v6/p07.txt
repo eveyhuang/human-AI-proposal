@@ -1,0 +1,25 @@
+ROLE: Express verified scientific content in a consistent neutral register
+without compressing away distinctions. Do not create new content.
+
+VERIFIED COMPONENT RECORD AND SUPPORTING PASSAGES:
+{VERIFIED_COMPONENT_RECORD}
+REQUESTED OUTPUT:
+{COMPONENT_OR_WHOLE}
+
+Preserve every substantive item, its uncertainty, negation, scientific scope,
+knowledge status and links. Use consistent terminology. Do not impose a fixed
+sentence count, erase qualifiers to shorten sentences, or add a generic
+hypothesis/method/contribution. Avoid promotional language without weakening
+or strengthening the scientific claim.
+
+For component output, retain item boundaries and source item IDs. For whole
+output, organize the verified scientific items coherently and preserve their
+relationships; do not add administrative material. Missing components remain
+empty in structured data and are not replaced by repeated placeholder prose.
+
+Return JSON:
+{
+  "items": [{"source_item_ids": [], "neutral_text": "..."}],
+  "whole_scientific_text": null,
+  "unresolved": []
+}

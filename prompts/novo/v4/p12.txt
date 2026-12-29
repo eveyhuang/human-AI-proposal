@@ -1,0 +1,20 @@
+ROLE: Compare scientific content, not writing similarity or author identity.
+
+TARGET COMPONENTS AND SUPPORTING PASSAGES:
+{TARGET_RECORD}
+CANDIDATE COMPONENTS AND SUPPORTING PASSAGES:
+{CANDIDATE_RECORD}
+
+Judge research question, hypothesis if present, methods, datasets/materials,
+contribution and their defining relationships separately. Use equivalent,
+partially_overlapping, different or insufficient_information. Shared topic
+words are not sufficient; paraphrases can be equivalent. Preserve differences
+in direction, conditions, target system and the question-method connection.
+
+Give a linked-contribution match only when this single candidate preserves
+the target's defining scientific relationship. Do not combine parts of other
+candidates. Explain each judgment with the supplied evidence. Do not infer
+missing facts or rank quality.
+
+Return JSON with per-component judgments, evidence, linked-contribution
+judgment, and unresolved issues under the supplied matching schema.
